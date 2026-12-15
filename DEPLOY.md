@@ -38,13 +38,13 @@ Skript: `git pull` → Docker image yig‘ish (tekshiruv + test + build) → ish
 
 HTTPS rejimi `.env` dagi `PROXY=auto` bo‘yicha o‘zi tanlanadi:
 - **80/443 portlar bo‘sh** → Caddy ishga tushadi va sertifikatni o‘zi oladi/yangilaydi. Boshqa hech narsa kerak emas.
-- **80/443 band** (serverda boshqa saytlar uchun nginx bor — `edu.`, `barber.`, `portfolio.` va boshqalar shu IP’da bo‘lgani uchun ehtimoli katta) → ilova `127.0.0.1:8081` da ishlaydi. Domenni ulash uchun **bir marta**:
+- **80/443 band** (serverda boshqa saytlar uchun nginx bor — `edu.`, `barber.`, `portfolio.` va boshqalar shu IP’da bo‘lgani uchun ehtimoli katta) → ilova `127.0.0.1:8086` da ishlaydi. Domenni ulash uchun **bir marta**:
   ```bash
   apt install -y certbot python3-certbot-nginx   # agar o'rnatilmagan bo'lsa
   ./deploy.sh --setup-nginx
   ```
   Bu nginx’ga `kimyo.it-services.uz` saytini qo‘shadi, `nginx -t` bilan tekshiradi va certbot orqali HTTPS ni yoqadi.
-  Serverdagi proksi nginx emas (masalan Traefik yoki boshqa Caddy) bo‘lsa — unda `kimyo.it-services.uz → http://127.0.0.1:8081` yo‘nalishini qo‘shing.
+  Serverdagi proksi nginx emas (masalan Traefik yoki boshqa Caddy) bo‘lsa — unda `kimyo.it-services.uz → http://127.0.0.1:8086` yo‘nalishini qo‘shing.
 
 ## 4. Yangilash
 Mac’da `git push` → serverda:

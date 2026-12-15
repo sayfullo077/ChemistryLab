@@ -35,11 +35,16 @@ fi
 # .env ni xavfsiz o'qish (faqat KALIT=qiymat qatorlari)
 get_env() { grep -E "^$1=" .env | tail -n1 | cut -d= -f2- | tr -d '"'"'" | tr -d '\r'; }
 DOMAIN="$(get_env DOMAIN)"; PROXY="$(get_env PROXY)"; APP_PORT="$(get_env APP_PORT)"; ACME_EMAIL="$(get_env ACME_EMAIL)"
-PROXY="${PROXY:-auto}"; APP_PORT="${APP_PORT:-8081}"
+PROXY="${PROXY:-auto}"; APP_PORT="${APP_PORT:-8086}"
 [ -n "$DOMAIN" ] || { c_err ".env da DOMAIN ko'rsatilmagan"; exit 1; }
 
 caddy_running() { [ -n "$(docker compose --profile caddy ps -q caddy 2>/dev/null)" ]; }
-port_busy() { (ss -ltnH "( sport = :$1 )" 2>/dev/null || netstat -ltn 2>/dev/null | grep -E "[:.]$1 ") | grep -q .; }
+port_busy() {
+  if command -v ss >/dev/null; then ss -ltnH "( sport = :$1 )" | grep -q .
+  elif command -v netstat >/dev/null; then netstat -ltn | grep -qE "[:.]$1[[:space:]]"
+  else (exec 3<>"/dev/tcp/127.0.0.1/$1") 2>/dev/null
+  fi
+}
 
 if [ "$PROXY" = auto ]; then
   if caddy_running || ! { port_busy 80 || port_busy 443; }; then PROXY=caddy; else PROXY=nginx; fi
@@ -60,6 +65,18 @@ if [ "$PULL" = 1 ] && [ -d .git ]; then
   exec "$0" --no-pull "${ORIG_ARGS[@]}"
 fi
 
+# Ilova porti boshqa loyiha tomonidan band emasligini tekshirish (o'zimizning konteyner bo'lsa — mayli)
+OWN_APP="$(docker compose ps -q app 2>/dev/null || true)"
+if [ -z "$OWN_APP" ] && port_busy "$APP_PORT"; then
+  c_err "${APP_PORT}-port band (boshqa loyiha ishlatyapti). .env da APP_PORT ni bo'sh portga o'zgartiring, masalan:"
+  for p in 8091 8092 8093 8094 8095; do port_busy "$p" || { echo "   APP_PORT=$p"; break; }; done
+  exit 1
+fi
+if [ "$PROXY" = caddy ] && ! caddy_running && { port_busy 80 || port_busy 443; }; then
+  c_err "PROXY=caddy, lekin 80/443 band — boshqa saytlar to'xtab qolmasligi uchun to'xtatildi. .env da PROXY=nginx qiling."
+  exit 1
+fi
+
 c_info "Image yig'ilmoqda (ma'lumotlar tekshiruvi + unit testlar + build)…"
 docker compose build --pull app
 
@@ -78,9 +95,24 @@ if [ "$PROXY" = nginx ] && [ "$SETUP_NGINX" = 1 ]; then
   SUDO=""; [ "$(id -u)" = 0 ] || SUDO="sudo"
   if [ -d /etc/nginx/sites-available ]; then CONF="/etc/nginx/sites-available/${DOMAIN}.conf"; else CONF="/etc/nginx/conf.d/${DOMAIN}.conf"; fi
   c_info "nginx sozlamasi: $CONF"
-  sed -e "s/\${DOMAIN}/${DOMAIN}/g" -e "s/\${APP_PORT}/${APP_PORT}/g" deploy/nginx-host.conf.template | $SUDO tee "$CONF" >/dev/null
-  if [ -d /etc/nginx/sites-enabled ]; then $SUDO ln -sf "$CONF" "/etc/nginx/sites-enabled/${DOMAIN}.conf"; fi
-  $SUDO nginx -t && $SUDO systemctl reload nginx
+  if $SUDO grep -rlsE "server_name[^;]*[[:space:]]${DOMAIN//./\\.}[[:space:];]" /etc/nginx/ | grep -v "^${CONF}$" | grep -q .; then
+    c_err "${DOMAIN} nginx'da allaqachon boshqa faylda sozlangan — hech narsa o'zgartirilmadi:"
+    $SUDO grep -rlsE "server_name[^;]*[[:space:]]${DOMAIN//./\\.}[[:space:];]" /etc/nginx/ >&2
+    exit 1
+  fi
+  if [ -f "$CONF" ]; then
+    c_info "$CONF allaqachon bor — qayta yozilmaydi (HTTPS qismini certbot qo'shgan bo'lishi mumkin)"
+  else
+    sed -e "s/\${DOMAIN}/${DOMAIN}/g" -e "s/\${APP_PORT}/${APP_PORT}/g" deploy/nginx-host.conf.template | $SUDO tee "$CONF" >/dev/null
+    if [ -d /etc/nginx/sites-enabled ]; then $SUDO ln -sf "$CONF" "/etc/nginx/sites-enabled/${DOMAIN}.conf"; fi
+    # Sozlama xato bo'lsa — darhol olib tashlanadi, nginx qayta yuklanmaydi (boshqa saytlar ta'sirlanmaydi)
+    if ! $SUDO nginx -t; then
+      $SUDO rm -f "$CONF" "/etc/nginx/sites-enabled/${DOMAIN}.conf"
+      c_err "nginx -t xato berdi — o'zgarish bekor qilindi, boshqa saytlar ishlashda davom etadi."
+      exit 1
+    fi
+  fi
+  $SUDO systemctl reload nginx
   if command -v certbot >/dev/null; then
     EMAIL_ARGS=(--register-unsafely-without-email); [ -n "$ACME_EMAIL" ] && EMAIL_ARGS=(-m "$ACME_EMAIL")
     $SUDO certbot --nginx -d "$DOMAIN" --redirect --agree-tos --non-interactive "${EMAIL_ARGS[@]}"

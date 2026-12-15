@@ -14,7 +14,7 @@ services:
     image: kimyolab:latest
     restart: unless-stopped
     ports:
-      - "127.0.0.1:${APP_PORT:-8081}:8080"
+      - "127.0.0.1:${APP_PORT:-8086}:8080"
     read_only: true
     tmpfs:
       - /tmp
