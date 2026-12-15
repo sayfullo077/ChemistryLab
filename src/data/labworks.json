@@ -1,0 +1,458 @@
+[
+  {
+    "id": "lw-neutralization",
+    "titleUz": "Neytrallanish reaksiyasi",
+    "grade": 8,
+    "status": "tekshiruvda",
+    "durationMin": 10,
+    "level": 1,
+    "goalUz": "Ishqorni kislota bilan neytrallashni indikator yordamida kuzatish.",
+    "reagents": [
+      "r-naoh",
+      "r-phph",
+      "r-hcl"
+    ],
+    "steps": [
+      {
+        "textUz": "Probirkaga 2 ml NaOH eritmasidan quying."
+      },
+      {
+        "textUz": "1–2 tomchi fenolftalein qo‘shing — eritma pushti rangga kiradi."
+      },
+      {
+        "textUz": "Rang yo‘qolguncha HCl eritmasini tomchilab (yoki 0,5 ml dan) qo‘shing.",
+        "completeWhen": {
+          "reaction": "neutralization-hcl-naoh"
+        }
+      },
+      {
+        "textUz": "Termometr ko‘rsatkichini yozib oling: eritma biroz isidi."
+      }
+    ],
+    "expectedReactions": [
+      "neutralization-hcl-naoh"
+    ],
+    "theoryUz": "Kislota va ishqor o‘zaro ta’sirlashib tuz va suv hosil qiladi — bu neytrallanish. Ishqoriy muhitda fenolftalein pushti, neytral va kislotali muhitda rangsiz bo‘ladi, shuning uchun rangning yo‘qolishi neytrallanish tugaganini ko‘rsatadi.",
+    "quiz": [
+      {
+        "qUz": "Neytrallanish reaksiyasida nima hosil bo‘ladi?",
+        "optionsUz": [
+          "Tuz va suv",
+          "Gaz va cho‘kma",
+          "Faqat suv",
+          "Oksid va vodorod"
+        ],
+        "answer": 0,
+        "explainUz": "Kislota + ishqor → tuz + suv (masalan, HCl + NaOH → NaCl + H2O)."
+      },
+      {
+        "qUz": "Fenolftalein ishqoriy muhitda qanday rangda bo‘ladi?",
+        "optionsUz": [
+          "Rangsiz",
+          "Pushti (moviy-qizil)",
+          "Sariq",
+          "Ko‘k"
+        ],
+        "answer": 1,
+        "explainUz": "Fenolftalein ishqorda pushti, kislota va neytral muhitda rangsiz."
+      },
+      {
+        "qUz": "Neytrallanish ekzotermikmi?",
+        "optionsUz": [
+          "Ha, issiqlik ajraladi",
+          "Yo‘q, issiqlik yutiladi",
+          "Issiqlik o‘zgarmaydi"
+        ],
+        "answer": 0,
+        "explainUz": "Kuchli kislota va ishqor neytrallanganda ≈57 kJ/mol issiqlik ajraladi."
+      }
+    ]
+  },
+  {
+    "id": "lw-precipitates",
+    "titleUz": "Ion almashinish: cho‘kma hosil bo‘lishi",
+    "grade": 9,
+    "status": "tekshiruvda",
+    "durationMin": 20,
+    "level": 2,
+    "goalUz": "Cho‘kma hosil bo‘lishi bilan boradigan reaksiyalarni kuzatish.",
+    "reagents": [
+      "r-cuso4",
+      "r-naoh",
+      "r-agno3",
+      "r-nacl",
+      "r-bacl2",
+      "r-na2so4",
+      "r-fecl3"
+    ],
+    "steps": [
+      {
+        "textUz": "1-probirka: 2 ml CuSO4 + 2 ml NaOH — ko‘k cho‘kma.",
+        "completeWhen": {
+          "reaction": "precip-cuso4-naoh"
+        }
+      },
+      {
+        "textUz": "2-probirka: 2 ml AgNO3 + 2 ml NaCl — oq suzmasimon cho‘kma.",
+        "completeWhen": {
+          "reaction": "precip-agno3-nacl"
+        }
+      },
+      {
+        "textUz": "3-probirka: 2 ml BaCl2 + 2 ml Na2SO4 — oq mayda cho‘kma.",
+        "completeWhen": {
+          "reaction": "precip-bacl2-na2so4"
+        }
+      },
+      {
+        "textUz": "4-probirka: 2 ml FeCl3 + 5 ml NaOH — qo‘ng‘ir cho‘kma.",
+        "completeWhen": {
+          "reaction": "precip-fecl3-naoh"
+        }
+      },
+      {
+        "textUz": "Mis(II) gidroksidli probirkani spirt lampasida qizdiring — cho‘kma qorayadi.",
+        "completeWhen": {
+          "reaction": "decomp-cuoh2"
+        }
+      }
+    ],
+    "expectedReactions": [
+      "precip-cuso4-naoh",
+      "precip-agno3-nacl",
+      "precip-bacl2-na2so4",
+      "precip-fecl3-naoh",
+      "decomp-cuoh2"
+    ],
+    "theoryUz": "Ion almashinish reaksiyalari eritmada oxirigacha boradi, agar cho‘kma, gaz yoki kuchsiz elektrolit (suv) hosil bo‘lsa. Cho‘kmaning rangi ionni aniqlashga yordam beradi: Cu(OH)2 — ko‘k, Fe(OH)3 — qo‘ng‘ir, AgCl va BaSO4 — oq.",
+    "quiz": [
+      {
+        "qUz": "Qaysi ion kumush nitrat yordamida aniqlanadi?",
+        "optionsUz": [
+          "SO4^2-",
+          "Cl^-",
+          "Cu^2+",
+          "OH^-"
+        ],
+        "answer": 1,
+        "explainUz": "Ag+ va Cl- oq suzmasimon AgCl cho‘kmasini hosil qiladi."
+      },
+      {
+        "qUz": "Mis(II) gidroksid cho‘kmasi qanday rangda?",
+        "optionsUz": [
+          "Oq",
+          "Qo‘ng‘ir",
+          "Ko‘k",
+          "Qora"
+        ],
+        "answer": 2,
+        "explainUz": "Cu(OH)2 — ko‘k iviqsimon cho‘kma; qizdirilganda qora CuO ga aylanadi."
+      },
+      {
+        "qUz": "Sulfat ioniga sifat reaksiya uchun qaysi reaktiv kerak?",
+        "optionsUz": [
+          "BaCl2",
+          "NaCl",
+          "NaOH",
+          "Fenolftalein"
+        ],
+        "answer": 0,
+        "explainUz": "Ba^2+ + SO4^2- → BaSO4↓ (oq, kislotada erimaydi)."
+      }
+    ]
+  },
+  {
+    "id": "lw-gas",
+    "titleUz": "Gaz ajralishi bilan boradigan reaksiyalar",
+    "grade": 8,
+    "status": "tekshiruvda",
+    "durationMin": 15,
+    "level": 2,
+    "goalUz": "Karbonat va metallarning kislota bilan reaksiyasida gaz ajralishini kuzatish.",
+    "reagents": [
+      "r-na2co3",
+      "r-hcl",
+      "r-zn"
+    ],
+    "steps": [
+      {
+        "textUz": "Probirkaga 2 ml Na2CO3 quying va HCl ni tomchilab qo‘shing — avval gaz chiqmaydi.",
+        "completeWhen": {
+          "reaction": "carbonate-hcl-step1"
+        }
+      },
+      {
+        "textUz": "HCl ni ko‘proq qo‘shing (jami 5 ml) — CO2 pufakchalari ajraladi.",
+        "completeWhen": {
+          "reaction": "carbonate-hcl-step2"
+        }
+      },
+      {
+        "textUz": "Boshqa probirkaga rux granulasini soling va 2 ml HCl quying — vodorod ajraladi.",
+        "completeWhen": {
+          "reaction": "zn-hcl"
+        }
+      }
+    ],
+    "expectedReactions": [
+      "carbonate-hcl-step1",
+      "carbonate-hcl-step2",
+      "zn-hcl"
+    ],
+    "theoryUz": "Karbonatlar kislotalar bilan reaksiyaga kirishib karbonat angidrid (CO2) ajratadi. Faollik qatorida vodoroddan oldin turgan metallar (Mg, Zn, Fe) suyultirilgan kislotalardan vodorodni siqib chiqaradi.",
+    "quiz": [
+      {
+        "qUz": "Soda (Na2CO3) ga kislota qo‘shilganda qaysi gaz ajraladi?",
+        "optionsUz": [
+          "H2",
+          "O2",
+          "CO2",
+          "Cl2"
+        ],
+        "answer": 2,
+        "explainUz": "Na2CO3 + 2HCl → 2NaCl + H2O + CO2↑."
+      },
+      {
+        "qUz": "Rux xlorid kislota bilan reaksiyaga kirishganda qaysi gaz ajraladi?",
+        "optionsUz": [
+          "Vodorod",
+          "Kislorod",
+          "Karbonat angidrid",
+          "Azot"
+        ],
+        "answer": 0,
+        "explainUz": "Zn + 2HCl → ZnCl2 + H2↑. Vodorod yonuvchi!"
+      }
+    ]
+  },
+  {
+    "id": "lw-metals",
+    "titleUz": "Metallarning faollik qatori",
+    "grade": 8,
+    "status": "tekshiruvda",
+    "durationMin": 20,
+    "level": 2,
+    "goalUz": "Metallarning kislota va tuz eritmalari bilan reaksiyasini solishtirib, faolligini aniqlash.",
+    "theoryUz": "Faollik qatorida chaproqda turgan metall o‘ngdagi metallni uning tuzi eritmasidan siqib chiqaradi (Fe + CuSO4 → FeSO4 + Cu). Vodoroddan chapda turgan metallar suyultirilgan kislotalardan vodorod ajratadi; metall qancha faol bo‘lsa, reaksiya shuncha shiddatli.",
+    "reagents": [
+      "r-mg",
+      "r-zn",
+      "r-fe",
+      "r-hcl",
+      "r-cuso4"
+    ],
+    "steps": [
+      {
+        "textUz": "1-probirka: magniy lentasini soling va 2 ml HCl quying — gaz shiddatli ajraladi.",
+        "completeWhen": {
+          "reaction": "mg-hcl"
+        }
+      },
+      {
+        "textUz": "2-probirka: rux granulasini soling va 2 ml HCl quying — gaz sekinroq ajraladi.",
+        "completeWhen": {
+          "reaction": "zn-hcl"
+        }
+      },
+      {
+        "textUz": "3-probirka: temir mixni soling va 2 ml CuSO4 quying — mix sirti qizil misga qoplanadi.",
+        "completeWhen": {
+          "reaction": "fe-cuso4"
+        }
+      },
+      {
+        "textUz": "4-probirka: rux granulasiga 2 ml CuSO4 quying.",
+        "completeWhen": {
+          "reaction": "zn-cuso4"
+        }
+      },
+      {
+        "textUz": "Xulosa: Mg, Zn va Fe ni faolligi bo‘yicha tartiblab, jurnalga yozing."
+      }
+    ],
+    "expectedReactions": [
+      "mg-hcl",
+      "zn-hcl",
+      "fe-cuso4",
+      "zn-cuso4"
+    ],
+    "quiz": [
+      {
+        "qUz": "Qaysi metall xlorid kislota bilan eng shiddatli reaksiyaga kirishadi?",
+        "optionsUz": [
+          "Mis",
+          "Rux",
+          "Magniy",
+          "Temir"
+        ],
+        "answer": 2,
+        "explainUz": "Magniy faollik qatorida ruxdan chapda — u eng faol."
+      },
+      {
+        "qUz": "Fe + CuSO4 reaksiyasida temir sirtida nima hosil bo‘ladi?",
+        "optionsUz": [
+          "Oq cho‘kma",
+          "Qizil mis qatlami",
+          "Vodorod pufakchalari",
+          "Qora oksid"
+        ],
+        "answer": 1,
+        "explainUz": "Temir misdan faolroq, shuning uchun misni tuzidan siqib chiqaradi."
+      },
+      {
+        "qUz": "Mis xlorid kislotadan vodorodni siqib chiqaradimi?",
+        "optionsUz": [
+          "Ha",
+          "Yo‘q"
+        ],
+        "answer": 1,
+        "explainUz": "Mis faollik qatorida vodoroddan o‘ngda turadi."
+      }
+    ]
+  },
+  {
+    "id": "lw-sulfuric",
+    "titleUz": "Sulfat kislotaning kimyoviy xossalari",
+    "grade": 8,
+    "status": "tekshiruvda",
+    "durationMin": 25,
+    "level": 3,
+    "goalUz": "Suyultirilgan sulfat kislotaning ishqor, metall, asosli oksid va bariy tuzi bilan reaksiyalarini kuzatish.",
+    "theoryUz": "Suyultirilgan sulfat kislota — kuchli ikki negizli kislota. U ishqorlarni neytrallaydi, faol metallar bilan vodorod ajratadi, asosli oksidlarni eritadi. Sulfat ioni bariy ioni bilan oq BaSO4 cho‘kmasini beradi — bu uning sifat reaksiyasi.",
+    "reagents": [
+      "r-h2so4",
+      "r-naoh",
+      "r-phph",
+      "r-zn",
+      "r-cuo",
+      "r-bacl2"
+    ],
+    "steps": [
+      {
+        "textUz": "1-probirka: 2 ml NaOH + 1–2 tomchi fenolftalein, so‘ng H2SO4 ni tomchilab qo‘shing — pushti rang yo‘qoladi.",
+        "completeWhen": {
+          "reaction": "neutralization-h2so4-naoh"
+        }
+      },
+      {
+        "textUz": "2-probirka: rux granulasiga 2 ml H2SO4 quying — vodorod ajraladi.",
+        "completeWhen": {
+          "reaction": "zn-h2so4"
+        }
+      },
+      {
+        "textUz": "3-probirka: CuO kukuniga 2 ml H2SO4 quying va lampada qizdiring — eritma ko‘karadi.",
+        "completeWhen": {
+          "reaction": "cuo-h2so4"
+        }
+      },
+      {
+        "textUz": "4-probirka: 2 ml H2SO4 ga 2 ml BaCl2 quying — oq cho‘kma.",
+        "completeWhen": {
+          "reaction": "precip-bacl2-h2so4"
+        }
+      }
+    ],
+    "expectedReactions": [
+      "neutralization-h2so4-naoh",
+      "zn-h2so4",
+      "cuo-h2so4",
+      "precip-bacl2-h2so4"
+    ],
+    "quiz": [
+      {
+        "qUz": "Sulfat kislotaga sifat reaksiya uchun qaysi reaktiv ishlatiladi?",
+        "optionsUz": [
+          "AgNO3",
+          "BaCl2",
+          "NaOH",
+          "Fenolftalein"
+        ],
+        "answer": 1,
+        "explainUz": "Ba^2+ + SO4^2- → BaSO4↓ — oq cho‘kma."
+      },
+      {
+        "qUz": "CuO sulfat kislotada eriganda eritma qanday rangga kiradi?",
+        "optionsUz": [
+          "Ko‘k",
+          "Qizil",
+          "Rangsiz",
+          "Sariq"
+        ],
+        "answer": 0,
+        "explainUz": "Mis(II) sulfat eritmasi ko‘k rangli."
+      },
+      {
+        "qUz": "Kislotani suyultirishda qaysi qoida to‘g‘ri?",
+        "optionsUz": [
+          "Suvni kislotaga quyish",
+          "Kislotani suvga ingichka oqimda quyish",
+          "Ikkalasi bir xil"
+        ],
+        "answer": 1,
+        "explainUz": "Kislota suvga quyiladi — aks holda qaynab, sachrab ketishi mumkin."
+      }
+    ]
+  },
+  {
+    "id": "lw-carbonates",
+    "titleUz": "Karbonatlar va karbonat angidrid",
+    "grade": 9,
+    "status": "tekshiruvda",
+    "durationMin": 15,
+    "level": 1,
+    "goalUz": "Kalsiy karbonatning hosil bo‘lishi va kislotalar ta’sirida CO2 ajralishini kuzatish.",
+    "theoryUz": "Kalsiy karbonat (marmar, bo‘r) suvda erimaydi. Eriydigan karbonatlar kalsiy tuzlari bilan oq CaCO3 cho‘kmasini beradi. Barcha karbonatlar kislotalar bilan CO2 ajratadi — bu karbonat ioniga sifat reaksiya.",
+    "reagents": [
+      "r-na2co3",
+      "r-cacl2",
+      "r-caco3",
+      "r-hcl"
+    ],
+    "steps": [
+      {
+        "textUz": "1-probirka: 2 ml Na2CO3 + 2 ml CaCl2 — oq cho‘kma hosil bo‘ladi.",
+        "completeWhen": {
+          "reaction": "precip-na2co3-cacl2"
+        }
+      },
+      {
+        "textUz": "2-probirka: marmar bo‘lakchasiga 3 ml HCl quying — CO2 pufakchalari ajraladi.",
+        "completeWhen": {
+          "reaction": "caco3-hcl"
+        }
+      },
+      {
+        "textUz": "1-probirkadagi cho‘kmaga HCl qo‘shing — cho‘kma gaz ajratib eriydi."
+      }
+    ],
+    "expectedReactions": [
+      "precip-na2co3-cacl2",
+      "caco3-hcl"
+    ],
+    "quiz": [
+      {
+        "qUz": "Marmarning kimyoviy formulasi qaysi?",
+        "optionsUz": [
+          "CaCl2",
+          "CaCO3",
+          "CaO",
+          "Na2CO3"
+        ],
+        "answer": 1,
+        "explainUz": "Marmar, bo‘r va ohaktosh — kalsiy karbonat, CaCO3."
+      },
+      {
+        "qUz": "Karbonatlarga kislota ta’sir ettirilganda qaysi gaz ajraladi?",
+        "optionsUz": [
+          "CO2",
+          "H2",
+          "O2",
+          "SO2"
+        ],
+        "answer": 0,
+        "explainUz": "CO3^2- + 2H+ → H2O + CO2↑."
+      }
+    ]
+  }
+]

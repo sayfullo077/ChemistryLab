@@ -1,0 +1,14 @@
+node_modules
+dist
+test-results
+playwright-report
+.git
+.github
+.vscode
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
+deploy/*.md

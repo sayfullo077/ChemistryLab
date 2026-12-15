@@ -1,0 +1,512 @@
+[
+  {
+    "id": "hcl",
+    "formula": "HCl",
+    "nameUz": "Xlorid kislota",
+    "phase": "aq",
+    "ph": "veryAcidic",
+    "molarMass": 36.46,
+    "hazardUz": "O‘yuvchi. Teri va ko‘zga tegishidan saqlaning.",
+    "sources": [
+      {
+        "title": "PubChem: Hydrochloric acid",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrochloric-acid"
+      }
+    ]
+  },
+  {
+    "id": "naoh",
+    "formula": "NaOH",
+    "nameUz": "Natriy gidroksid (o‘yuvchi natriy)",
+    "phase": "aq",
+    "ph": "basic",
+    "molarMass": 39.997,
+    "hazardUz": "Kuchli ishqor — ko‘zga juda xavfli. Himoya ko‘zoynagi majburiy.",
+    "sources": [
+      {
+        "title": "PubChem: Sodium hydroxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-hydroxide"
+      }
+    ]
+  },
+  {
+    "id": "nacl",
+    "formula": "NaCl",
+    "nameUz": "Natriy xlorid",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 58.44,
+    "sources": [
+      {
+        "title": "PubChem: Sodium chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-chloride"
+      }
+    ]
+  },
+  {
+    "id": "h2o",
+    "formula": "H2O",
+    "nameUz": "Suv",
+    "phase": "l",
+    "molarMass": 18.015,
+    "sources": [
+      {
+        "title": "PubChem: Water",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Water"
+      }
+    ]
+  },
+  {
+    "id": "agno3",
+    "formula": "AgNO3",
+    "nameUz": "Kumush nitrat",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 169.87,
+    "hazardUz": "Terini qoraytiradi, ko‘zga xavfli. Qo‘lqopda ishlang.",
+    "sources": [
+      {
+        "title": "PubChem: Silver nitrate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Silver-nitrate"
+      }
+    ]
+  },
+  {
+    "id": "agcl",
+    "formula": "AgCl",
+    "nameUz": "Kumush xlorid",
+    "phase": "s",
+    "color": "#f2f2ee",
+    "molarMass": 143.32,
+    "sources": [
+      {
+        "title": "PubChem: Silver chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Silver-chloride"
+      },
+      {
+        "title": "CRC Handbook of Chemistry and Physics — Physical Constants of Inorganic Compounds (suvda eruvchanlik)"
+      }
+    ]
+  },
+  {
+    "id": "nano3",
+    "formula": "NaNO3",
+    "nameUz": "Natriy nitrat",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 84.994,
+    "sources": [
+      {
+        "title": "PubChem: Sodium nitrate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-nitrate"
+      }
+    ]
+  },
+  {
+    "id": "bacl2",
+    "formula": "BaCl2",
+    "nameUz": "Bariy xlorid",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 208.23,
+    "hazardUz": "Zaharli! Og‘izga tushishiga yo‘l qo‘ymang, ishdan so‘ng qo‘lni yuving.",
+    "sources": [
+      {
+        "title": "PubChem: Barium chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Barium-chloride"
+      }
+    ]
+  },
+  {
+    "id": "na2so4",
+    "formula": "Na2SO4",
+    "nameUz": "Natriy sulfat",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 142.04,
+    "sources": [
+      {
+        "title": "PubChem: Sodium sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "baso4",
+    "formula": "BaSO4",
+    "nameUz": "Bariy sulfat",
+    "phase": "s",
+    "color": "#fbfbfb",
+    "molarMass": 233.39,
+    "sources": [
+      {
+        "title": "PubChem: Barium sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Barium-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "cuso4",
+    "formula": "CuSO4",
+    "nameUz": "Mis(II) sulfat",
+    "phase": "aq",
+    "color": "#3f9be0",
+    "ph": "acidic",
+    "molarMass": 159.61,
+    "hazardUz": "Zararli, yutib yuborilsa zaharli. Qo‘lni yuving.",
+    "sources": [
+      {
+        "title": "PubChem: Copper(II) sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper-II-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "cuoh2",
+    "formula": "Cu(OH)2",
+    "nameUz": "Mis(II) gidroksid",
+    "phase": "s",
+    "color": "#2f86d6",
+    "molarMass": 97.56,
+    "sources": [
+      {
+        "title": "PubChem: Copper(II) hydroxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper-II-hydroxide"
+      }
+    ]
+  },
+  {
+    "id": "cuo",
+    "formula": "CuO",
+    "nameUz": "Mis(II) oksid",
+    "phase": "s",
+    "color": "#1b1b1b",
+    "molarMass": 79.545,
+    "sources": [
+      {
+        "title": "PubChem: Cupric oxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Cupric-oxide"
+      }
+    ]
+  },
+  {
+    "id": "fecl3",
+    "formula": "FeCl3",
+    "nameUz": "Temir(III) xlorid",
+    "phase": "aq",
+    "color": "#c98a1b",
+    "ph": "veryAcidic",
+    "molarMass": 162.2,
+    "hazardUz": "O‘yuvchi, teri va kiyimni bo‘yaydi.",
+    "sources": [
+      {
+        "title": "PubChem: Ferric chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Ferric-chloride"
+      }
+    ]
+  },
+  {
+    "id": "feoh3",
+    "formula": "Fe(OH)3",
+    "nameUz": "Temir(III) gidroksid",
+    "phase": "s",
+    "color": "#8a3b12",
+    "molarMass": 106.87,
+    "sources": [
+      {
+        "title": "PubChem: Ferric hydroxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Ferric-hydroxide"
+      }
+    ]
+  },
+  {
+    "id": "na2co3",
+    "formula": "Na2CO3",
+    "nameUz": "Natriy karbonat (soda)",
+    "phase": "aq",
+    "ph": "basic",
+    "molarMass": 105.99,
+    "hazardUz": "Ko‘zni qitiqlaydi.",
+    "sources": [
+      {
+        "title": "PubChem: Sodium carbonate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-carbonate"
+      }
+    ]
+  },
+  {
+    "id": "nahco3",
+    "formula": "NaHCO3",
+    "nameUz": "Natriy gidrokarbonat",
+    "phase": "aq",
+    "ph": "weaklyBasic",
+    "molarMass": 84.007,
+    "sources": [
+      {
+        "title": "PubChem: Sodium bicarbonate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-bicarbonate"
+      }
+    ]
+  },
+  {
+    "id": "co2",
+    "formula": "CO2",
+    "nameUz": "Karbonat angidrid (uglerod(IV) oksid)",
+    "phase": "g",
+    "molarMass": 44.009,
+    "sources": [
+      {
+        "title": "PubChem: Carbon dioxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Carbon-dioxide"
+      }
+    ]
+  },
+  {
+    "id": "zn",
+    "formula": "Zn",
+    "nameUz": "Rux (granula)",
+    "phase": "s",
+    "color": "#a3abb3",
+    "molarMass": 65.38,
+    "sources": [
+      {
+        "title": "PubChem: Zinc",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Zinc"
+      }
+    ]
+  },
+  {
+    "id": "zncl2",
+    "formula": "ZnCl2",
+    "nameUz": "Rux xlorid",
+    "phase": "aq",
+    "ph": "acidic",
+    "molarMass": 136.3,
+    "sources": [
+      {
+        "title": "PubChem: Zinc chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Zinc-chloride"
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "formula": "H2",
+    "nameUz": "Vodorod",
+    "phase": "g",
+    "molarMass": 2.016,
+    "hazardUz": "Yonuvchi gaz! Alangaga yaqinlashtirmang.",
+    "sources": [
+      {
+        "title": "PubChem: Hydrogen",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrogen"
+      }
+    ]
+  },
+  {
+    "id": "phenolphthalein",
+    "formula": "C20H14O4",
+    "nameUz": "Fenolftalein",
+    "phase": "aq",
+    "molarMass": 318.32,
+    "indicator": {
+      "veryAcidic": "none",
+      "acidic": "none",
+      "neutral": "none",
+      "weaklyBasic": "#f6c9dd",
+      "basic": "#d6157f"
+    },
+    "hazardUz": "Spirtli eritma — yonuvchan.",
+    "sources": [
+      {
+        "title": "PubChem: Phenolphthalein",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Phenolphthalein"
+      },
+      {
+        "title": "IUPAC Gold Book / CRC: kislota-asos indikatorlari (fenolftalein: pH 8,2–10 rangsiz → pushti)"
+      }
+    ]
+  },
+  {
+    "id": "methylorange",
+    "formula": "C14H14N3NaO3S",
+    "nameUz": "Metiloranj",
+    "phase": "aq",
+    "molarMass": 327.33,
+    "indicator": {
+      "veryAcidic": "#d42a3a",
+      "acidic": "#ee8a22",
+      "neutral": "#f1c232",
+      "weaklyBasic": "#f1c232",
+      "basic": "#f1c232"
+    },
+    "sources": [
+      {
+        "title": "PubChem: Methyl orange",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Methyl-orange"
+      },
+      {
+        "title": "CRC Handbook: Acid-base indicators (metiloranj: pH 3,1 qizil → 4,4 sariq)"
+      }
+    ]
+  },
+  {
+    "id": "h2so4",
+    "formula": "H2SO4",
+    "nameUz": "Sulfat kislota (suyultirilgan)",
+    "phase": "aq",
+    "ph": "veryAcidic",
+    "molarMass": 98.08,
+    "hazardUz": "O‘yuvchi kislota! Faqat suyultirilgan eritma; teri va ko‘zga tegishidan saqlaning.",
+    "sources": [
+      {
+        "title": "PubChem: Sulfuric acid",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sulfuric-acid"
+      }
+    ]
+  },
+  {
+    "id": "hno3",
+    "formula": "HNO3",
+    "nameUz": "Nitrat kislota",
+    "phase": "aq",
+    "ph": "veryAcidic",
+    "molarMass": 63.01,
+    "hazardUz": "O‘yuvchi kislota, teri va ko‘zga xavfli.",
+    "sources": [
+      {
+        "title": "PubChem: Nitric acid",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Nitric-acid"
+      }
+    ]
+  },
+  {
+    "id": "mg",
+    "formula": "Mg",
+    "nameUz": "Magniy (lenta)",
+    "phase": "s",
+    "color": "#c9cdd1",
+    "molarMass": 24.305,
+    "hazardUz": "Yonuvchan metall — alangaga yaqinlashtirmang.",
+    "sources": [
+      {
+        "title": "PubChem: Magnesium",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Magnesium"
+      }
+    ]
+  },
+  {
+    "id": "mgcl2",
+    "formula": "MgCl2",
+    "nameUz": "Magniy xlorid",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 95.21,
+    "sources": [
+      {
+        "title": "PubChem: Magnesium chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Magnesium-chloride"
+      }
+    ]
+  },
+  {
+    "id": "mgso4",
+    "formula": "MgSO4",
+    "nameUz": "Magniy sulfat",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 120.37,
+    "sources": [
+      {
+        "title": "PubChem: Magnesium sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Magnesium-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "znso4",
+    "formula": "ZnSO4",
+    "nameUz": "Rux sulfat",
+    "phase": "aq",
+    "ph": "acidic",
+    "molarMass": 161.44,
+    "sources": [
+      {
+        "title": "PubChem: Zinc sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Zinc-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "fe",
+    "formula": "Fe",
+    "nameUz": "Temir (qirindi/mix)",
+    "phase": "s",
+    "color": "#6b7075",
+    "molarMass": 55.845,
+    "sources": [
+      {
+        "title": "PubChem: Iron",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Iron"
+      }
+    ]
+  },
+  {
+    "id": "feso4",
+    "formula": "FeSO4",
+    "nameUz": "Temir(II) sulfat",
+    "phase": "aq",
+    "ph": "acidic",
+    "color": "#cfe3c4",
+    "molarMass": 151.91,
+    "sources": [
+      {
+        "title": "PubChem: Ferrous sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Ferrous-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "cu",
+    "formula": "Cu",
+    "nameUz": "Mis",
+    "phase": "s",
+    "color": "#b5653a",
+    "molarMass": 63.546,
+    "sources": [
+      {
+        "title": "PubChem: Copper",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper"
+      }
+    ]
+  },
+  {
+    "id": "caco3",
+    "formula": "CaCO3",
+    "nameUz": "Kalsiy karbonat (marmar, bo‘r)",
+    "phase": "s",
+    "color": "#f1f0ea",
+    "molarMass": 100.09,
+    "sources": [
+      {
+        "title": "PubChem: Calcium carbonate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Calcium-carbonate"
+      }
+    ]
+  },
+  {
+    "id": "cacl2",
+    "formula": "CaCl2",
+    "nameUz": "Kalsiy xlorid",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 110.98,
+    "hazardUz": "Ko‘zni qitiqlaydi.",
+    "sources": [
+      {
+        "title": "PubChem: Calcium chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Calcium-chloride"
+      }
+    ]
+  }
+]

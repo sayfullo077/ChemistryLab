@@ -1,0 +1,24 @@
+# bog'liqliklar va build natijalari
+node_modules/
+dist/
+*.tsbuildinfo
+
+# testlar
+test-results/
+playwright-report/
+playwright/.cache/
+coverage/
+
+# maxfiy sozlamalar (namuna: .env.example)
+.env
+.env.*
+!.env.example
+
+# tizim va muharrir fayllari
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

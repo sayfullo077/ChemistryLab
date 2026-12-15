@@ -1,0 +1,1074 @@
+{
+  "ru": {
+    "substances": {
+      "hcl": {
+        "name": "Соляная кислота",
+        "hazard": "Едкое вещество. Берегите кожу и глаза."
+      },
+      "naoh": {
+        "name": "Гидроксид натрия (едкий натр)",
+        "hazard": "Сильная щёлочь — очень опасна для глаз. Защитные очки обязательны."
+      },
+      "nacl": {
+        "name": "Хлорид натрия"
+      },
+      "h2o": {
+        "name": "Вода"
+      },
+      "agno3": {
+        "name": "Нитрат серебра",
+        "hazard": "Окрашивает кожу в чёрный цвет, опасен для глаз. Работайте в перчатках."
+      },
+      "agcl": {
+        "name": "Хлорид серебра"
+      },
+      "nano3": {
+        "name": "Нитрат натрия"
+      },
+      "bacl2": {
+        "name": "Хлорид бария",
+        "hazard": "Ядовито! Не допускайте попадания в рот, после работы вымойте руки."
+      },
+      "na2so4": {
+        "name": "Сульфат натрия"
+      },
+      "baso4": {
+        "name": "Сульфат бария"
+      },
+      "cuso4": {
+        "name": "Сульфат меди(II)",
+        "hazard": "Вредно, ядовито при проглатывании. Вымойте руки."
+      },
+      "cuoh2": {
+        "name": "Гидроксид меди(II)"
+      },
+      "cuo": {
+        "name": "Оксид меди(II)"
+      },
+      "fecl3": {
+        "name": "Хлорид железа(III)",
+        "hazard": "Едкое вещество, окрашивает кожу и одежду."
+      },
+      "feoh3": {
+        "name": "Гидроксид железа(III)"
+      },
+      "na2co3": {
+        "name": "Карбонат натрия (сода)",
+        "hazard": "Раздражает глаза."
+      },
+      "nahco3": {
+        "name": "Гидрокарбонат натрия"
+      },
+      "co2": {
+        "name": "Углекислый газ (оксид углерода(IV))"
+      },
+      "zn": {
+        "name": "Цинк (гранулы)"
+      },
+      "zncl2": {
+        "name": "Хлорид цинка"
+      },
+      "h2": {
+        "name": "Водород",
+        "hazard": "Горючий газ! Не подносите к пламени."
+      },
+      "phenolphthalein": {
+        "name": "Фенолфталеин",
+        "hazard": "Спиртовой раствор — легковоспламеняющийся."
+      },
+      "methylorange": {
+        "name": "Метиловый оранжевый"
+      },
+      "h2so4": {
+        "name": "Серная кислота (разбавленная)",
+        "hazard": "Едкая кислота! Только разбавленный раствор; берегите кожу и глаза."
+      },
+      "hno3": {
+        "name": "Азотная кислота",
+        "hazard": "Едкая кислота, опасна для кожи и глаз."
+      },
+      "mg": {
+        "name": "Магний (лента)",
+        "hazard": "Горючий металл — не подносите к пламени."
+      },
+      "mgcl2": {
+        "name": "Хлорид магния"
+      },
+      "mgso4": {
+        "name": "Сульфат магния"
+      },
+      "znso4": {
+        "name": "Сульфат цинка"
+      },
+      "fe": {
+        "name": "Железо (стружка/гвоздь)"
+      },
+      "feso4": {
+        "name": "Сульфат железа(II)"
+      },
+      "cu": {
+        "name": "Медь"
+      },
+      "caco3": {
+        "name": "Карбонат кальция (мрамор, мел)"
+      },
+      "cacl2": {
+        "name": "Хлорид кальция",
+        "hazard": "Раздражает глаза."
+      }
+    },
+    "reagents": {
+      "r-hcl": "HCl 1 M",
+      "r-naoh": "NaOH 1 M",
+      "r-nacl": "NaCl 0,5 M",
+      "r-agno3": "AgNO3 0,1 M",
+      "r-bacl2": "BaCl2 0,5 M",
+      "r-na2so4": "Na2SO4 0,5 M",
+      "r-cuso4": "CuSO4 0,5 M",
+      "r-fecl3": "FeCl3 0,5 M",
+      "r-na2co3": "Na2CO3 0,5 M",
+      "r-zn": "Zn гранула",
+      "r-phph": "Фенолфталеин",
+      "r-mo": "Метилоранж",
+      "r-h2so4": "H2SO4 0,5 M",
+      "r-cacl2": "CaCl2 0,5 M",
+      "r-mg": "Mg лента",
+      "r-fe": "Fe гвоздь",
+      "r-caco3": "CaCO3 мрамор",
+      "r-cuo": "CuO порошок"
+    },
+    "reactions": {
+      "neutralization-hcl-naoh": {
+        "title": "Нейтрализация: соляная кислота + гидроксид натрия",
+        "type": "обмен (нейтрализация)",
+        "observation": "Внешних изменений почти нет, раствор слегка нагревается. Если добавлен фенолфталеин, малиновая окраска исчезает при полной нейтрализации щёлочи.",
+        "safety": "Работайте с кислотой и щёлочью в защитных очках и перчатках. Добавляйте по каплям, перемешивая.",
+        "concentration": "разбавленные растворы 0,1–1 M",
+        "note": "Комнатная температура, катализатор не требуется"
+      },
+      "precip-agno3-nacl": {
+        "title": "Осадок хлорида серебра (качественная реакция на хлорид-ион)",
+        "type": "ионный обмен",
+        "observation": "Выпадает белый творожистый осадок. На свету постепенно темнеет.",
+        "safety": "AgNO3 окрашивает кожу в чёрный цвет — наденьте перчатки. Отходы сливайте в отдельную ёмкость, не в раковину.",
+        "concentration": "0,1 M AgNO3, 0,1–0,5 M NaCl",
+        "note": "Комнатная температура"
+      },
+      "precip-bacl2-na2so4": {
+        "title": "Осадок сульфата бария (качественная реакция на сульфат-ион)",
+        "type": "ионный обмен",
+        "observation": "Образуется белый мелкокристаллический осадок, нерастворимый в кислотах.",
+        "safety": "Растворимые соли бария ядовиты! Не допускайте попадания в рот, после работы вымойте руки с мылом.",
+        "concentration": "растворы 0,1–0,5 M",
+        "note": "Комнатная температура"
+      },
+      "precip-cuso4-naoh": {
+        "title": "Осадок гидроксида меди(II)",
+        "type": "ионный обмен",
+        "observation": "Образуется голубой студенистый осадок, раствор обесцвечивается.",
+        "safety": "NaOH очень опасен для глаз — наденьте очки. Соли меди вредны.",
+        "concentration": "0,5 M CuSO4, 1 M NaOH",
+        "note": "Комнатная температура"
+      },
+      "decomp-cuoh2": {
+        "title": "Разложение гидроксида меди(II) при нагревании",
+        "type": "разложение",
+        "observation": "При нагревании голубой осадок чернеет — образуется чёрный осадок оксида меди(II).",
+        "safety": "Держите пробирку в держателе отверстием от себя и окружающих, сначала равномерно прогрейте всю пробирку — раствор может выплеснуться.",
+        "note": "Нагревание (в пламени спиртовки, выше ~80 °C)"
+      },
+      "precip-fecl3-naoh": {
+        "title": "Осадок гидроксида железа(III)",
+        "type": "ионный обмен",
+        "observation": "Выпадает бурый (ржавый) студенистый осадок.",
+        "safety": "NaOH очень опасен для глаз — наденьте очки. FeCl3 окрашивает кожу и одежду.",
+        "concentration": "0,5 M FeCl3, 1 M NaOH",
+        "note": "Комнатная температура"
+      },
+      "carbonate-hcl-step1": {
+        "title": "Сода + кислота (1-я стадия): образование гидрокарбоната",
+        "type": "ионный обмен",
+        "observation": "При недостатке кислоты газ сначала не выделяется: карбонат переходит в гидрокарбонат.",
+        "safety": "Добавляйте кислоту по каплям.",
+        "concentration": "при недостатке кислоты (медленное добавление по каплям)",
+        "note": "Комнатная температура"
+      },
+      "carbonate-hcl-step2": {
+        "title": "Гидрокарбонат + кислота: выделение углекислого газа",
+        "type": "ионный обмен (выделение газа)",
+        "observation": "Бурное «вскипание» — выделяются пузырьки бесцветного газа без запаха (CO2).",
+        "safety": "Не заполняйте сосуд больше чем наполовину, чтобы пена не перелилась.",
+        "concentration": "при избытке кислоты",
+        "note": "Комнатная температура"
+      },
+      "zn-hcl": {
+        "title": "Цинк + соляная кислота: выделение водорода",
+        "type": "замещение (окислительно-восстановительная)",
+        "observation": "На поверхности цинка выделяются пузырьки бесцветного газа (водорода), гранула постепенно уменьшается.",
+        "safety": "Водород горюч и образует с воздухом взрывоопасную смесь — работайте вдали от огня!",
+        "concentration": "1 M HCl, гранула цинка",
+        "note": "Комнатная температура"
+      },
+      "neutralization-h2so4-naoh": {
+        "title": "Нейтрализация: серная кислота + гидроксид натрия",
+        "type": "обмен (нейтрализация)",
+        "observation": "Внешних изменений почти нет, раствор нагревается. Если добавлен фенолфталеин, малиновая окраска исчезает при нейтрализации щёлочи.",
+        "safety": "Работайте с серной кислотой и щёлочью только в очках и перчатках; добавляйте по каплям.",
+        "concentration": "0,5 M H2SO4, 1 M NaOH (щёлочь в достаточном количестве)",
+        "note": "Комнатная температура, катализатор не требуется"
+      },
+      "precip-bacl2-h2so4": {
+        "title": "Осадок сульфата бария: качественная реакция на серную кислоту",
+        "type": "ионный обмен",
+        "observation": "Выпадает белый мелкокристаллический осадок, нерастворимый в кислоте.",
+        "safety": "Растворимые соли бария ядовиты, серная кислота едкая — работайте в перчатках и очках.",
+        "concentration": "растворы 0,5 M",
+        "note": "Комнатная температура"
+      },
+      "precip-agno3-hcl": {
+        "title": "Осадок хлорида серебра: качественная реакция на соляную кислоту",
+        "type": "ионный обмен",
+        "observation": "Выпадает белый творожистый осадок.",
+        "safety": "AgNO3 окрашивает кожу в чёрный цвет, кислота едкая — наденьте перчатки; отходы сливайте в отдельную ёмкость.",
+        "concentration": "0,1 M AgNO3, 1 M HCl",
+        "note": "Комнатная температура"
+      },
+      "zn-h2so4": {
+        "title": "Цинк + серная кислота: выделение водорода",
+        "type": "замещение (окислительно-восстановительная)",
+        "observation": "На поверхности цинка выделяются пузырьки бесцветного газа (водорода).",
+        "safety": "Водород горюч — работайте вдали от огня. Используйте только разбавленную кислоту.",
+        "concentration": "0,5 M разбавленная H2SO4",
+        "note": "Комнатная температура"
+      },
+      "mg-hcl": {
+        "title": "Магний + соляная кислота: выделение водорода",
+        "type": "замещение (окислительно-восстановительная)",
+        "observation": "Бурно выделяются пузырьки газа (водорода), магний быстро растворяется, пробирка нагревается — гораздо быстрее, чем с цинком.",
+        "safety": "Водород горюч — работайте вдали от огня. Берите немного магния.",
+        "concentration": "1 M HCl, магниевая лента",
+        "note": "Комнатная температура"
+      },
+      "mg-h2so4": {
+        "title": "Магний + серная кислота: выделение водорода",
+        "type": "замещение (окислительно-восстановительная)",
+        "observation": "Бурно выделяются пузырьки газа (водорода), магний растворяется, раствор нагревается.",
+        "safety": "Водород горюч — работайте вдали от огня.",
+        "concentration": "0,5 M разбавленная H2SO4",
+        "note": "Комнатная температура"
+      },
+      "fe-cuso4": {
+        "title": "Железо вытесняет медь из её соли",
+        "type": "замещение (окислительно-восстановительная)",
+        "observation": "Поверхность железа покрывается красно-бурым слоем меди (осадок меди), голубая окраска раствора постепенно ослабевает и становится зеленоватой.",
+        "safety": "Соли меди вредны — работайте в перчатках, после работы вымойте руки.",
+        "concentration": "0,5 M CuSO4, чистый железный гвоздь или стружка",
+        "note": "Комнатная температура; подождите несколько минут"
+      },
+      "zn-cuso4": {
+        "title": "Цинк вытесняет медь из её соли",
+        "type": "замещение (окислительно-восстановительная)",
+        "observation": "На поверхности цинка образуется красно-бурый осадок меди, голубая окраска раствора ослабевает.",
+        "safety": "Соли меди вредны — работайте в перчатках, после работы вымойте руки.",
+        "concentration": "0,5 M CuSO4, гранула цинка",
+        "note": "Комнатная температура"
+      },
+      "precip-na2co3-cacl2": {
+        "title": "Осадок карбоната кальция",
+        "type": "ионный обмен",
+        "observation": "Выпадает белый мутный (мелоподобный) осадок.",
+        "safety": "Растворы раздражают глаза — работайте в очках.",
+        "concentration": "растворы 0,5 M",
+        "note": "Комнатная температура"
+      },
+      "caco3-hcl": {
+        "title": "Мрамор + соляная кислота: выделение углекислого газа",
+        "type": "ионный обмен (выделение газа)",
+        "observation": "На поверхности мрамора выделяются пузырьки бесцветного газа без запаха (CO2), кусочек постепенно растворяется.",
+        "safety": "Кислота едкая — работайте в очках. Не заполняйте сосуд больше чем наполовину, чтобы пена не перелилась.",
+        "concentration": "1 M HCl, кусочек мрамора",
+        "note": "Комнатная температура"
+      },
+      "cuo-h2so4": {
+        "title": "Оксид меди(II) + серная кислота (при нагревании)",
+        "type": "обмен (основный оксид + кислота)",
+        "observation": "При нагревании чёрный порошок растворяется и раствор становится голубым (образуется сульфат меди(II)).",
+        "safety": "При нагревании кислого раствора не направляйте пробирку на людей, не доводите до кипения.",
+        "concentration": "0,5 M H2SO4, порошок оксида меди(II)",
+        "note": "Нагревание (на спиртовке, выше ~60 °C)"
+      }
+    },
+    "labworks": {
+      "lw-neutralization": {
+        "title": "Реакция нейтрализации",
+        "goal": "Наблюдать нейтрализацию щёлочи кислотой с помощью индикатора.",
+        "steps": [
+          "Налейте в пробирку 2 мл раствора NaOH.",
+          "Добавьте 1–2 капли фенолфталеина — раствор окрасится в малиновый цвет.",
+          "Добавляйте раствор HCl по каплям (или по 0,5 мл), пока окраска не исчезнет.",
+          "Запишите показание термометра: раствор немного нагрелся."
+        ],
+        "theory": "Кислота и щёлочь взаимодействуют с образованием соли и воды — это нейтрализация. В щелочной среде фенолфталеин малиновый, в нейтральной и кислой — бесцветный, поэтому исчезновение окраски показывает конец нейтрализации.",
+        "quiz": [
+          {
+            "q": "Что образуется в реакции нейтрализации?",
+            "options": [
+              "Соль и вода",
+              "Газ и осадок",
+              "Только вода",
+              "Оксид и водород"
+            ],
+            "explain": "Кислота + щёлочь → соль + вода (например, HCl + NaOH → NaCl + H2O)."
+          },
+          {
+            "q": "Какого цвета фенолфталеин в щелочной среде?",
+            "options": [
+              "Бесцветный",
+              "Малиновый",
+              "Жёлтый",
+              "Синий"
+            ],
+            "explain": "Фенолфталеин малиновый в щёлочи и бесцветный в кислой и нейтральной среде."
+          },
+          {
+            "q": "Нейтрализация — экзотермическая реакция?",
+            "options": [
+              "Да, выделяется теплота",
+              "Нет, теплота поглощается",
+              "Теплота не меняется"
+            ],
+            "explain": "При нейтрализации сильной кислоты сильной щёлочью выделяется ≈57 кДж/моль."
+          }
+        ]
+      },
+      "lw-precipitates": {
+        "title": "Ионный обмен: образование осадков",
+        "goal": "Наблюдать реакции, идущие с образованием осадка.",
+        "steps": [
+          "Пробирка 1: 2 мл CuSO4 + 2 мл NaOH — голубой осадок.",
+          "Пробирка 2: 2 мл AgNO3 + 2 мл NaCl — белый творожистый осадок.",
+          "Пробирка 3: 2 мл BaCl2 + 2 мл Na2SO4 — белый мелкий осадок.",
+          "Пробирка 4: 2 мл FeCl3 + 5 мл NaOH — бурый осадок.",
+          "Нагрейте пробирку с гидроксидом меди(II) на спиртовке — осадок почернеет."
+        ],
+        "theory": "Реакции ионного обмена в растворе идут до конца, если образуется осадок, газ или слабый электролит (вода). Цвет осадка помогает определить ион: Cu(OH)2 — голубой, Fe(OH)3 — бурый, AgCl и BaSO4 — белые.",
+        "quiz": [
+          {
+            "q": "Какой ион определяют с помощью нитрата серебра?",
+            "options": [
+              "SO4^2-",
+              "Cl^-",
+              "Cu^2+",
+              "OH^-"
+            ],
+            "explain": "Ag+ и Cl- образуют белый творожистый осадок AgCl."
+          },
+          {
+            "q": "Какого цвета осадок гидроксида меди(II)?",
+            "options": [
+              "Белый",
+              "Бурый",
+              "Голубой",
+              "Чёрный"
+            ],
+            "explain": "Cu(OH)2 — голубой студенистый осадок; при нагревании превращается в чёрный CuO."
+          },
+          {
+            "q": "Какой реактив нужен для качественной реакции на сульфат-ион?",
+            "options": [
+              "BaCl2",
+              "NaCl",
+              "NaOH",
+              "Фенолфталеин"
+            ],
+            "explain": "Ba^2+ + SO4^2- → BaSO4↓ (белый, не растворяется в кислотах)."
+          }
+        ]
+      },
+      "lw-gas": {
+        "title": "Реакции с выделением газа",
+        "goal": "Наблюдать выделение газа при реакции карбоната и металла с кислотой.",
+        "steps": [
+          "Налейте в пробирку 2 мл Na2CO3 и добавляйте HCl по каплям — сначала газ не выделяется.",
+          "Добавьте больше HCl (всего 5 мл) — выделяются пузырьки CO2.",
+          "В другую пробирку положите гранулу цинка и налейте 2 мл HCl — выделяется водород."
+        ],
+        "theory": "Карбонаты реагируют с кислотами с выделением углекислого газа (CO2). Металлы, стоящие в ряду активности левее водорода (Mg, Zn, Fe), вытесняют водород из разбавленных кислот.",
+        "quiz": [
+          {
+            "q": "Какой газ выделяется при добавлении кислоты к соде (Na2CO3)?",
+            "options": [
+              "H2",
+              "O2",
+              "CO2",
+              "Cl2"
+            ],
+            "explain": "Na2CO3 + 2HCl → 2NaCl + H2O + CO2↑."
+          },
+          {
+            "q": "Какой газ выделяется при реакции цинка с соляной кислотой?",
+            "options": [
+              "Водород",
+              "Кислород",
+              "Углекислый газ",
+              "Азот"
+            ],
+            "explain": "Zn + 2HCl → ZnCl2 + H2↑. Водород горюч!"
+          }
+        ]
+      },
+      "lw-metals": {
+        "title": "Ряд активности металлов",
+        "goal": "Сравнить реакции металлов с кислотой и растворами солей и определить их активность.",
+        "steps": [
+          "Пробирка 1: положите магниевую ленту и налейте 2 мл HCl — газ выделяется бурно.",
+          "Пробирка 2: положите гранулу цинка и налейте 2 мл HCl — газ выделяется медленнее.",
+          "Пробирка 3: положите железный гвоздь и налейте 2 мл CuSO4 — гвоздь покрывается красной медью.",
+          "Пробирка 4: налейте 2 мл CuSO4 на гранулу цинка.",
+          "Вывод: расположите Mg, Zn и Fe по активности и запишите в журнал."
+        ],
+        "theory": "Металл, стоящий в ряду активности левее, вытесняет металл, стоящий правее, из раствора его соли (Fe + CuSO4 → FeSO4 + Cu). Металлы левее водорода выделяют водород из разбавленных кислот; чем активнее металл, тем бурнее реакция.",
+        "quiz": [
+          {
+            "q": "Какой металл реагирует с соляной кислотой бурнее всего?",
+            "options": [
+              "Медь",
+              "Цинк",
+              "Магний",
+              "Железо"
+            ],
+            "explain": "Магний стоит в ряду активности левее цинка — он самый активный."
+          },
+          {
+            "q": "Что образуется на поверхности железа в реакции Fe + CuSO4?",
+            "options": [
+              "Белый осадок",
+              "Красный слой меди",
+              "Пузырьки водорода",
+              "Чёрный оксид"
+            ],
+            "explain": "Железо активнее меди, поэтому вытесняет медь из её соли."
+          },
+          {
+            "q": "Вытесняет ли медь водород из соляной кислоты?",
+            "options": [
+              "Да",
+              "Нет"
+            ],
+            "explain": "Медь стоит в ряду активности правее водорода."
+          }
+        ]
+      },
+      "lw-sulfuric": {
+        "title": "Химические свойства серной кислоты",
+        "goal": "Наблюдать реакции разбавленной серной кислоты со щёлочью, металлом, основным оксидом и солью бария.",
+        "steps": [
+          "Пробирка 1: 2 мл NaOH + 1–2 капли фенолфталеина, затем добавляйте H2SO4 по каплям — малиновая окраска исчезнет.",
+          "Пробирка 2: налейте 2 мл H2SO4 на гранулу цинка — выделяется водород.",
+          "Пробирка 3: налейте 2 мл H2SO4 на порошок CuO и нагрейте на спиртовке — раствор посинеет.",
+          "Пробирка 4: к 2 мл H2SO4 добавьте 2 мл BaCl2 — белый осадок."
+        ],
+        "theory": "Разбавленная серная кислота — сильная двухосновная кислота. Она нейтрализует щёлочи, выделяет водород с активными металлами, растворяет основные оксиды. Сульфат-ион с ионом бария даёт белый осадок BaSO4 — это качественная реакция.",
+        "quiz": [
+          {
+            "q": "Какой реактив используют для качественной реакции на серную кислоту?",
+            "options": [
+              "AgNO3",
+              "BaCl2",
+              "NaOH",
+              "Фенолфталеин"
+            ],
+            "explain": "Ba^2+ + SO4^2- → BaSO4↓ — белый осадок."
+          },
+          {
+            "q": "Какого цвета становится раствор при растворении CuO в серной кислоте?",
+            "options": [
+              "Голубой",
+              "Красный",
+              "Бесцветный",
+              "Жёлтый"
+            ],
+            "explain": "Раствор сульфата меди(II) голубой."
+          },
+          {
+            "q": "Какое правило разбавления кислоты верное?",
+            "options": [
+              "Лить воду в кислоту",
+              "Лить кислоту в воду тонкой струёй",
+              "Без разницы"
+            ],
+            "explain": "Кислоту вливают в воду — иначе раствор может вскипеть и разбрызгаться."
+          }
+        ]
+      },
+      "lw-carbonates": {
+        "title": "Карбонаты и углекислый газ",
+        "goal": "Наблюдать образование карбоната кальция и выделение CO2 под действием кислот.",
+        "steps": [
+          "Пробирка 1: 2 мл Na2CO3 + 2 мл CaCl2 — образуется белый осадок.",
+          "Пробирка 2: налейте 3 мл HCl на кусочек мрамора — выделяются пузырьки CO2.",
+          "Добавьте HCl к осадку в пробирке 1 — осадок растворяется с выделением газа."
+        ],
+        "theory": "Карбонат кальция (мрамор, мел) не растворяется в воде. Растворимые карбонаты с солями кальция дают белый осадок CaCO3. Все карбонаты с кислотами выделяют CO2 — это качественная реакция на карбонат-ион.",
+        "quiz": [
+          {
+            "q": "Какова химическая формула мрамора?",
+            "options": [
+              "CaCl2",
+              "CaCO3",
+              "CaO",
+              "Na2CO3"
+            ],
+            "explain": "Мрамор, мел и известняк — карбонат кальция, CaCO3."
+          },
+          {
+            "q": "Какой газ выделяется при действии кислоты на карбонаты?",
+            "options": [
+              "CO2",
+              "H2",
+              "O2",
+              "SO2"
+            ],
+            "explain": "CO3^2- + 2H+ → H2O + CO2↑."
+          }
+        ]
+      }
+    }
+  },
+  "en": {
+    "substances": {
+      "hcl": {
+        "name": "Hydrochloric acid",
+        "hazard": "Corrosive. Avoid contact with skin and eyes."
+      },
+      "naoh": {
+        "name": "Sodium hydroxide (caustic soda)",
+        "hazard": "Strong alkali — very dangerous to the eyes. Safety goggles are mandatory."
+      },
+      "nacl": {
+        "name": "Sodium chloride"
+      },
+      "h2o": {
+        "name": "Water"
+      },
+      "agno3": {
+        "name": "Silver nitrate",
+        "hazard": "Stains skin black, harmful to eyes. Wear gloves."
+      },
+      "agcl": {
+        "name": "Silver chloride"
+      },
+      "nano3": {
+        "name": "Sodium nitrate"
+      },
+      "bacl2": {
+        "name": "Barium chloride",
+        "hazard": "Toxic! Do not ingest; wash your hands after work."
+      },
+      "na2so4": {
+        "name": "Sodium sulfate"
+      },
+      "baso4": {
+        "name": "Barium sulfate"
+      },
+      "cuso4": {
+        "name": "Copper(II) sulfate",
+        "hazard": "Harmful, toxic if swallowed. Wash your hands."
+      },
+      "cuoh2": {
+        "name": "Copper(II) hydroxide"
+      },
+      "cuo": {
+        "name": "Copper(II) oxide"
+      },
+      "fecl3": {
+        "name": "Iron(III) chloride",
+        "hazard": "Corrosive, stains skin and clothes."
+      },
+      "feoh3": {
+        "name": "Iron(III) hydroxide"
+      },
+      "na2co3": {
+        "name": "Sodium carbonate (soda ash)",
+        "hazard": "Eye irritant."
+      },
+      "nahco3": {
+        "name": "Sodium hydrogen carbonate"
+      },
+      "co2": {
+        "name": "Carbon dioxide"
+      },
+      "zn": {
+        "name": "Zinc (granules)"
+      },
+      "zncl2": {
+        "name": "Zinc chloride"
+      },
+      "h2": {
+        "name": "Hydrogen",
+        "hazard": "Flammable gas! Keep away from flames."
+      },
+      "phenolphthalein": {
+        "name": "Phenolphthalein",
+        "hazard": "Alcoholic solution — flammable."
+      },
+      "methylorange": {
+        "name": "Methyl orange"
+      },
+      "h2so4": {
+        "name": "Sulfuric acid (dilute)",
+        "hazard": "Corrosive acid! Dilute solution only; avoid contact with skin and eyes."
+      },
+      "hno3": {
+        "name": "Nitric acid",
+        "hazard": "Corrosive acid, harmful to skin and eyes."
+      },
+      "mg": {
+        "name": "Magnesium (ribbon)",
+        "hazard": "Flammable metal — keep away from flames."
+      },
+      "mgcl2": {
+        "name": "Magnesium chloride"
+      },
+      "mgso4": {
+        "name": "Magnesium sulfate"
+      },
+      "znso4": {
+        "name": "Zinc sulfate"
+      },
+      "fe": {
+        "name": "Iron (filings/nail)"
+      },
+      "feso4": {
+        "name": "Iron(II) sulfate"
+      },
+      "cu": {
+        "name": "Copper"
+      },
+      "caco3": {
+        "name": "Calcium carbonate (marble, chalk)"
+      },
+      "cacl2": {
+        "name": "Calcium chloride",
+        "hazard": "Eye irritant."
+      }
+    },
+    "reagents": {
+      "r-hcl": "HCl 1 M",
+      "r-naoh": "NaOH 1 M",
+      "r-nacl": "NaCl 0.5 M",
+      "r-agno3": "AgNO3 0.1 M",
+      "r-bacl2": "BaCl2 0.5 M",
+      "r-na2so4": "Na2SO4 0.5 M",
+      "r-cuso4": "CuSO4 0.5 M",
+      "r-fecl3": "FeCl3 0.5 M",
+      "r-na2co3": "Na2CO3 0.5 M",
+      "r-zn": "Zn granule",
+      "r-phph": "Phenolphthalein",
+      "r-mo": "Methyl orange",
+      "r-h2so4": "H2SO4 0.5 M",
+      "r-cacl2": "CaCl2 0.5 M",
+      "r-mg": "Mg ribbon",
+      "r-fe": "Fe nail",
+      "r-caco3": "CaCO3 marble",
+      "r-cuo": "CuO powder"
+    },
+    "reactions": {
+      "neutralization-hcl-naoh": {
+        "title": "Neutralization: hydrochloric acid + sodium hydroxide",
+        "type": "double displacement (neutralization)",
+        "observation": "Almost no visible change; the solution warms slightly. With phenolphthalein, the pink colour disappears when the alkali is fully neutralized.",
+        "safety": "Wear goggles and gloves when handling acids and alkalis. Add dropwise while swirling.",
+        "concentration": "dilute 0.1–1 M solutions",
+        "note": "Room temperature, no catalyst required"
+      },
+      "precip-agno3-nacl": {
+        "title": "Silver chloride precipitate (test for chloride ions)",
+        "type": "ion exchange",
+        "observation": "A white curdy precipitate forms. It slowly darkens in light.",
+        "safety": "AgNO3 stains skin black — wear gloves. Collect waste in a separate container, not the sink.",
+        "concentration": "0.1 M AgNO3, 0.1–0.5 M NaCl",
+        "note": "Room temperature"
+      },
+      "precip-bacl2-na2so4": {
+        "title": "Barium sulfate precipitate (test for sulfate ions)",
+        "type": "ion exchange",
+        "observation": "A fine white crystalline precipitate forms; it does not dissolve in acids.",
+        "safety": "Soluble barium salts are toxic! Do not ingest; wash hands with soap after work.",
+        "concentration": "0.1–0.5 M solutions",
+        "note": "Room temperature"
+      },
+      "precip-cuso4-naoh": {
+        "title": "Copper(II) hydroxide precipitate",
+        "type": "ion exchange",
+        "observation": "A blue gelatinous precipitate forms and the solution becomes colourless.",
+        "safety": "NaOH is very dangerous to the eyes — wear goggles. Copper salts are harmful.",
+        "concentration": "0.5 M CuSO4, 1 M NaOH",
+        "note": "Room temperature"
+      },
+      "decomp-cuoh2": {
+        "title": "Thermal decomposition of copper(II) hydroxide",
+        "type": "decomposition",
+        "observation": "On heating, the blue precipitate turns black — black copper(II) oxide forms.",
+        "safety": "Hold the test tube in a holder with its mouth pointing away from everyone; first warm the whole tube evenly — the liquid may spurt out.",
+        "note": "Heating (spirit lamp flame, above ~80 °C)"
+      },
+      "precip-fecl3-naoh": {
+        "title": "Iron(III) hydroxide precipitate",
+        "type": "ion exchange",
+        "observation": "A red-brown (rust-coloured) gelatinous precipitate forms.",
+        "safety": "NaOH is very dangerous to the eyes — wear goggles. FeCl3 stains skin and clothes.",
+        "concentration": "0.5 M FeCl3, 1 M NaOH",
+        "note": "Room temperature"
+      },
+      "carbonate-hcl-step1": {
+        "title": "Soda + acid (step 1): hydrogen carbonate forms",
+        "type": "ion exchange",
+        "observation": "With little acid, no gas is released at first: carbonate turns into hydrogen carbonate.",
+        "safety": "Add the acid dropwise.",
+        "concentration": "when acid is limiting (slow, dropwise addition)",
+        "note": "Room temperature"
+      },
+      "carbonate-hcl-step2": {
+        "title": "Hydrogen carbonate + acid: carbon dioxide is released",
+        "type": "ion exchange (gas evolution)",
+        "observation": "Vigorous fizzing — bubbles of a colourless, odourless gas (CO2) are released.",
+        "safety": "Do not fill the vessel more than half full so the foam does not overflow.",
+        "concentration": "with excess acid",
+        "note": "Room temperature"
+      },
+      "zn-hcl": {
+        "title": "Zinc + hydrochloric acid: hydrogen is released",
+        "type": "single displacement (redox)",
+        "observation": "Bubbles of a colourless gas (hydrogen) form on the zinc surface; the granule slowly shrinks.",
+        "safety": "Hydrogen is flammable and forms an explosive mixture with air — keep away from flames!",
+        "concentration": "1 M HCl, zinc granule",
+        "note": "Room temperature"
+      },
+      "neutralization-h2so4-naoh": {
+        "title": "Neutralization: sulfuric acid + sodium hydroxide",
+        "type": "double displacement (neutralization)",
+        "observation": "Almost no visible change; the solution warms up. With phenolphthalein, the pink colour disappears once the alkali is neutralized.",
+        "safety": "Handle sulfuric acid and alkali only with goggles and gloves; add dropwise.",
+        "concentration": "0.5 M H2SO4, 1 M NaOH (enough alkali)",
+        "note": "Room temperature, no catalyst required"
+      },
+      "precip-bacl2-h2so4": {
+        "title": "Barium sulfate precipitate: test for sulfuric acid",
+        "type": "ion exchange",
+        "observation": "A fine white crystalline precipitate forms; it does not dissolve in acid.",
+        "safety": "Soluble barium salts are toxic and sulfuric acid is corrosive — wear gloves and goggles.",
+        "concentration": "0.5 M solutions",
+        "note": "Room temperature"
+      },
+      "precip-agno3-hcl": {
+        "title": "Silver chloride precipitate: test for hydrochloric acid",
+        "type": "ion exchange",
+        "observation": "A white curdy precipitate forms.",
+        "safety": "AgNO3 stains skin black and the acid is corrosive — wear gloves; collect waste in a separate container.",
+        "concentration": "0.1 M AgNO3, 1 M HCl",
+        "note": "Room temperature"
+      },
+      "zn-h2so4": {
+        "title": "Zinc + sulfuric acid: hydrogen is released",
+        "type": "single displacement (redox)",
+        "observation": "Bubbles of a colourless gas (hydrogen) form on the zinc surface.",
+        "safety": "Hydrogen is flammable — keep away from flames. Use dilute acid only.",
+        "concentration": "0.5 M dilute H2SO4",
+        "note": "Room temperature"
+      },
+      "mg-hcl": {
+        "title": "Magnesium + hydrochloric acid: hydrogen is released",
+        "type": "single displacement (redox)",
+        "observation": "Vigorous bubbling of gas (hydrogen); the magnesium dissolves quickly and the tube warms — much faster than zinc.",
+        "safety": "Hydrogen is flammable — keep away from flames. Use only a small piece of magnesium.",
+        "concentration": "1 M HCl, magnesium ribbon",
+        "note": "Room temperature"
+      },
+      "mg-h2so4": {
+        "title": "Magnesium + sulfuric acid: hydrogen is released",
+        "type": "single displacement (redox)",
+        "observation": "Vigorous bubbling of gas (hydrogen); the magnesium dissolves and the solution warms.",
+        "safety": "Hydrogen is flammable — keep away from flames.",
+        "concentration": "0.5 M dilute H2SO4",
+        "note": "Room temperature"
+      },
+      "fe-cuso4": {
+        "title": "Iron displaces copper from its salt",
+        "type": "single displacement (redox)",
+        "observation": "The iron surface becomes coated with a red-brown layer of copper (copper deposit); the blue colour of the solution slowly fades towards green.",
+        "safety": "Copper salts are harmful — wear gloves and wash your hands afterwards.",
+        "concentration": "0.5 M CuSO4, clean iron nail or filings",
+        "note": "Room temperature; wait a few minutes"
+      },
+      "zn-cuso4": {
+        "title": "Zinc displaces copper from its salt",
+        "type": "single displacement (redox)",
+        "observation": "A red-brown copper deposit forms on the zinc; the blue colour of the solution fades.",
+        "safety": "Copper salts are harmful — wear gloves and wash your hands afterwards.",
+        "concentration": "0.5 M CuSO4, zinc granule",
+        "note": "Room temperature"
+      },
+      "precip-na2co3-cacl2": {
+        "title": "Calcium carbonate precipitate",
+        "type": "ion exchange",
+        "observation": "A white cloudy (chalk-like) precipitate forms.",
+        "safety": "The solutions irritate the eyes — wear goggles.",
+        "concentration": "0.5 M solutions",
+        "note": "Room temperature"
+      },
+      "caco3-hcl": {
+        "title": "Marble + hydrochloric acid: carbon dioxide is released",
+        "type": "ion exchange (gas evolution)",
+        "observation": "Bubbles of a colourless, odourless gas (CO2) form on the marble; the chip slowly dissolves.",
+        "safety": "The acid is corrosive — wear goggles. Do not fill the vessel more than halfway so the foam does not overflow.",
+        "concentration": "1 M HCl, marble chip",
+        "note": "Room temperature"
+      },
+      "cuo-h2so4": {
+        "title": "Copper(II) oxide + sulfuric acid (on heating)",
+        "type": "double displacement (basic oxide + acid)",
+        "observation": "On heating, the black powder dissolves and the solution turns blue (copper(II) sulfate forms).",
+        "safety": "When heating an acidic solution, never point the tube at anyone and do not let it boil.",
+        "concentration": "0.5 M H2SO4, copper(II) oxide powder",
+        "note": "Heating (spirit lamp, above ~60 °C)"
+      }
+    },
+    "labworks": {
+      "lw-neutralization": {
+        "title": "Neutralization reaction",
+        "goal": "Observe the neutralization of an alkali by an acid using an indicator.",
+        "steps": [
+          "Pour 2 ml of NaOH solution into a test tube.",
+          "Add 1–2 drops of phenolphthalein — the solution turns pink.",
+          "Add HCl solution dropwise (or 0.5 ml at a time) until the colour disappears.",
+          "Note the thermometer reading: the solution has warmed slightly."
+        ],
+        "theory": "An acid and an alkali react to form a salt and water — this is neutralization. Phenolphthalein is pink in alkaline solution and colourless in neutral and acidic solution, so the colour disappearing shows that neutralization is complete.",
+        "quiz": [
+          {
+            "q": "What forms in a neutralization reaction?",
+            "options": [
+              "A salt and water",
+              "A gas and a precipitate",
+              "Only water",
+              "An oxide and hydrogen"
+            ],
+            "explain": "Acid + alkali → salt + water (e.g. HCl + NaOH → NaCl + H2O)."
+          },
+          {
+            "q": "What colour is phenolphthalein in alkaline solution?",
+            "options": [
+              "Colourless",
+              "Pink",
+              "Yellow",
+              "Blue"
+            ],
+            "explain": "Phenolphthalein is pink in alkali and colourless in acidic and neutral solutions."
+          },
+          {
+            "q": "Is neutralization exothermic?",
+            "options": [
+              "Yes, heat is released",
+              "No, heat is absorbed",
+              "There is no heat change"
+            ],
+            "explain": "Neutralizing a strong acid with a strong base releases ≈57 kJ/mol."
+          }
+        ]
+      },
+      "lw-precipitates": {
+        "title": "Ion exchange: formation of precipitates",
+        "goal": "Observe reactions that produce a precipitate.",
+        "steps": [
+          "Tube 1: 2 ml CuSO4 + 2 ml NaOH — blue precipitate.",
+          "Tube 2: 2 ml AgNO3 + 2 ml NaCl — white curdy precipitate.",
+          "Tube 3: 2 ml BaCl2 + 2 ml Na2SO4 — fine white precipitate.",
+          "Tube 4: 2 ml FeCl3 + 5 ml NaOH — brown precipitate.",
+          "Heat the tube with copper(II) hydroxide over the spirit lamp — the precipitate turns black."
+        ],
+        "theory": "Ion-exchange reactions in solution go to completion if a precipitate, a gas or a weak electrolyte (water) forms. The colour of the precipitate helps identify the ion: Cu(OH)2 is blue, Fe(OH)3 brown, AgCl and BaSO4 white.",
+        "quiz": [
+          {
+            "q": "Which ion is detected with silver nitrate?",
+            "options": [
+              "SO4^2-",
+              "Cl^-",
+              "Cu^2+",
+              "OH^-"
+            ],
+            "explain": "Ag+ and Cl- form a white curdy precipitate of AgCl."
+          },
+          {
+            "q": "What colour is the copper(II) hydroxide precipitate?",
+            "options": [
+              "White",
+              "Brown",
+              "Blue",
+              "Black"
+            ],
+            "explain": "Cu(OH)2 is a blue gelatinous precipitate; on heating it turns into black CuO."
+          },
+          {
+            "q": "Which reagent is used to test for sulfate ions?",
+            "options": [
+              "BaCl2",
+              "NaCl",
+              "NaOH",
+              "Phenolphthalein"
+            ],
+            "explain": "Ba^2+ + SO4^2- → BaSO4↓ (white, insoluble in acids)."
+          }
+        ]
+      },
+      "lw-gas": {
+        "title": "Reactions that release a gas",
+        "goal": "Observe gas evolution when a carbonate and a metal react with acid.",
+        "steps": [
+          "Pour 2 ml of Na2CO3 into a test tube and add HCl dropwise — at first no gas is released.",
+          "Add more HCl (5 ml in total) — CO2 bubbles are released.",
+          "Put a zinc granule into another tube and add 2 ml of HCl — hydrogen is released."
+        ],
+        "theory": "Carbonates react with acids, releasing carbon dioxide (CO2). Metals to the left of hydrogen in the reactivity series (Mg, Zn, Fe) displace hydrogen from dilute acids.",
+        "quiz": [
+          {
+            "q": "Which gas is released when acid is added to soda (Na2CO3)?",
+            "options": [
+              "H2",
+              "O2",
+              "CO2",
+              "Cl2"
+            ],
+            "explain": "Na2CO3 + 2HCl → 2NaCl + H2O + CO2↑."
+          },
+          {
+            "q": "Which gas is released when zinc reacts with hydrochloric acid?",
+            "options": [
+              "Hydrogen",
+              "Oxygen",
+              "Carbon dioxide",
+              "Nitrogen"
+            ],
+            "explain": "Zn + 2HCl → ZnCl2 + H2↑. Hydrogen is flammable!"
+          }
+        ]
+      },
+      "lw-metals": {
+        "title": "The reactivity series of metals",
+        "goal": "Compare how metals react with acid and with salt solutions to determine their reactivity.",
+        "steps": [
+          "Tube 1: add a magnesium ribbon and pour in 2 ml of HCl — gas is released vigorously.",
+          "Tube 2: add a zinc granule and pour in 2 ml of HCl — gas is released more slowly.",
+          "Tube 3: add an iron nail and pour in 2 ml of CuSO4 — the nail becomes coated with red copper.",
+          "Tube 4: pour 2 ml of CuSO4 onto a zinc granule.",
+          "Conclusion: order Mg, Zn and Fe by reactivity and write it in the journal."
+        ],
+        "theory": "A metal further left in the reactivity series displaces a metal further right from a solution of its salt (Fe + CuSO4 → FeSO4 + Cu). Metals left of hydrogen release hydrogen from dilute acids; the more reactive the metal, the more vigorous the reaction.",
+        "quiz": [
+          {
+            "q": "Which metal reacts most vigorously with hydrochloric acid?",
+            "options": [
+              "Copper",
+              "Zinc",
+              "Magnesium",
+              "Iron"
+            ],
+            "explain": "Magnesium is left of zinc in the reactivity series — it is the most reactive."
+          },
+          {
+            "q": "What forms on the iron surface in Fe + CuSO4?",
+            "options": [
+              "A white precipitate",
+              "A red copper layer",
+              "Hydrogen bubbles",
+              "A black oxide"
+            ],
+            "explain": "Iron is more reactive than copper, so it displaces copper from its salt."
+          },
+          {
+            "q": "Does copper displace hydrogen from hydrochloric acid?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "explain": "Copper is to the right of hydrogen in the reactivity series."
+          }
+        ]
+      },
+      "lw-sulfuric": {
+        "title": "Chemical properties of sulfuric acid",
+        "goal": "Observe the reactions of dilute sulfuric acid with an alkali, a metal, a basic oxide and a barium salt.",
+        "steps": [
+          "Tube 1: 2 ml NaOH + 1–2 drops of phenolphthalein, then add H2SO4 dropwise — the pink colour disappears.",
+          "Tube 2: pour 2 ml of H2SO4 onto a zinc granule — hydrogen is released.",
+          "Tube 3: pour 2 ml of H2SO4 onto CuO powder and heat over the spirit lamp — the solution turns blue.",
+          "Tube 4: add 2 ml of BaCl2 to 2 ml of H2SO4 — a white precipitate."
+        ],
+        "theory": "Dilute sulfuric acid is a strong diprotic acid. It neutralizes alkalis, releases hydrogen with reactive metals and dissolves basic oxides. Sulfate ions give a white BaSO4 precipitate with barium ions — this is its characteristic test.",
+        "quiz": [
+          {
+            "q": "Which reagent is used to test for sulfuric acid?",
+            "options": [
+              "AgNO3",
+              "BaCl2",
+              "NaOH",
+              "Phenolphthalein"
+            ],
+            "explain": "Ba^2+ + SO4^2- → BaSO4↓ — a white precipitate."
+          },
+          {
+            "q": "What colour does the solution become when CuO dissolves in sulfuric acid?",
+            "options": [
+              "Blue",
+              "Red",
+              "Colourless",
+              "Yellow"
+            ],
+            "explain": "Copper(II) sulfate solution is blue."
+          },
+          {
+            "q": "Which rule for diluting acid is correct?",
+            "options": [
+              "Pour water into acid",
+              "Pour acid into water in a thin stream",
+              "It makes no difference"
+            ],
+            "explain": "Acid is added to water — otherwise it may boil and splash."
+          }
+        ]
+      },
+      "lw-carbonates": {
+        "title": "Carbonates and carbon dioxide",
+        "goal": "Observe the formation of calcium carbonate and the release of CO2 by acids.",
+        "steps": [
+          "Tube 1: 2 ml Na2CO3 + 2 ml CaCl2 — a white precipitate forms.",
+          "Tube 2: pour 3 ml of HCl onto a marble chip — CO2 bubbles are released.",
+          "Add HCl to the precipitate in tube 1 — it dissolves, releasing gas."
+        ],
+        "theory": "Calcium carbonate (marble, chalk) is insoluble in water. Soluble carbonates give a white CaCO3 precipitate with calcium salts. All carbonates release CO2 with acids — this is the test for carbonate ions.",
+        "quiz": [
+          {
+            "q": "What is the chemical formula of marble?",
+            "options": [
+              "CaCl2",
+              "CaCO3",
+              "CaO",
+              "Na2CO3"
+            ],
+            "explain": "Marble, chalk and limestone are calcium carbonate, CaCO3."
+          },
+          {
+            "q": "Which gas is released when acid acts on carbonates?",
+            "options": [
+              "CO2",
+              "H2",
+              "O2",
+              "SO2"
+            ],
+            "explain": "CO3^2- + 2H+ → H2O + CO2↑."
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+# KimyoLab 3D — production.  Ishga tushirish: ./deploy.sh
+#
+# 1) Serverda 80/443 portlar bo'sh bo'lsa: Caddy avtomatik HTTPS beradi (profile "caddy").
+# 2) Serverda boshqa nginx/proksi 80/443 ni band qilgan bo'lsa: faqat "app" ishlaydi
+#    (127.0.0.1:${APP_PORT}), tashqi nginx uchun namuna — deploy/nginx-host.conf.
+name: kimyolab
+
+services:
+  app:
+    build:
+      context: .
+      args:
+        VITE_SHOW_UNREVIEWED: ${VITE_SHOW_UNREVIEWED:-true}
+    image: kimyolab:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${APP_PORT:-8081}:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    deploy:
+      resources:
+        limits:
+          memory: 128m
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+  caddy:
+    image: caddy:2-alpine
+    profiles: ["caddy"]
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:?DOMAIN .env faylida ko'rsatilishi kerak}
+      ACME_EMAIL: ${ACME_EMAIL:-}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+volumes:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,20 @@
+[
+  {"id": "r-hcl", "substance": "hcl", "form": "solution", "concentrationM": 1, "labelUz": "HCl 1 M", "category": "kislota"},
+  {"id": "r-h2so4", "substance": "h2so4", "form": "solution", "concentrationM": 0.5, "labelUz": "H2SO4 0,5 M", "category": "kislota"},
+  {"id": "r-naoh", "substance": "naoh", "form": "solution", "concentrationM": 1, "labelUz": "NaOH 1 M", "category": "asos"},
+  {"id": "r-nacl", "substance": "nacl", "form": "solution", "concentrationM": 0.5, "labelUz": "NaCl 0,5 M", "category": "tuz"},
+  {"id": "r-agno3", "substance": "agno3", "form": "solution", "concentrationM": 0.1, "labelUz": "AgNO3 0,1 M", "category": "tuz"},
+  {"id": "r-bacl2", "substance": "bacl2", "form": "solution", "concentrationM": 0.5, "labelUz": "BaCl2 0,5 M", "category": "tuz"},
+  {"id": "r-na2so4", "substance": "na2so4", "form": "solution", "concentrationM": 0.5, "labelUz": "Na2SO4 0,5 M", "category": "tuz"},
+  {"id": "r-cuso4", "substance": "cuso4", "form": "solution", "concentrationM": 0.5, "labelUz": "CuSO4 0,5 M", "category": "tuz"},
+  {"id": "r-fecl3", "substance": "fecl3", "form": "solution", "concentrationM": 0.5, "labelUz": "FeCl3 0,5 M", "category": "tuz"},
+  {"id": "r-na2co3", "substance": "na2co3", "form": "solution", "concentrationM": 0.5, "labelUz": "Na2CO3 0,5 M", "category": "tuz"},
+  {"id": "r-cacl2", "substance": "cacl2", "form": "solution", "concentrationM": 0.5, "labelUz": "CaCl2 0,5 M", "category": "tuz"},
+  {"id": "r-zn", "substance": "zn", "form": "solid", "portionMmol": 1.5, "labelUz": "Zn granula", "category": "metall"},
+  {"id": "r-mg", "substance": "mg", "form": "solid", "portionMmol": 1, "labelUz": "Mg lenta", "category": "metall"},
+  {"id": "r-fe", "substance": "fe", "form": "solid", "portionMmol": 1.5, "labelUz": "Fe mix", "category": "metall"},
+  {"id": "r-caco3", "substance": "caco3", "form": "solid", "portionMmol": 1, "labelUz": "CaCO3 marmar", "category": "tuz"},
+  {"id": "r-cuo", "substance": "cuo", "form": "solid", "portionMmol": 0.5, "labelUz": "CuO kukun", "category": "oksid"},
+  {"id": "r-phph", "substance": "phenolphthalein", "form": "indicator", "portionMmol": 0.0005, "labelUz": "Fenolftalein", "category": "indikator"},
+  {"id": "r-mo", "substance": "methylorange", "form": "indicator", "portionMmol": 0.0003, "labelUz": "Metiloranj", "category": "indikator"}
+]

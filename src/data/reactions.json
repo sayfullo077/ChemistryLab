@@ -1,0 +1,926 @@
+[
+  {
+    "id": "neutralization-hcl-naoh",
+    "titleUz": "Neytrallanish: xlorid kislota + natriy gidroksid",
+    "type": "almashinish (neytrallanish)",
+    "status": "tekshiruvda",
+    "priority": 1,
+    "reactants": [
+      {
+        "substance": "hcl",
+        "coef": 1
+      },
+      {
+        "substance": "naoh",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "nacl",
+        "coef": 1
+      },
+      {
+        "substance": "h2o",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "H^+ + OH^- -> H2O",
+    "conditions": {
+      "concentrationUz": "0,1–1 M suyultirilgan eritmalar",
+      "noteUz": "Xona harorati, katalizator talab qilinmaydi"
+    },
+    "observation": {
+      "textUz": "Tashqi o‘zgarish deyarli ko‘rinmaydi, eritma biroz isiydi. Fenolftalein qo‘shilgan bo‘lsa, ishqor to‘liq neytrallanganda pushti rang yo‘qoladi.",
+      "heat": "ekzotermik",
+      "deltaH_kJ": -57.3
+    },
+    "safetyUz": "Kislota va ishqor bilan himoya ko‘zoynagi va qo‘lqopda ishlang. Tomchilab, chayqatib qo‘shing.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Kislotalar”, “Asoslar” mavzulari (bob va sahifani o‘qituvchi aniqlashtiradi)"
+      },
+      {
+        "title": "Atkins’ Physical Chemistry — kuchli kislota va kuchli asosning neytrallanish entalpiyasi ≈ −57 kJ/mol"
+      }
+    ]
+  },
+  {
+    "id": "precip-agno3-nacl",
+    "titleUz": "Kumush xlorid cho‘kmasi (xlorid ioniga sifat reaksiyasi)",
+    "type": "ion almashinish",
+    "status": "tekshiruvda",
+    "priority": 5,
+    "reactants": [
+      {
+        "substance": "agno3",
+        "coef": 1
+      },
+      {
+        "substance": "nacl",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "agcl",
+        "coef": 1
+      },
+      {
+        "substance": "nano3",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "Ag^+ + Cl^- -> AgCl",
+    "conditions": {
+      "concentrationUz": "0,1 M AgNO3, 0,1–0,5 M NaCl",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Oq, ivib qolgan (suzmasimon) cho‘kma tushadi. Yorug‘likda asta qorayadi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "AgNO3 terini qoraytiradi — qo‘lqop kiying. Chiqindini alohida idishga to‘kib, lavaboga to‘kmang.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 9-sinf — “Elektrolitik dissotsilanish. Ion almashinish reaksiyalari”"
+      },
+      {
+        "title": "PubChem: Silver chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Silver-chloride"
+      }
+    ]
+  },
+  {
+    "id": "precip-bacl2-na2so4",
+    "titleUz": "Bariy sulfat cho‘kmasi (sulfat ioniga sifat reaksiyasi)",
+    "type": "ion almashinish",
+    "status": "tekshiruvda",
+    "priority": 5,
+    "reactants": [
+      {
+        "substance": "bacl2",
+        "coef": 1
+      },
+      {
+        "substance": "na2so4",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "baso4",
+        "coef": 1
+      },
+      {
+        "substance": "nacl",
+        "coef": 2
+      }
+    ],
+    "ionicEquation": "Ba^2+ + SO4^2- -> BaSO4",
+    "conditions": {
+      "concentrationUz": "0,1–0,5 M eritmalar",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Oq, mayda kristall cho‘kma hosil bo‘ladi; kislotalarda erimaydi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "Eriydigan bariy tuzlari zaharli! Og‘izga tushirmang, ishdan so‘ng qo‘lni sovunlab yuving.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 9-sinf — “Ion almashinish reaksiyalari”"
+      },
+      {
+        "title": "PubChem: Barium sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Barium-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "precip-cuso4-naoh",
+    "titleUz": "Mis(II) gidroksid cho‘kmasi",
+    "type": "ion almashinish",
+    "status": "tekshiruvda",
+    "priority": 5,
+    "reactants": [
+      {
+        "substance": "cuso4",
+        "coef": 1
+      },
+      {
+        "substance": "naoh",
+        "coef": 2
+      }
+    ],
+    "products": [
+      {
+        "substance": "cuoh2",
+        "coef": 1
+      },
+      {
+        "substance": "na2so4",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "Cu^2+ + 2OH^- -> Cu(OH)2",
+    "conditions": {
+      "concentrationUz": "0,5 M CuSO4, 1 M NaOH",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Ko‘k, iviqsimon cho‘kma hosil bo‘ladi, eritma rangsizlanadi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "NaOH ko‘zga juda xavfli — ko‘zoynak taqing. Mis tuzlari zararli.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Asoslar: olinishi va xossalari”"
+      },
+      {
+        "title": "PubChem: Copper(II) hydroxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper-II-hydroxide"
+      }
+    ]
+  },
+  {
+    "id": "decomp-cuoh2",
+    "titleUz": "Mis(II) gidroksidning qizdirilganda parchalanishi",
+    "type": "parchalanish",
+    "status": "tekshiruvda",
+    "priority": 8,
+    "reactants": [
+      {
+        "substance": "cuoh2",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "cuo",
+        "coef": 1
+      },
+      {
+        "substance": "h2o",
+        "coef": 1
+      }
+    ],
+    "conditions": {
+      "minTempC": 80,
+      "noteUz": "Qizdirish (spirt lampasi alangasida, ~80 °C dan yuqori)"
+    },
+    "observation": {
+      "textUz": "Qizdirilganda ko‘k cho‘kma qorayadi — qora mis(II) oksid cho‘kmasi hosil bo‘ladi.",
+      "heat": "endotermik"
+    },
+    "safetyUz": "Probirkani qisqichda, og‘zini o‘zingizdan va boshqalardan uzoqqa qaratib, avval butun probirkani bir tekis isiting — eritma otilib chiqishi mumkin.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Erimaydigan asoslarning parchalanishi”"
+      },
+      {
+        "title": "PubChem: Copper(II) hydroxide — Decomposition",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper-II-hydroxide"
+      }
+    ]
+  },
+  {
+    "id": "precip-fecl3-naoh",
+    "titleUz": "Temir(III) gidroksid cho‘kmasi",
+    "type": "ion almashinish",
+    "status": "tekshiruvda",
+    "priority": 5,
+    "reactants": [
+      {
+        "substance": "fecl3",
+        "coef": 1
+      },
+      {
+        "substance": "naoh",
+        "coef": 3
+      }
+    ],
+    "products": [
+      {
+        "substance": "feoh3",
+        "coef": 1
+      },
+      {
+        "substance": "nacl",
+        "coef": 3
+      }
+    ],
+    "ionicEquation": "Fe^3+ + 3OH^- -> Fe(OH)3",
+    "conditions": {
+      "concentrationUz": "0,5 M FeCl3, 1 M NaOH",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Qo‘ng‘ir-qizil (zangsimon) iviqsimon cho‘kma tushadi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "NaOH ko‘zga juda xavfli — ko‘zoynak taqing. FeCl3 teri va kiyimni bo‘yaydi.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 9-sinf — “Temir birikmalari”"
+      },
+      {
+        "title": "PubChem: Ferric hydroxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Ferric-hydroxide"
+      }
+    ]
+  },
+  {
+    "id": "carbonate-hcl-step1",
+    "titleUz": "Soda + kislota (1-bosqich): gidrokarbonat hosil bo‘lishi",
+    "type": "ion almashinish",
+    "status": "tekshiruvda",
+    "priority": 3,
+    "reactants": [
+      {
+        "substance": "na2co3",
+        "coef": 1
+      },
+      {
+        "substance": "hcl",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "nahco3",
+        "coef": 1
+      },
+      {
+        "substance": "nacl",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "CO3^2- + H^+ -> HCO3^-",
+    "conditions": {
+      "concentrationUz": "kislota yetishmaganda (sekin, tomchilab qo‘shilganda)",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Kislota kam bo‘lsa, avval gaz ajralmaydi: karbonat gidrokarbonatga aylanadi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "Kislotani tomchilab qo‘shing.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 9-sinf — “Karbonatlar va gidrokarbonatlar”"
+      },
+      {
+        "title": "PubChem: Sodium bicarbonate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-bicarbonate"
+      }
+    ]
+  },
+  {
+    "id": "carbonate-hcl-step2",
+    "titleUz": "Gidrokarbonat + kislota: karbonat angidrid ajralishi",
+    "type": "ion almashinish (gaz ajralishi)",
+    "status": "tekshiruvda",
+    "priority": 4,
+    "reactants": [
+      {
+        "substance": "nahco3",
+        "coef": 1
+      },
+      {
+        "substance": "hcl",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "nacl",
+        "coef": 1
+      },
+      {
+        "substance": "h2o",
+        "coef": 1
+      },
+      {
+        "substance": "co2",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "HCO3^- + H^+ -> H2O + CO2",
+    "conditions": {
+      "concentrationUz": "kislota mo‘l bo‘lganda",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Shiddatli “qaynash” — rangsiz, hidsiz gaz (CO2) pufakchalari ajraladi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "Ko‘pik toshib chiqmasligi uchun idishni yarmidan ko‘p to‘ldirmang.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 9-sinf — “Karbonatlar. Karbonat ioniga sifat reaksiyasi”"
+      },
+      {
+        "title": "PubChem: Carbon dioxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Carbon-dioxide"
+      }
+    ]
+  },
+  {
+    "id": "zn-hcl",
+    "titleUz": "Rux + xlorid kislota: vodorod ajralishi",
+    "type": "o‘rin olish (oksidlanish-qaytarilish)",
+    "status": "tekshiruvda",
+    "priority": 6,
+    "reactants": [
+      {
+        "substance": "zn",
+        "coef": 1
+      },
+      {
+        "substance": "hcl",
+        "coef": 2
+      }
+    ],
+    "products": [
+      {
+        "substance": "zncl2",
+        "coef": 1
+      },
+      {
+        "substance": "h2",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "Zn + 2H^+ -> Zn^2+ + H2",
+    "conditions": {
+      "concentrationUz": "1 M HCl, rux granulasi",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Rux sirtida rangsiz gaz (vodorod) pufakchalari ajraladi, granula asta kichrayadi.",
+      "heat": "ekzotermik"
+    },
+    "safetyUz": "Vodorod yonuvchi va havo bilan portlovchi aralashma hosil qiladi — alangadan uzoqda bajaring!",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Vodorod. Olinishi”"
+      },
+      {
+        "title": "PubChem: Hydrogen",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrogen"
+      }
+    ]
+  },
+  {
+    "id": "neutralization-h2so4-naoh",
+    "titleUz": "Neytrallanish: sulfat kislota + natriy gidroksid",
+    "type": "almashinish (neytrallanish)",
+    "status": "tekshiruvda",
+    "priority": 1,
+    "reactants": [
+      {
+        "substance": "h2so4",
+        "coef": 1
+      },
+      {
+        "substance": "naoh",
+        "coef": 2
+      }
+    ],
+    "products": [
+      {
+        "substance": "na2so4",
+        "coef": 1
+      },
+      {
+        "substance": "h2o",
+        "coef": 2
+      }
+    ],
+    "ionicEquation": "H^+ + OH^- -> H2O",
+    "conditions": {
+      "concentrationUz": "0,5 M H2SO4, 1 M NaOH (ishqor yetarli miqdorda)",
+      "noteUz": "Xona harorati, katalizator talab qilinmaydi"
+    },
+    "observation": {
+      "textUz": "Tashqi o‘zgarish deyarli ko‘rinmaydi, eritma isiydi. Fenolftalein qo‘shilgan bo‘lsa, ishqor neytrallanganda pushti rang yo‘qoladi.",
+      "heat": "ekzotermik"
+    },
+    "safetyUz": "Sulfat kislota va ishqor bilan faqat ko‘zoynak va qo‘lqopda ishlang; tomchilab qo‘shing.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Kislotalarning kimyoviy xossalari”"
+      },
+      {
+        "title": "PubChem: Sulfuric acid",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Sulfuric-acid"
+      }
+    ]
+  },
+  {
+    "id": "precip-bacl2-h2so4",
+    "titleUz": "Bariy sulfat cho‘kmasi: sulfat kislotaga sifat reaksiyasi",
+    "type": "ion almashinish",
+    "status": "tekshiruvda",
+    "priority": 5,
+    "reactants": [
+      {
+        "substance": "bacl2",
+        "coef": 1
+      },
+      {
+        "substance": "h2so4",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "baso4",
+        "coef": 1
+      },
+      {
+        "substance": "hcl",
+        "coef": 2
+      }
+    ],
+    "ionicEquation": "Ba^2+ + SO4^2- -> BaSO4",
+    "conditions": {
+      "concentrationUz": "0,5 M eritmalar",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Oq, mayda kristall cho‘kma tushadi; u kislotada erimaydi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "Eriydigan bariy tuzlari zaharli, sulfat kislota o‘yuvchi — qo‘lqop va ko‘zoynakda ishlang.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 9-sinf — “Sulfat ioniga sifat reaksiya”"
+      },
+      {
+        "title": "PubChem: Barium sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Barium-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "precip-agno3-hcl",
+    "titleUz": "Kumush xlorid cho‘kmasi: xlorid kislotaga sifat reaksiyasi",
+    "type": "ion almashinish",
+    "status": "tekshiruvda",
+    "priority": 5,
+    "reactants": [
+      {
+        "substance": "agno3",
+        "coef": 1
+      },
+      {
+        "substance": "hcl",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "agcl",
+        "coef": 1
+      },
+      {
+        "substance": "hno3",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "Ag^+ + Cl^- -> AgCl",
+    "conditions": {
+      "concentrationUz": "0,1 M AgNO3, 1 M HCl",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Oq, suzmasimon cho‘kma tushadi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "AgNO3 terini qoraytiradi, kislota o‘yuvchi — qo‘lqop kiying; chiqindini alohida idishga to‘king.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Xlorid kislota va uning tuzlari”"
+      },
+      {
+        "title": "PubChem: Silver chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Silver-chloride"
+      }
+    ]
+  },
+  {
+    "id": "zn-h2so4",
+    "titleUz": "Rux + sulfat kislota: vodorod ajralishi",
+    "type": "o‘rin olish (oksidlanish-qaytarilish)",
+    "status": "tekshiruvda",
+    "priority": 6,
+    "reactants": [
+      {
+        "substance": "zn",
+        "coef": 1
+      },
+      {
+        "substance": "h2so4",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "znso4",
+        "coef": 1
+      },
+      {
+        "substance": "h2",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "Zn + 2H^+ -> Zn^2+ + H2",
+    "conditions": {
+      "concentrationUz": "0,5 M suyultirilgan H2SO4",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Rux sirtida rangsiz gaz (vodorod) pufakchalari ajraladi.",
+      "heat": "ekzotermik"
+    },
+    "safetyUz": "Vodorod yonuvchi — alangadan uzoqda bajaring. Faqat suyultirilgan kislota ishlating.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Vodorodning olinishi”"
+      },
+      {
+        "title": "PubChem: Hydrogen",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrogen"
+      }
+    ]
+  },
+  {
+    "id": "mg-hcl",
+    "titleUz": "Magniy + xlorid kislota: vodorod ajralishi",
+    "type": "o‘rin olish (oksidlanish-qaytarilish)",
+    "status": "tekshiruvda",
+    "priority": 6,
+    "reactants": [
+      {
+        "substance": "mg",
+        "coef": 1
+      },
+      {
+        "substance": "hcl",
+        "coef": 2
+      }
+    ],
+    "products": [
+      {
+        "substance": "mgcl2",
+        "coef": 1
+      },
+      {
+        "substance": "h2",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "Mg + 2H^+ -> Mg^2+ + H2",
+    "conditions": {
+      "concentrationUz": "1 M HCl, magniy lentasi",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Shiddatli gaz (vodorod) pufakchalari ajraladi, magniy tez eriydi, probirka isiydi — ruxga qaraganda ancha tez.",
+      "heat": "ekzotermik"
+    },
+    "safetyUz": "Vodorod yonuvchi — alangadan uzoqda bajaring. Magniyni ozroq oling.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Metallarning faollik qatori”"
+      },
+      {
+        "title": "PubChem: Magnesium chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Magnesium-chloride"
+      }
+    ]
+  },
+  {
+    "id": "mg-h2so4",
+    "titleUz": "Magniy + sulfat kislota: vodorod ajralishi",
+    "type": "o‘rin olish (oksidlanish-qaytarilish)",
+    "status": "tekshiruvda",
+    "priority": 6,
+    "reactants": [
+      {
+        "substance": "mg",
+        "coef": 1
+      },
+      {
+        "substance": "h2so4",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "mgso4",
+        "coef": 1
+      },
+      {
+        "substance": "h2",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "Mg + 2H^+ -> Mg^2+ + H2",
+    "conditions": {
+      "concentrationUz": "0,5 M suyultirilgan H2SO4",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Shiddatli gaz (vodorod) pufakchalari ajraladi, magniy eriydi, eritma isiydi.",
+      "heat": "ekzotermik"
+    },
+    "safetyUz": "Vodorod yonuvchi — alangadan uzoqda bajaring.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Metallarning faollik qatori”"
+      },
+      {
+        "title": "PubChem: Magnesium sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Magnesium-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "fe-cuso4",
+    "titleUz": "Temir misni tuzidan siqib chiqaradi",
+    "type": "o‘rin olish (oksidlanish-qaytarilish)",
+    "status": "tekshiruvda",
+    "priority": 7,
+    "reactants": [
+      {
+        "substance": "fe",
+        "coef": 1
+      },
+      {
+        "substance": "cuso4",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "feso4",
+        "coef": 1
+      },
+      {
+        "substance": "cu",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "Fe + Cu^2+ -> Fe^2+ + Cu",
+    "conditions": {
+      "concentrationUz": "0,5 M CuSO4, toza temir mix yoki qirindi",
+      "noteUz": "Xona harorati; bir necha daqiqa kuting"
+    },
+    "observation": {
+      "textUz": "Temir sirtini qizil-qo‘ng‘ir mis qatlami qoplaydi (mis cho‘kmasi), eritmaning ko‘k rangi asta xiralashib, yashilroq tusga kiradi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "Mis tuzlari zararli — qo‘lqopda ishlang, ishdan so‘ng qo‘lni yuving.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Metallarning faollik qatori”"
+      },
+      {
+        "title": "PubChem: Copper",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper"
+      }
+    ]
+  },
+  {
+    "id": "zn-cuso4",
+    "titleUz": "Rux misni tuzidan siqib chiqaradi",
+    "type": "o‘rin olish (oksidlanish-qaytarilish)",
+    "status": "tekshiruvda",
+    "priority": 7,
+    "reactants": [
+      {
+        "substance": "zn",
+        "coef": 1
+      },
+      {
+        "substance": "cuso4",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "znso4",
+        "coef": 1
+      },
+      {
+        "substance": "cu",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "Zn + Cu^2+ -> Zn^2+ + Cu",
+    "conditions": {
+      "concentrationUz": "0,5 M CuSO4, rux granulasi",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Rux sirtida qizil-qo‘ng‘ir mis cho‘kmasi hosil bo‘ladi, eritmaning ko‘k rangi kamayadi.",
+      "heat": "ekzotermik"
+    },
+    "safetyUz": "Mis tuzlari zararli — qo‘lqopda ishlang, ishdan so‘ng qo‘lni yuving.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Metallarning faollik qatori”"
+      },
+      {
+        "title": "PubChem: Zinc sulfate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Zinc-sulfate"
+      }
+    ]
+  },
+  {
+    "id": "precip-na2co3-cacl2",
+    "titleUz": "Kalsiy karbonat cho‘kmasi",
+    "type": "ion almashinish",
+    "status": "tekshiruvda",
+    "priority": 4,
+    "reactants": [
+      {
+        "substance": "na2co3",
+        "coef": 1
+      },
+      {
+        "substance": "cacl2",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "caco3",
+        "coef": 1
+      },
+      {
+        "substance": "nacl",
+        "coef": 2
+      }
+    ],
+    "ionicEquation": "Ca^2+ + CO3^2- -> CaCO3",
+    "conditions": {
+      "concentrationUz": "0,5 M eritmalar",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Oq, loyqa (bo‘rsimon) cho‘kma tushadi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "Eritmalar ko‘zni qitiqlaydi — ko‘zoynakda ishlang.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 9-sinf — “Karbonatlar”"
+      },
+      {
+        "title": "PubChem: Calcium carbonate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Calcium-carbonate"
+      }
+    ]
+  },
+  {
+    "id": "caco3-hcl",
+    "titleUz": "Marmar + xlorid kislota: karbonat angidrid ajralishi",
+    "type": "ion almashinish (gaz ajralishi)",
+    "status": "tekshiruvda",
+    "priority": 4,
+    "reactants": [
+      {
+        "substance": "caco3",
+        "coef": 1
+      },
+      {
+        "substance": "hcl",
+        "coef": 2
+      }
+    ],
+    "products": [
+      {
+        "substance": "cacl2",
+        "coef": 1
+      },
+      {
+        "substance": "h2o",
+        "coef": 1
+      },
+      {
+        "substance": "co2",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "CaCO3 + 2H^+ -> Ca^2+ + H2O + CO2",
+    "conditions": {
+      "concentrationUz": "1 M HCl, marmar bo‘lakchasi",
+      "noteUz": "Xona harorati"
+    },
+    "observation": {
+      "textUz": "Marmar sirtida rangsiz, hidsiz gaz (CO2) pufakchalari ajraladi, bo‘lakcha asta eriydi.",
+      "heat": "sezilarsiz"
+    },
+    "safetyUz": "Kislota o‘yuvchi — ko‘zoynakda ishlang. Ko‘pik toshmasligi uchun idishni yarmidan ko‘p to‘ldirmang.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Karbonat angidridning olinishi”"
+      },
+      {
+        "title": "PubChem: Carbon dioxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Carbon-dioxide"
+      }
+    ]
+  },
+  {
+    "id": "cuo-h2so4",
+    "titleUz": "Mis(II) oksid + sulfat kislota (qizdirilganda)",
+    "type": "almashinish (asosli oksid + kislota)",
+    "status": "tekshiruvda",
+    "priority": 7,
+    "reactants": [
+      {
+        "substance": "cuo",
+        "coef": 1
+      },
+      {
+        "substance": "h2so4",
+        "coef": 1
+      }
+    ],
+    "products": [
+      {
+        "substance": "cuso4",
+        "coef": 1
+      },
+      {
+        "substance": "h2o",
+        "coef": 1
+      }
+    ],
+    "ionicEquation": "CuO + 2H^+ -> Cu^2+ + H2O",
+    "conditions": {
+      "minTempC": 60,
+      "concentrationUz": "0,5 M H2SO4, mis(II) oksid kukuni",
+      "noteUz": "Qizdirish (spirt lampasida, ~60 °C dan yuqori)"
+    },
+    "observation": {
+      "textUz": "Qizdirilganda qora kukun eriydi va eritma ko‘k rangga kiradi (mis(II) sulfat hosil bo‘ladi).",
+      "heat": "ekzotermik"
+    },
+    "safetyUz": "Kislotali eritmani qizdirishda probirka og‘zini hech kimga qaratmang, qaynatib yubormang.",
+    "sources": [
+      {
+        "title": "Umumta’lim maktablari uchun Kimyo darsligi, 8-sinf — “Asosli oksidlarning kislotalar bilan reaksiyasi”"
+      },
+      {
+        "title": "PubChem: Copper(II) oxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper-II-oxide"
+      }
+    ]
+  }
+]

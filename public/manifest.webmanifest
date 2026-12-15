@@ -1,0 +1,18 @@
+{
+  "name": "KimyoLab 3D — virtual kimyo laboratoriyasi",
+  "short_name": "KimyoLab 3D",
+  "description": "Maktab dasturiga mos 3D virtual kimyo laboratoriyasi (o‘zbek, rus, ingliz tillarida). Internetsiz ham ishlaydi.",
+  "lang": "uz",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0f2440",
+  "theme_color": "#1a365d",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
