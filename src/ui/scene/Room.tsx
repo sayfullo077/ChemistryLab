@@ -1,6 +1,8 @@
 import { useMemo } from 'react';
 import * as THREE from 'three';
 import { mats } from './materials';
+import { useLab } from '../../application/store';
+import { useI18n } from '../i18n';
 import { periodicTableTexture, safetyPosterTexture, signTexture, skyTexture } from './textures';
 
 const W = 9; // x
@@ -158,7 +160,9 @@ function SinkCounter({ x }: { x: number }) {
 
 export function Room() {
   const m = mats();
-  const pt = periodicTableTexture();
+  const { t } = useI18n();
+  const openPeriodic = useLab((st) => st.openPeriodic);
+  const pt = periodicTableTexture(t('ptTitle'));
   const poster = safetyPosterTexture();
   const eyewash = signTexture('Ko‘z yuvish', '#0f7b3a', '👁');
   const exitSign = signTexture('Chiqish', '#0f7b3a', '🚪');
@@ -213,7 +217,13 @@ export function Room() {
           <boxGeometry args={[2.3, 1.0, 0.02]} />
           <meshStandardMaterial color="#9ca3af" metalness={0.6} roughness={0.4} />
         </mesh>
-        <mesh position={[0, 0, 0.012]}>
+        {/* bosilsa — to'liq ekranli davriy jadval */}
+        <mesh
+          position={[0, 0, 0.012]}
+          onClick={(e) => { if (e.delta < 6) { e.stopPropagation(); openPeriodic(); } }}
+          onPointerOver={() => { document.body.style.cursor = 'pointer'; }}
+          onPointerOut={() => { document.body.style.cursor = ''; }}
+        >
           <planeGeometry args={[2.22, 0.92]} />
           <meshBasicMaterial map={pt} toneMapped={false} />
         </mesh>

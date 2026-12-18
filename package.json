@@ -1,7 +1,7 @@
 {
   "name": "virtual-chemistry-lab",
   "private": true,
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Virtual kimyo laboratoriyasi — 3D prototip (o'zbek tilida)",
   "type": "module",
   "engines": {
@@ -18,7 +18,8 @@
     "test:e2e": "playwright test",
     "validate:data": "vite-node scripts/validate-data.ts",
     "check": "npm run lint && npm run typecheck && npm run test && npm run validate:data && npm run build",
-    "review:apply": "vite-node scripts/apply-review.ts"
+    "review:apply": "vite-node scripts/apply-review.ts",
+    "generate:reactions": "vite-node scripts/generate-reactions.ts"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",

@@ -5,7 +5,7 @@ import { catalog, useLab } from '../../application/store';
 import type { ReagentDef } from '../../domain/lab/types';
 import { prettyFormula } from '../format';
 import { mats } from './materials';
-import { bottleHome, SHELF, vesselBase } from './positions';
+import { bottleHome, bottleTier, SHELF, vesselBase } from './positions';
 import { VESSEL_HEIGHT } from './geometry';
 import { labelTexture, tagTexture } from './textures';
 import { useI18n } from '../i18n';
@@ -39,7 +39,8 @@ function Bottle({ reagent }: { reagent: ReagentDef }) {
   const sub = catalog.substances.get(reagent.substance)!;
   const home = useMemo(() => new THREE.Vector3(...bottleHome(reagent.id)), [reagent.id]);
   const i18n = useI18n();
-  const upper = home.z === SHELF.highZ;
+  const tier = bottleTier(reagent.id);
+  const upper = tier > 0;
   const isSolid = reagent.form === 'solid';
   const isIndicator = reagent.form === 'indicator';
   const formula = prettyFormula(sub.formula);
@@ -159,11 +160,11 @@ function Bottle({ reagent }: { reagent: ReagentDef }) {
       <group position={home}><BlobShadow r={isIndicator ? 0.04 : 0.055} /></group>
       {/* javon chetidagi nom plashkasi */}
       <mesh
-        position={upper ? [home.x, home.y - 0.008, SHELF.highZ + 0.0735] : [home.x, home.y + 0.004, home.z + 0.062]}
+        position={upper ? [home.x, home.y - 0.008, SHELF.tiers[tier]!.z + 0.0635] : [home.x, home.y + 0.004, home.z + 0.062]}
         rotation-x={upper ? 0 : -1.15}
         onPointerDown={onDown}
       >
-        <planeGeometry args={[0.105, 0.033]} />
+        <planeGeometry args={[0.097, 0.031]} />
         <meshBasicMaterial map={tag} transparent toneMapped={false} />
       </mesh>
       <mesh ref={stream} visible={false}>

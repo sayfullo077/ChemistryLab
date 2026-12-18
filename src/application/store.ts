@@ -51,6 +51,10 @@ interface UiState {
   shakeKey: Record<string, number>;
   cameraPreset: CameraPreset;
   cameraNonce: number;
+  /** Reaksiya bo'lganda kamerani idishga yaqinlashtirish */
+  autoFocus: boolean;
+  /** 'focus' rejimida qaysi idishga qaraladi */
+  focusVesselId: string | null;
   quality: Quality;
   activeLabWorkId: string | null;
   manualDone: Record<string, boolean>;
@@ -64,6 +68,8 @@ interface AppUi {
   lang: Lang;
   screen: Screen;
   boardOpen: boolean;
+  /** Davriy jadval oynasi: ochiq bo'lsa tanlangan element (yoki null) */
+  periodic: { open: boolean; z: number | null };
 }
 
 interface Actions {
@@ -83,6 +89,7 @@ interface Actions {
   dropVessel(id: string, x: number, z: number): void;
   step(dt: number): void;
   setCamera(p: CameraPreset): void;
+  toggleAutoFocus(): void;
   setQuality(q: Quality): void;
   setLabWork(id: string | null): void;
   toggleManualStep(key: string): void;
@@ -92,6 +99,10 @@ interface Actions {
   openLab(labWorkId?: string | null): void;
   goMenu(): void;
   setBoardOpen(v: boolean): void;
+  openPeriodic(z?: number | null): void;
+  closePeriodic(): void;
+  selectElement(z: number | null): void;
+  openLabWithReagent(reagentId: string): void;
   startQuickTest(reactionId: string, reagentIds: readonly string[]): void;
   measureSelected(tool: MeasureTool): void;
   setQuizResult(labWorkId: string, score: number, total: number): void;
@@ -99,7 +110,17 @@ interface Actions {
 
 export type Store = LabState & UiState & AppUi & Actions;
 
-const deps: Deps = { substances: catalog.substances, reactions: catalog.reactions };
+/** Yangi reaksiya bo'ldimi (xabarlar bo'yicha) — kamera avto-fokusi uchun */
+function newReaction(before: LabState, after: LabState): boolean {
+  const n = (s: LabState) => s.messages.reduce((a, m) => a + (m.kind === 'reaction' ? 1 : 0), 0);
+  return after.messages.length !== before.messages.length && n(after) > n(before);
+}
+function focusPatch(s: Store, before: LabState, after: LabState, vesselId: string): Partial<Store> {
+  if (!s.autoFocus || !newReaction(before, after)) return {};
+  return { cameraPreset: 'focus', focusVesselId: vesselId, cameraNonce: s.cameraNonce + 1 };
+}
+
+const deps: Deps = { substances: catalog.substances, reactions: catalog.reactions, cautions: catalog.cautions };
 let animSeq = 1;
 
 function defaultQuality(): Quality {
@@ -117,6 +138,8 @@ const initialUi = (): UiState => ({
   shakeKey: {},
   cameraPreset: 'bench',
   cameraNonce: 0,
+  autoFocus: true,
+  focusVesselId: null,
   quality: defaultQuality(),
   activeLabWorkId: catalog.labWorks[0]?.id ?? null,
   manualDone: {},
@@ -131,6 +154,7 @@ export const useLab = create<Store>()((set, get) => ({
   lang: loadLang(),
   screen: 'menu',
   boardOpen: false,
+  periodic: { open: false, z: null },
 
   tapReagent(id) {
     const sel = get().selection;
@@ -146,12 +170,12 @@ export const useLab = create<Store>()((set, get) => ({
       const reagent = catalog.reagents.find((r) => r.id === sel.id);
       if (!reagent) return;
       const res = addReagent(s, id, reagent, vol, deps);
-      set({ ...res.state, pourAnim: res.ok ? { key: animSeq++, fromReagentId: reagent.id, toVesselId: id, startedAt: performance.now(), drop } : s.pourAnim });
+      set({ ...res.state, ...focusPatch(s, s, res.state, id), pourAnim: res.ok ? { key: animSeq++, fromReagentId: reagent.id, toVesselId: id, startedAt: performance.now(), drop } : s.pourAnim });
       return; // reaktiv tanlangan holda qoladi — ketma-ket quyish/tomizish qulay
     }
     if (sel.kind === 'vessel' && sel.pourMode && sel.id !== id) {
       const res = transfer(s, sel.id, id, vol, deps);
-      set({ ...res.state, pourAnim: res.ok ? { key: animSeq++, fromVesselId: sel.id, toVesselId: id, startedAt: performance.now(), drop } : s.pourAnim });
+      set({ ...res.state, ...focusPatch(s, s, res.state, id), pourAnim: res.ok ? { key: animSeq++, fromVesselId: sel.id, toVesselId: id, startedAt: performance.now(), drop } : s.pourAnim });
       return; // quyish rejimi saqlanadi — bir necha marta quyish mumkin
     }
     set({ selection: sel.kind === 'vessel' && sel.id === id && !sel.pourMode ? { kind: 'none' } : { kind: 'vessel', id, pourMode: false } });
@@ -196,7 +220,11 @@ export const useLab = create<Store>()((set, get) => ({
     const next = tick(s, dt, deps);
     set({ time: next.time, vessels: next.vessels, messages: next.messages, lastReactionId: next.lastReactionId, observedReactions: next.observedReactions });
   },
-  setCamera(p) { set({ cameraPreset: p, cameraNonce: get().cameraNonce + 1 }); },
+  setCamera(p) {
+    const sel = get().selection;
+    set({ cameraPreset: p, cameraNonce: get().cameraNonce + 1, ...(p === 'focus' && sel.kind === 'vessel' ? { focusVesselId: sel.id } : {}) });
+  },
+  toggleAutoFocus() { set({ autoFocus: !get().autoFocus }); },
   setQuality(q) { set({ quality: q }); },
   setLabWork(id) { set({ activeLabWorkId: id }); },
   toggleManualStep(key) { set({ manualDone: { ...get().manualDone, [key]: !get().manualDone[key] } }); },
@@ -206,7 +234,7 @@ export const useLab = create<Store>()((set, get) => ({
     if (sel.kind === 'vessel') set(measure(get(), sel.id, tool, deps));
   },
   setQuizResult(labWorkId, score, total) { set({ quizResults: { ...get().quizResults, [labWorkId]: { score, total } } }); },
-  reset() { set({ ...initialState(), ...initialUi(), quality: get().quality, activeLabWorkId: get().activeLabWorkId, quickTest: null, quizResults: get().quizResults }); },
+  reset() { set({ ...initialState(), ...initialUi(), quality: get().quality, autoFocus: get().autoFocus, activeLabWorkId: get().activeLabWorkId, quickTest: null, quizResults: get().quizResults }); },
   setLang(l) {
     set({ lang: l });
     try { localStorage.setItem(LANG_KEY, l); } catch { /* xususiy rejim — saqlanmaydi */ }
@@ -216,6 +244,13 @@ export const useLab = create<Store>()((set, get) => ({
   },
   goMenu() { set({ screen: 'menu', selection: { kind: 'none' }, journalOpen: false }); },
   setBoardOpen(v) { set({ boardOpen: v }); },
+  openPeriodic(z = null) { set({ periodic: { open: true, z } }); },
+  closePeriodic() { set({ periodic: { open: false, z: get().periodic.z } }); },
+  selectElement(z) { set({ periodic: { ...get().periodic, z } }); },
+  openLabWithReagent(reagentId) {
+    get().openLab(null);
+    set({ periodic: { open: false, z: get().periodic.z }, selection: { kind: 'reagent', id: reagentId } });
+  },
   startQuickTest(reactionId, reagentIds) {
     const reagents = reagentIds.map((id) => catalog.reagents.find((r) => r.id === id)).filter((r) => r !== undefined);
     if (reagents.length < 2) return;

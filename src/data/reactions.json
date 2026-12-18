@@ -410,7 +410,10 @@
         "title": "PubChem: Hydrogen",
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrogen"
       }
-    ]
+    ],
+    "kinetics": {
+      "halfLifeS": 15
+    }
   },
   {
     "id": "neutralization-h2so4-naoh",
@@ -594,7 +597,10 @@
         "title": "PubChem: Hydrogen",
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Hydrogen"
       }
-    ]
+    ],
+    "kinetics": {
+      "halfLifeS": 15
+    }
   },
   {
     "id": "mg-hcl",
@@ -640,7 +646,10 @@
         "title": "PubChem: Magnesium chloride",
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Magnesium-chloride"
       }
-    ]
+    ],
+    "kinetics": {
+      "halfLifeS": 4
+    }
   },
   {
     "id": "mg-h2so4",
@@ -686,7 +695,10 @@
         "title": "PubChem: Magnesium sulfate",
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Magnesium-sulfate"
       }
-    ]
+    ],
+    "kinetics": {
+      "halfLifeS": 4
+    }
   },
   {
     "id": "fe-cuso4",
@@ -732,7 +744,10 @@
         "title": "PubChem: Copper",
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper"
       }
-    ]
+    ],
+    "kinetics": {
+      "halfLifeS": 30
+    }
   },
   {
     "id": "zn-cuso4",
@@ -778,7 +793,10 @@
         "title": "PubChem: Zinc sulfate",
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Zinc-sulfate"
       }
-    ]
+    ],
+    "kinetics": {
+      "halfLifeS": 20
+    }
   },
   {
     "id": "precip-na2co3-cacl2",
@@ -874,7 +892,10 @@
         "title": "PubChem: Carbon dioxide",
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Carbon-dioxide"
       }
-    ]
+    ],
+    "kinetics": {
+      "halfLifeS": 6
+    }
   },
   {
     "id": "cuo-h2so4",
@@ -921,6 +942,9 @@
         "title": "PubChem: Copper(II) oxide",
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Copper-II-oxide"
       }
-    ]
+    ],
+    "kinetics": {
+      "halfLifeS": 12
+    }
   }
 ]

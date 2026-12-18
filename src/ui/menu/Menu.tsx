@@ -1,17 +1,25 @@
 import { lazy, Suspense, useCallback, useMemo, useRef, useState, type FormEvent } from 'react';
 import { catalog, useLab } from '../../application/store';
 import { queryMix, type QueryResult } from '../../domain/lab/formulaQuery';
+import { CAUTION_KEY } from '../i18n';
 import { prettyFormula } from '../format';
 import { useI18n, type I18n } from '../i18n';
 import type { StrKey } from '../i18n/strings';
 import { ReactionDetails } from '../hud/Hud';
-import { BoardButton, InstallButton, LangSwitch, Logo } from '../common/Common';
+import { BoardButton, InstallButton, LangSwitch, Logo, PeriodicButton } from '../common/Common';
+import { miniCells } from '../periodic/miniLayout';
+
+const MINI_COLOR: Record<string, string> = {
+  alkali: '#ef4444', 'alkaline-earth': '#f97316', transition: '#eab308', 'post-transition': '#22c55e', metalloid: '#14b8a6',
+  nonmetal: '#0ea5e9', halogen: '#6366f1', 'noble-gas': '#a855f7', lanthanide: '#ec4899', actinide: '#db2777', unknown: '#64748b',
+};
+const MINI = miniCells();
 
 const ReviewPanel = lazy(() => import('./ReviewPanel'));
 
 const EXAMPLES = ['CuSO4 + NaOH', 'AgNO3 + NaCl', 'BaCl2 + Na2SO4', 'Zn + HCl', 'HCl + NaOH', 'Na2CO3 + HCl'];
-type SectionId = 'labs' | 'formula' | 'works' | 'library' | 'review' | 'safety';
-const NAV: [SectionId, StrKey][] = [['labs', 'navLabs'], ['formula', 'navFormula'], ['works', 'navWorks'], ['library', 'navLibrary'], ['review', 'navReview'], ['safety', 'navSafety']];
+type SectionId = 'labs' | 'periodic' | 'formula' | 'works' | 'library' | 'review' | 'safety';
+const NAV: [SectionId, StrKey][] = [['labs', 'navLabs'], ['periodic', 'navPeriodic'], ['formula', 'navFormula'], ['works', 'navWorks'], ['library', 'navLibrary'], ['review', 'navReview'], ['safety', 'navSafety']];
 
 function scrollTo(id: SectionId) {
   document.getElementById(`sec-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -65,6 +73,7 @@ function FormulaResult({ res, i }: { res: QueryResult; i: I18n }) {
     case 'unknownFormula': return <p className="q-msg warn" data-testid="q-result">{i.t('qUnknownFormula', { list: res.tokens.join(', ') })}</p>;
     case 'single': { const s = catalog.substances.get(res.substance); return <p className="q-msg">{i.t('qSingle', { name: s ? `${prettyFormula(s.formula)} (${i.subName(s)})` : res.substance })}</p>; }
     case 'noReaction': return <p className="q-msg info" data-testid="q-result">❔ {i.t('qNoReaction')}</p>;
+    case 'caution': return <p className="q-msg warn" data-testid="q-result">⚠ {i.t('qCaution', { reason: i.t(CAUTION_KEY[res.reason] ?? 'crNoData') })}</p>;
     case 'found': {
       const { ids, missing } = shelfReagentsFor(res.reaction.reactants.map((x) => x.substance).filter((x) => x !== 'h2o'));
       return (
@@ -82,7 +91,7 @@ function FormulaResult({ res, i }: { res: QueryResult; i: I18n }) {
 function FormulaTester({ i }: { i: I18n }) {
   const [text, setText] = useState('');
   const [res, setRes] = useState<QueryResult | null>(null);
-  const run = (value: string) => setRes(queryMix(value, catalog.substances, catalog.reactions));
+  const run = (value: string) => setRes(queryMix(value, catalog.substances, catalog.reactions, catalog.cautions));
   const onSubmit = (e: FormEvent) => { e.preventDefault(); run(text); };
   return (
     <section id="sec-formula" className="m-section formula-sec">
@@ -121,6 +130,8 @@ export function Menu() {
   const openLab = useLab((s) => s.openLab);
   const [grade, setGrade] = useState<number | null>(null);
   const [q, setQ] = useState('');
+  // 240+ reaksiya: sahifalab ko'rsatiladi (sust doskalarda DOM yengil bo'lsin)
+  const [libLimit, setLibLimit] = useState(24);
   const root = useRef<HTMLDivElement>(null);
   const [reviewOpen, setReviewOpen] = useState(false);
   const closeReview = useCallback(() => setReviewOpen(false), []);
@@ -144,6 +155,7 @@ export function Menu() {
         </nav>
         <div className="top-actions">
           <InstallButton />
+          <PeriodicButton compact />
           <LangSwitch />
           <BoardButton />
         </div>
@@ -192,6 +204,20 @@ export function Menu() {
         </div>
       </section>
 
+      <section id="sec-periodic" className="m-section">
+        <button className="pt-card" onClick={() => useLab.getState().openPeriodic()} data-testid="menu-periodic">
+          <div>
+            <p className="kicker">⚛ {t('ptShort')}</p>
+            <h2>{t('ptTitle')}</h2>
+            <p>{t('ptMenuText')}</p>
+            <span className="cta big">{t('ptMenuOpen')} →</span>
+          </div>
+          <div className="pt-mini" aria-hidden>
+            {MINI.map((c) => <i key={c.z} style={{ gridColumn: c.x, gridRow: c.y, background: MINI_COLOR[c.cat] }} />)}
+          </div>
+        </button>
+      </section>
+
       <FormulaTester i={i} />
 
       <section id="sec-works" className="m-section">
@@ -234,8 +260,11 @@ export function Menu() {
           <input type="search" className="search lib-search" placeholder={t('search')} value={q} maxLength={40} onChange={(e) => setQ(e.target.value)} aria-label={t('search')} />
         </div>
         <div className="library">
-          {library.map((r) => <div key={`${r.id}-${i.lang}`} className="lib-item"><ReactionDetails r={r} i={i} /></div>)}
+          {library.slice(0, libLimit).map((r) => <div key={`${r.id}-${i.lang}`} className="lib-item"><ReactionDetails r={r} i={i} /></div>)}
         </div>
+        {library.length > libLimit && (
+          <button className="btn ghost lib-more" onClick={() => setLibLimit((n) => n + 48)} data-testid="lib-more">{t('libMore', { n: library.length - libLimit })}</button>
+        )}
       </section>
 
       <section id="sec-review" className="m-section">

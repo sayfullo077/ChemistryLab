@@ -66,20 +66,24 @@ export function Bench() {
         </group>
       ))}
 
-      {/* reaktiv javoni: po'lat tirgaklar va shisha tokcha */}
-      {[-0.64, 0.64].map((x) => (
-        <mesh key={x} position={[x, topY + SHELF.highY / 2 + 0.03, (SHELF.lowZ + SHELF.highZ) / 2]} material={m.steel} castShadow>
-          <boxGeometry args={[0.02, SHELF.highY + 0.06, 0.24]} />
+      {/* reaktiv javoni: po'lat tirgaklar va 2 ta shisha tokcha (zinapoyasimon) */}
+      {[-SHELF.width / 2, SHELF.width / 2].map((x) => SHELF.tiers.slice(1).map((tr, k) => (
+        <mesh key={`${x}-${k}`} position={[x, topY + tr.y / 2 + 0.02, tr.z]} material={m.steel} castShadow>
+          <boxGeometry args={[0.02, tr.y + 0.04, 0.12]} />
         </mesh>
+      )))}
+      {SHELF.tiers.slice(1).map((tr, k) => (
+        <group key={k}>
+          <mesh position={[0, topY + tr.y, tr.z]} castShadow>
+            <boxGeometry args={[SHELF.width, 0.012, 0.12]} />
+            <meshPhysicalMaterial color="#dff3f5" transparent opacity={0.5} roughness={0.05} clearcoat={1} />
+          </mesh>
+          {/* old chetdagi yorliq relsi */}
+          <mesh position={[0, topY + tr.y - 0.002, tr.z + 0.06]} material={m.steel}>
+            <boxGeometry args={[SHELF.width, 0.036, 0.006]} />
+          </mesh>
+        </group>
       ))}
-      <mesh position={[0, topY + SHELF.highY, SHELF.highZ]} castShadow>
-        <boxGeometry args={[1.28, 0.012, 0.14]} />
-        <meshPhysicalMaterial color="#dff3f5" transparent opacity={0.5} roughness={0.05} clearcoat={1} />
-      </mesh>
-      {/* old chetdagi yorliq relsi */}
-      <mesh position={[0, topY + SHELF.highY - 0.002, SHELF.highZ + 0.07]} material={m.steel}>
-        <boxGeometry args={[1.28, 0.036, 0.006]} />
-      </mesh>
 
       {/* probirka shtativi (oq polipropilen) */}
       <group position={[RACK.x, topY, RACK.z]}>

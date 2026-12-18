@@ -42,3 +42,14 @@ export function InstallButton() {
   if (!can) return null;
   return <button className="install-btn" onClick={() => void promptInstall()} title={t('installTitle')} data-testid="install-app">{t('installApp')}</button>;
 }
+
+/** Davriy jadvalni ochish tugmasi */
+export function PeriodicButton({ compact = false }: { compact?: boolean }) {
+  const open = useLab((s) => s.openPeriodic);
+  const { t } = useI18n();
+  return (
+    <button className="pt-btn" onClick={() => open()} title={t('ptOpenTitle')} aria-label={t('ptOpenTitle')} data-testid="open-periodic">
+      ⚛{compact ? '' : <span className="lbl"> {t('ptShort')}</span>}
+    </button>
+  );
+}

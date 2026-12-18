@@ -508,5 +508,150 @@
         "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Calcium-chloride"
       }
     ]
+  },
+  {
+    "id": "koh",
+    "formula": "KOH",
+    "nameUz": "Kaliy gidroksid (o‘yuvchi kaliy)",
+    "phase": "aq",
+    "ph": "basic",
+    "molarMass": 56.105,
+    "hazardUz": "Kuchli ishqor — ko‘zga juda xavfli. Himoya ko‘zoynagi majburiy.",
+    "sources": [
+      {
+        "title": "PubChem: Potassium hydroxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Potassium-hydroxide"
+      }
+    ]
+  },
+  {
+    "id": "caoh2",
+    "formula": "Ca(OH)2",
+    "nameUz": "Kalsiy gidroksid (ohakli suv)",
+    "phase": "aq",
+    "ph": "basic",
+    "molarMass": 74.092,
+    "hazardUz": "Ishqoriy eritma — ko‘zga tushirmang.",
+    "sources": [
+      {
+        "title": "PubChem: Calcium hydroxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Calcium-hydroxide"
+      }
+    ]
+  },
+  {
+    "id": "kbr",
+    "formula": "KBr",
+    "nameUz": "Kaliy bromid",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 119.002,
+    "sources": [
+      {
+        "title": "PubChem: Potassium bromide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Potassium-bromide"
+      }
+    ]
+  },
+  {
+    "id": "ki",
+    "formula": "KI",
+    "nameUz": "Kaliy yodid",
+    "phase": "aq",
+    "ph": "neutral",
+    "molarMass": 166.002,
+    "sources": [
+      {
+        "title": "PubChem: Potassium iodide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Potassium-iodide"
+      }
+    ]
+  },
+  {
+    "id": "na3po4",
+    "formula": "Na3PO4",
+    "nameUz": "Natriy fosfat",
+    "phase": "aq",
+    "ph": "basic",
+    "molarMass": 163.937,
+    "hazardUz": "Ishqoriy eritma — ko‘zga tushirmang.",
+    "sources": [
+      {
+        "title": "PubChem: Trisodium phosphate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Trisodium-phosphate"
+      }
+    ]
+  },
+  {
+    "id": "alcl3",
+    "formula": "AlCl3",
+    "nameUz": "Alyuminiy xlorid",
+    "phase": "aq",
+    "ph": "acidic",
+    "molarMass": 133.332,
+    "hazardUz": "Eritmasi kislotali, teri va ko‘zni qitiqlaydi.",
+    "sources": [
+      {
+        "title": "PubChem: Aluminum chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Aluminum-chloride"
+      }
+    ]
+  },
+  {
+    "id": "pbno32",
+    "formula": "Pb(NO3)2",
+    "nameUz": "Qo‘rg‘oshin(II) nitrat",
+    "phase": "aq",
+    "ph": "acidic",
+    "molarMass": 331.2,
+    "hazardUz": "ZAHARLI! Faqat o‘qituvchi nazoratida, qo‘lqopda ishlang; chiqindini alohida idishga yig‘ing.",
+    "sources": [
+      {
+        "title": "PubChem: Lead(II) nitrate",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Lead-nitrate"
+      }
+    ]
+  },
+  {
+    "id": "nh4cl",
+    "formula": "NH4Cl",
+    "nameUz": "Ammoniy xlorid (novshadil)",
+    "phase": "aq",
+    "ph": "acidic",
+    "molarMass": 53.489,
+    "sources": [
+      {
+        "title": "PubChem: Ammonium chloride",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Ammonium-chloride"
+      }
+    ]
+  },
+  {
+    "id": "al",
+    "formula": "Al",
+    "nameUz": "Alyuminiy (granula)",
+    "phase": "s",
+    "color": "#d4d8dc",
+    "molarMass": 26.982,
+    "sources": [
+      {
+        "title": "PubChem: Aluminum",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Aluminum"
+      }
+    ]
+  },
+  {
+    "id": "mgo",
+    "formula": "MgO",
+    "nameUz": "Magniy oksid (kuydirilgan magneziya)",
+    "phase": "s",
+    "color": "#f4f4f2",
+    "molarMass": 40.304,
+    "sources": [
+      {
+        "title": "PubChem: Magnesium oxide",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Magnesium-oxide"
+      }
+    ]
   }
 ]

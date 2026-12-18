@@ -30,21 +30,27 @@ function CameraRig() {
     if (preset === 'focus') {
       const s = useLab.getState();
       const sel = s.selection;
-      const v = sel.kind === 'vessel' ? s.vessels.find((x) => x.id === sel.id) : undefined;
+      const vid = s.focusVesselId ?? (sel.kind === 'vessel' ? sel.id : null);
+      const v = vid ? s.vessels.find((x) => x.id === vid) : undefined;
       const [x, y, z] = v ? vesselBase(v.slotId, v.kind) : [0, BENCH.topY, 0.1];
-      tgt.current.set(x, y + 0.07, z);
-      pos.current.set(x + 0.05, y + 0.22, z + 0.42);
+      // idish ekran markazida, biroz yuqoridan: suyuqlik, cho'kma va pufakchalar aniq ko'rinadi
+      const big = v && v.kind !== 'testTube';
+      // shtativdagi probirka: shtativ taxtachalari orasidan, suyuqlik sathida qaraladi
+      tgt.current.set(x, y + (big ? 0.06 : 0.04), z);
+      pos.current.set(x + 0.03, y + (big ? 0.2 : 0.085), z + (big ? 0.42 : 0.27));
     } else {
       pos.current.set(...PRESETS[preset].pos);
       tgt.current.set(...PRESETS[preset].target);
     }
     animating.current = true;
   }, [preset, nonce]);
-  useFrame(() => {
+  useFrame((_, dt) => {
     if (!animating.current) return;
     const c = controls as unknown as { target: THREE.Vector3; update(): void } | null;
-    camera.position.lerp(pos.current, 0.09);
-    if (c) c.target.lerp(tgt.current, 0.09);
+    // kadrlar tezligiga bog'liq emas: sekin doskada ham ~1 s da yetib boradi
+    const k = 1 - Math.exp(-Math.min(dt, 0.1) * 5.5);
+    camera.position.lerp(pos.current, k);
+    if (c) c.target.lerp(tgt.current, k);
     if (camera.position.distanceTo(pos.current) < 0.003) animating.current = false;
   });
   return null;

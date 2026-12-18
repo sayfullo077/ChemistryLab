@@ -1,6 +1,18 @@
 import type { Contents, PhClass, ReactionDef, Substance } from './types';
 
 export const EPS = 1e-6;
+/** Erituvchi: suvli eritmada doim ortiqcha — reaksiya darajasini cheklamaydi va sarflanmaydi. */
+export const SOLVENT = 'h2o';
+
+/** Reagentlar bo'yicha mumkin bo'lgan eng katta reaksiya darajasi (erituvchi hisobga olinmaydi). */
+function maxExtent(c: Readonly<Record<string, number>>, r: ReactionDef): number {
+  let extent = Infinity;
+  for (const t of r.reactants) if (t.substance !== SOLVENT) extent = Math.min(extent, (c[t.substance] ?? 0) / t.coef);
+  return extent;
+}
+function consume(c: Record<string, number>, r: ReactionDef, extent: number): void {
+  for (const t of r.reactants) if (t.substance !== SOLVENT) c[t.substance] = (c[t.substance] ?? 0) - extent * t.coef;
+}
 
 export interface ReactionEvent {
   readonly reactionId: string;
@@ -42,16 +54,16 @@ export function react(
   const events: ReactionEvent[] = [];
   const gases: Record<string, number> = {};
   let heat = 0;
-  const ordered = [...reactions].sort((a, b) => a.priority - b.priority);
+  // Sekin (kinetik) reaksiyalar bu yerda emas — reactKinetic() da vaqt bo'yicha boradi
+  const ordered = reactions.filter((r) => !r.kinetics).sort((a, b) => a.priority - b.priority);
 
   for (let guard = 0; guard < 50; guard++) {
     let applied = false;
     for (const r of ordered) {
       if (!conditionsMet(r, tempC)) continue;
-      let extent = Infinity;
-      for (const t of r.reactants) extent = Math.min(extent, (c[t.substance] ?? 0) / t.coef);
+      const extent = maxExtent(c, r);
       if (!(extent > EPS) || !Number.isFinite(extent)) continue;
-      for (const t of r.reactants) c[t.substance] = (c[t.substance] ?? 0) - extent * t.coef;
+      consume(c, r, extent);
       for (const t of r.products) {
         const s = substances.get(t.substance);
         const amount = extent * t.coef;
@@ -69,6 +81,68 @@ export function react(
     if (!applied) break;
   }
   return { contents: clean(c), events, gasesReleased: gases, heatReleasedJ: heat };
+}
+
+/** Shu idishda boshlanishi mumkin bo'lgan sekin reaksiyalar (barcha reagentlar bor, sharoit mos). */
+export function possibleKinetic(c: Contents, tempC: number, reactions: readonly ReactionDef[]): string[] {
+  return reactions
+    .filter((r) => r.kinetics && conditionsMet(r, tempC) && r.reactants.every((t) => t.substance === SOLVENT || (c[t.substance] ?? 0) > EPS))
+    .map((r) => r.id);
+}
+
+/** Vant-Goff qoidasi: har +10 °C da tezlik ~2 marta (ko'rgazmali yaqinlashuv). */
+export function halfLifeAt(r: ReactionDef, tempC: number): number {
+  const base = r.kinetics?.halfLifeS ?? 0;
+  return Math.max(0.3, base / Math.pow(2, (tempC - 20) / 10));
+}
+
+/**
+ * Sekin reaksiyalarni dt soniyaga oldinga suradi: har qadamda qolgan imkoniyatning
+ * 1 − 2^(−dt/T½) qismi reaksiyaga kirishadi (birinchi tartibli yaqinlashuv).
+ */
+export function reactKinetic(
+  input: Contents,
+  tempC: number,
+  reactions: readonly ReactionDef[],
+  substances: ReadonlyMap<string, Substance>,
+  dt: number,
+): ReactResult {
+  const c: Record<string, number> = { ...input };
+  const events: ReactionEvent[] = [];
+  const gases: Record<string, number> = {};
+  let heat = 0;
+  for (const r of reactions) {
+    if (!r.kinetics || !conditionsMet(r, tempC)) continue;
+    const max = maxExtent(c, r);
+    if (!(max > EPS) || !Number.isFinite(max)) continue;
+    let extent = max * (1 - Math.pow(2, -dt / halfLifeAt(r, tempC)));
+    if (max - extent < 0.002) extent = max; // qoldiq juda oz — tugadi
+    consume(c, r, extent);
+    for (const t of r.products) {
+      const amount = extent * t.coef;
+      if (substances.get(t.substance)?.phase === 'g') gases[t.substance] = (gases[t.substance] ?? 0) + amount;
+      else c[t.substance] = (c[t.substance] ?? 0) + amount;
+    }
+    if (r.observation.deltaH_kJ !== undefined) heat += -r.observation.deltaH_kJ * extent;
+    events.push({ reactionId: r.id, extentMmol: extent });
+  }
+  return { contents: clean(c), events, gasesReleased: gases, heatReleasedJ: heat };
+}
+
+/** Ehtiyotkor javob talab qiladigan juftlik (qoidalar generatori ro'yxati). */
+export interface CautionRule {
+  readonly id: string;
+  readonly substances: readonly [string, string];
+  readonly reason: string;
+}
+
+/**
+ * Idishdagi moddalar orasida ishonchli qoida bo'lmagan juftlik bormi? Bo'lsa — natija
+ * ko'rsatilmaydi, faqat sabab aytiladi (o'ylab topilgan natija yo'q).
+ */
+export function findCaution(c: Contents, cautions: readonly CautionRule[]): CautionRule | null {
+  for (const k of cautions) if ((c[k.substances[0]] ?? 0) > EPS && (c[k.substances[1]] ?? 0) > EPS) return k;
+  return null;
 }
 
 const PH_ORDER: readonly PhClass[] = ['veryAcidic', 'acidic', 'neutral', 'weaklyBasic', 'basic'];

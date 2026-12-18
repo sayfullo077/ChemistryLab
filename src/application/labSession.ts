@@ -2,7 +2,7 @@
  * Ilova qatlami: foydalanuvchi amallari (use-case) — toza funksiyalar.
  * UI (React/Three) bu yerga bog'liq, bu qatlam esa faqat domain'ga bog'liq.
  */
-import { EPS, mixturePh, react } from '../domain/lab/engine';
+import { EPS, findCaution, mixturePh, possibleKinetic, react, reactKinetic, type CautionRule } from '../domain/lab/engine';
 import type { Contents, PhClass, ReactionDef, ReagentDef, Substance } from '../domain/lab/types';
 import { DROP_ML, POUR_MAX_ML, POUR_MIN_ML, SLOTS, SNAP_RADIUS, VESSEL_SPECS, type VesselKind } from './layout';
 
@@ -24,6 +24,28 @@ export interface Vessel {
   /** Gaz pufakchalari qachongacha ko'rinadi (sessiya vaqti, s) */
   readonly bubblesUntil: number;
   readonly lastReactionIds: readonly string[];
+  /** Hozir davom etayotgan sekin reaksiyalar (metall + kislota va h.k.) */
+  readonly activeKinetic: readonly string[];
+  /** Gaz ajralish tezligi, mmol/s (pufakchalar soni uchun) */
+  readonly gasRate: number;
+  /** Oxirgi reaksiya effekti — 3D animatsiya va reaksiya kartasi uchun */
+  readonly fx: ReactionFx | null;
+}
+
+/** Reaksiyada nima kuzatiladi: ko'rgazmali effektlar uchun (ma'lumotlardan hisoblanadi, o'ylab topilmaydi). */
+export interface ReactionFx {
+  /** Sessiya vaqti, s */
+  readonly t: number;
+  readonly reactionId: string;
+  /** Hosil bo'lgan cho'kma (qattiq mahsulot) */
+  readonly precipitate?: string;
+  /** Ajralgan gaz */
+  readonly gas?: string;
+  /** Harorat o'zgarishi, °C */
+  readonly dT: number;
+  readonly heat: 'ekzotermik' | 'endotermik' | 'sezilarsiz';
+  /** Metall sirtiga boshqa metall qoplanadi (o'rin olish) */
+  readonly coating?: string;
 }
 
 export type LabMessageKind = 'info' | 'success' | 'warning' | 'reaction' | 'unknown' | 'measure';
@@ -36,7 +58,7 @@ export interface VesselRef {
 /** Xabar kodi — matn UI qatlamida tanlangan tilda (uz/ru/en) yasaladi. */
 export type MsgCode =
   | 'ready' | 'noSlot' | 'vesselAdded' | 'notEmpty' | 'vesselRemoved'
-  | 'reaction' | 'safety' | 'unknownMix' | 'noReaction'
+  | 'reaction' | 'safety' | 'unknownMix' | 'noReaction' | 'caution'
   | 'overHalf' | 'overHalfShort' | 'added' | 'hazard' | 'sourceEmpty' | 'poured' | 'emptied'
   | 'burnerOn' | 'burnerOff' | 'onBurnerHot' | 'onBurnerCold'
   | 'thermo' | 'paper' | 'paperEmpty';
@@ -51,6 +73,8 @@ export interface MsgParams {
   readonly amount?: 'ml' | 'drop' | 'drops2' | 'piece';
   /** Termometr ko'rsatkichi, °C */
   readonly temp?: number;
+  /** Ehtiyotkor javob sababi (CautionReason) */
+  readonly reason?: string;
   /** Indikator qog'oz natijasi */
   readonly ph?: PhClass | 'unknown';
 }
@@ -78,6 +102,8 @@ export interface LabState {
 export interface Deps {
   readonly substances: ReadonlyMap<string, Substance>;
   readonly reactions: readonly ReactionDef[];
+  /** Ishonchli qoida yo'q juftliklar (ehtiyotkor javob) */
+  readonly cautions?: readonly CautionRule[];
 }
 
 let msgSeq = 1;
@@ -90,7 +116,7 @@ function pushMsg(state: LabState, ...m: LabMessage[]): LabState {
 }
 
 function mkVessel(id: string, kind: VesselKind, slotId: string, num: number): Vessel {
-  return { id, kind, slotId, num, contents: {}, volumeMl: 0, tempC: ROOM_TEMP, bubblesUntil: 0, lastReactionIds: [] };
+  return { id, kind, slotId, num, contents: {}, volumeMl: 0, tempC: ROOM_TEMP, bubblesUntil: 0, lastReactionIds: [], activeKinetic: [], gasRate: 0, fx: null };
 }
 
 export function initialState(): LabState {
@@ -135,10 +161,22 @@ function meaningfulSubstances(c: Contents, subs: ReadonlyMap<string, Substance>)
   return Object.keys(c).filter((id) => (c[id] ?? 0) > EPS && id !== 'h2o' && !subs.get(id)?.indicator);
 }
 
+function fxFor(reactionId: string, deps: Deps, t: number, dT: number, hadSolids: ReadonlySet<string>): ReactionFx | null {
+  const r = deps.reactions.find((x) => x.id === reactionId);
+  if (!r) return null;
+  const solidProducts = r.products.filter((p) => deps.substances.get(p.substance)?.phase === 's');
+  const gas = r.products.find((p) => deps.substances.get(p.substance)?.phase === 'g')?.substance;
+  const metalSolidReactant = r.reactants.some((p) => deps.substances.get(p.substance)?.phase === 's' && /^[A-Z][a-z]?$/.test(deps.substances.get(p.substance)!.formula));
+  const metalProduct = solidProducts.find((p) => /^[A-Z][a-z]?$/.test(deps.substances.get(p.substance)!.formula));
+  const precipitate = solidProducts.find((p) => p !== metalProduct && !hadSolids.has(p.substance))?.substance;
+  return { t, reactionId, precipitate, gas, dT, heat: r.observation.heat, coating: metalSolidReactant && metalProduct ? metalProduct.substance : undefined };
+}
+
 /** Domain reaksiya dvigatelini ishga tushiradi va natijani holatga yozadi. */
 function runChemistry(state: LabState, vesselId: string, deps: Deps, mixedNew: boolean): LabState {
   const v = state.vessels.find((x) => x.id === vesselId);
   if (!v) return state;
+  const hadSolids = new Set(Object.keys(v.contents).filter((k) => deps.substances.get(k)?.phase === 's'));
   const res = react(v.contents, v.tempC, deps.reactions, deps.substances);
   let tempC = v.tempC;
   if (res.heatReleasedJ !== 0 && v.volumeMl > 0) {
@@ -146,25 +184,52 @@ function runChemistry(state: LabState, vesselId: string, deps: Deps, mixedNew: b
   }
   const gasMmol = Object.values(res.gasesReleased).reduce((a, b) => a + b, 0);
   const bubblesUntil = gasMmol > EPS ? Math.max(v.bubblesUntil, state.time + Math.min(8, 2.5 + gasMmol * 2)) : v.bubblesUntil;
-  // Hajm: hosil bo'lgan suv hisobga olinadi (1 mmol H2O ≈ 0,018 ml — sezilarsiz), gaz chiqib ketadi
+  // Sekin reaksiyalar: yangi boshlanganlari xabar qilinadi, so'ng tick() da vaqt bo'yicha boradi
+  const possible = possibleKinetic(res.contents, tempC, deps.reactions);
+  const started = possible.filter((id) => !v.activeKinetic.includes(id));
+  const eventIds = [...res.events.map((e) => e.reactionId), ...started];
+  const lastId = eventIds[eventIds.length - 1];
+  const fx = lastId ? fxFor(lastId, deps, state.time, tempC - v.tempC, hadSolids) : v.fx;
   let next = updateVessel(state, vesselId, (old) => ({
     ...old,
     contents: res.contents,
     tempC,
     bubblesUntil,
-    lastReactionIds: res.events.length ? res.events.map((e) => e.reactionId) : old.lastReactionIds,
+    activeKinetic: possible,
+    lastReactionIds: eventIds.length ? eventIds : old.lastReactionIds,
+    fx,
   }));
-  if (res.events.length) {
-    const msgs = res.events.map((e) => {
-      return msg('reaction', 'reaction', { v: ref(v) }, e.reactionId);
-    });
-    const lastId = res.events[res.events.length - 1]!.reactionId;
-    const observed = [...new Set([...next.observedReactions, ...res.events.map((e) => e.reactionId)])];
-    next = pushMsg({ ...next, lastReactionId: lastId, observedReactions: observed }, ...msgs, msg('warning', 'safety', {}, lastId));
-  } else if (mixedNew && meaningfulSubstances(res.contents, deps.substances).length >= 2) {
+  if (eventIds.length) {
+    const msgs = eventIds.map((id) => msg('reaction', 'reaction', { v: ref(v) }, id));
+    const observed = [...new Set([...next.observedReactions, ...eventIds])];
+    next = pushMsg({ ...next, lastReactionId: lastId!, observedReactions: observed }, ...msgs, msg('warning', 'safety', {}, lastId));
+  } else if (mixedNew && !possible.length && meaningfulSubstances(res.contents, deps.substances).length >= 2) {
+    const caution = findCaution(res.contents, deps.cautions ?? []);
+    if (caution) return pushMsg(next, msg('unknown', 'caution', { v: ref(v), reason: caution.reason }));
     const ph = mixturePh(res.contents, deps.substances);
     next = pushMsg(next, msg('unknown', ph === 'unknown' ? 'unknownMix' : 'noReaction', { v: ref(v) }));
   }
+  return next;
+}
+
+/** Sekin reaksiyalarni dt soniyaga suradi (gaz asta-sekin ajraladi, metall asta eriydi). */
+function advanceKinetic(state: LabState, v: Vessel, dt: number, deps: Deps): LabState {
+  const active = deps.reactions.filter((r) => v.activeKinetic.includes(r.id));
+  const res = reactKinetic(v.contents, v.tempC, active, deps.substances, dt);
+  const gas = Object.values(res.gasesReleased).reduce((a, b) => a + b, 0);
+  let tempC = v.tempC;
+  if (res.heatReleasedJ !== 0 && v.volumeMl > 0) tempC = Math.min(100, tempC + res.heatReleasedJ / (v.volumeMl * WATER_HEAT_CAPACITY));
+  const still = possibleKinetic(res.contents, tempC, active);
+  let next = updateVessel(state, v.id, (o) => ({
+    ...o,
+    contents: res.contents,
+    tempC,
+    gasRate: dt > 0 ? gas / dt : 0,
+    bubblesUntil: gas > EPS ? Math.max(o.bubblesUntil, state.time + 0.8) : o.bubblesUntil,
+    activeKinetic: still,
+  }));
+  // hosil bo'lgan mahsulotlar boshqa moddalar bilan reaksiyaga kirishishi mumkin
+  if (res.events.length) next = runChemistry(next, v.id, deps, false);
   return next;
 }
 
@@ -280,6 +345,8 @@ export function tick(state: LabState, dt: number, deps: Deps): LabState {
     } else if (t > ROOM_TEMP) {
       t = Math.max(ROOM_TEMP, t - COOL_RATE * dt);
     }
+    if (v.activeKinetic.length) next = advanceKinetic(next, next.vessels.find((x) => x.id === v.id)!, dt, deps);
+    else if (v.gasRate) next = updateVessel(next, v.id, (o) => ({ ...o, gasRate: 0 }));
     if (t !== v.tempC) {
       const crossed = deps.reactions.some((r) => r.conditions.minTempC !== undefined && v.tempC < r.conditions.minTempC && t >= r.conditions.minTempC);
       next = updateVessel(next, v.id, (o) => ({ ...o, tempC: t }));

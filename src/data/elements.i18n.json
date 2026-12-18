@@ -1,0 +1,326 @@
+{
+ "ru": {
+  "1": {
+   "about": "Самый лёгкий и самый распространённый элемент во Вселенной. Бесцветный горючий газ (H₂), входит в состав воды.",
+   "uses": "Синтез аммиака, гидрогенизация жиров, ракетное топливо, водородная энергетика (топливные элементы)."
+  },
+  "2": {
+   "about": "Инертный газ, легче воздуха, не горит. Практически не вступает в реакции.",
+   "uses": "Воздушные шары, жидкий гелий для охлаждения магнитов МРТ, дыхательные смеси водолазов."
+  },
+  "3": {
+   "about": "Самый лёгкий металл, щелочной. Реагирует с водой с выделением водорода.",
+   "uses": "Литий-ионные аккумуляторы (телефоны, электромобили), сплавы, медицина."
+  },
+  "6": {
+   "about": "Основа жизни — входит во все органические вещества. Аллотропы: алмаз, графит, графен, фуллерены.",
+   "uses": "Топливо (уголь), производство стали, карандаши (графит), алмазный инструмент, активированный уголь."
+  },
+  "7": {
+   "about": "Бесцветный малоактивный газ (N₂), ~78% воздуха. Входит в состав белков и нуклеиновых кислот.",
+   "uses": "Производство аммиака и удобрений, жидкий азот для охлаждения, хранение продуктов."
+  },
+  "8": {
+   "about": "~21% воздуха, самый распространённый элемент земной коры. Поддерживает горение и дыхание.",
+   "uses": "Медицина, металлургия, сварка, очистка воды."
+  },
+  "9": {
+   "about": "Самый активный неметалл и самый электроотрицательный элемент. Бледно-жёлтый ядовитый газ.",
+   "uses": "Зубная паста (фториды), тефлон, хладагенты, обогащение урана."
+  },
+  "10": {
+   "about": "Инертный газ, в электрическом разряде светится красно-оранжевым.",
+   "uses": "Неоновые рекламные лампы, лазеры, криогеника."
+  },
+  "11": {
+   "about": "Мягкий серебристый щелочной металл, бурно реагирует с водой. Хранят под керосином.",
+   "uses": "Поваренная соль (NaCl), сода, натриевые лампы, химическая промышленность."
+  },
+  "12": {
+   "about": "Лёгкий серебристый металл, горит ослепительно белым пламенем. Входит в хлорофилл.",
+   "uses": "Лёгкие сплавы (авиация, автомобили), пиротехника, медицина."
+  },
+  "13": {
+   "about": "Самый распространённый металл земной коры. Лёгкий, коррозионностойкий (защитная оксидная плёнка).",
+   "uses": "Авиастроение, фольга, посуда, провода, строительство."
+  },
+  "14": {
+   "about": "Металлоид; в природе широко распространён в виде песка (SiO₂) и силикатов.",
+   "uses": "Полупроводники (микросхемы), солнечные панели, стекло, цемент."
+  },
+  "15": {
+   "about": "Неметалл; белый фосфор ядовит и самовоспламеняется, красный — устойчивее. Есть в ДНК и костях.",
+   "uses": "Удобрения (фосфаты), спички (красный фосфор), моющие средства."
+  },
+  "16": {
+   "about": "Жёлтый твёрдый неметалл, горит синим пламенем с образованием SO₂.",
+   "uses": "Производство серной кислоты, вулканизация каучука, удобрения, лекарства."
+  },
+  "17": {
+   "about": "Жёлто-зелёный ядовитый газ (Cl₂) с резким запахом; галоген.",
+   "uses": "Обеззараживание воды, ПВХ, отбеливатели, соляная кислота."
+  },
+  "18": {
+   "about": "Инертный газ, ~0,93% воздуха.",
+   "uses": "Защитная среда при сварке, лампы накаливания, металлургия."
+  },
+  "19": {
+   "about": "Очень активный щелочной металл; реагирует с водой, пламя фиолетовое. Важен для растений.",
+   "uses": "Удобрения (калийные соли), мыло, медицина (электролит организма)."
+  },
+  "20": {
+   "about": "Щёлочноземельный металл; входит в кости, зубы, известняк (CaCO₃) и мрамор.",
+   "uses": "Строительство (известь, цемент, гипс), металлургия, пищевые добавки."
+  },
+  "22": {
+   "about": "Прочный, лёгкий, очень коррозионностойкий переходный металл.",
+   "uses": "Авиация, медицинские имплантаты, белила (TiO₂)."
+  },
+  "24": {
+   "about": "Твёрдый блестящий переходный металл; соединения окрашены (зелёные, жёлтые, оранжевые).",
+   "uses": "Нержавеющая сталь, хромирование, пигменты."
+  },
+  "25": {
+   "about": "Переходный металл; KMnO₄ (марганцовка) — фиолетовый сильный окислитель.",
+   "uses": "Производство стали, батарейки, дезинфекция (KMnO₄)."
+  },
+  "26": {
+   "about": "Самый используемый металл, основа ядра Земли. Во влажном воздухе ржавеет. Входит в гемоглобин.",
+   "uses": "Сталь и чугун, строительство, машиностроение, магниты."
+  },
+  "27": {
+   "about": "Магнитный переходный металл, соединения дают синий цвет. Входит в витамин B₁₂.",
+   "uses": "Аккумуляторы, жаропрочные сплавы, синие пигменты."
+  },
+  "28": {
+   "about": "Серебристый коррозионностойкий магнитный металл; соли зелёные.",
+   "uses": "Нержавеющая сталь, монеты, никелирование, аккумуляторы."
+  },
+  "29": {
+   "about": "Красноватый металл, отлично проводит ток и тепло. Растворы солей меди(II) синие.",
+   "uses": "Электропровода, трубы, бронза и латунь."
+  },
+  "30": {
+   "about": "Голубовато-белый металл, вытесняет водород из разбавленных кислот.",
+   "uses": "Оцинковка железа, батарейки, латунь."
+  },
+  "33": {
+   "about": "Металлоид; соединения очень ядовиты.",
+   "uses": "Полупроводники (GaAs), консервация древесины (ограниченно)."
+  },
+  "35": {
+   "about": "Единственный жидкий при комнатной температуре неметалл; красно-бурый, ядовитые пары.",
+   "uses": "Антипирены, лекарства, фотография (AgBr)."
+  },
+  "47": {
+   "about": "Металл с наивысшей электро- и теплопроводностью; благородный металл.",
+   "uses": "Ювелирные изделия, монеты, электроника, зеркала; AgNO₃ — реактив на хлориды."
+  },
+  "50": {
+   "about": "Мягкий серебристый металл, известен с древности.",
+   "uses": "Припой, лужение консервных банок, бронза."
+  },
+  "53": {
+   "about": "Чёрно-фиолетовые кристаллы, галоген; при нагревании возгоняется в фиолетовый пар. Нужен щитовидной железе.",
+   "uses": "Йодная настойка (антисептик), йодированная соль, медицина."
+  },
+  "56": {
+   "about": "Щёлочноземельный металл; растворимые соли бария ядовиты, BaSO₄ нерастворим и безвреден.",
+   "uses": "Рентгеноконтраст (BaSO₄), пиротехника (зелёное пламя), обнаружение сульфатов (BaCl₂)."
+  },
+  "74": {
+   "about": "Металл с самой высокой температурой плавления (~3422 °C).",
+   "uses": "Нити ламп накаливания, твёрдые сплавы, режущий инструмент."
+  },
+  "78": {
+   "about": "Серебристо-белый благородный металл, важный катализатор.",
+   "uses": "Автомобильные катализаторы, ювелирные изделия, лабораторная посуда, электроды."
+  },
+  "79": {
+   "about": "Жёлтый благородный металл; не окисляется, растворяется лишь в царской водке.",
+   "uses": "Ювелирные изделия, контакты в электронике, золотой запас, стоматология."
+  },
+  "80": {
+   "about": "Единственный жидкий при комнатной температуре металл; пары очень ядовиты.",
+   "uses": "Раньше термометры и лампы; сейчас ограничено из-за токсичности."
+  },
+  "82": {
+   "about": "Тяжёлый мягкий ядовитый металл.",
+   "uses": "Аккумуляторы, защита от излучения, припой (ограниченно)."
+  },
+  "86": {
+   "about": "Радиоактивный инертный газ, может накапливаться в подвалах.",
+   "uses": "Научные исследования; контролируется как опасный источник излучения."
+  },
+  "88": {
+   "about": "Радиоактивный щёлочноземельный металл, открыт Марией и Пьером Кюри.",
+   "uses": "Исторически — светящиеся краски и медицина; сейчас почти не используется."
+  },
+  "92": {
+   "about": "Тяжёлый радиоактивный металл, встречается в природе.",
+   "uses": "Топливо для атомных электростанций (U-235)."
+  }
+ },
+ "en": {
+  "1": {
+   "about": "The lightest and most abundant element in the universe. A colourless, flammable gas (H₂); part of water.",
+   "uses": "Ammonia synthesis, hydrogenation of fats, rocket fuel, hydrogen energy (fuel cells)."
+  },
+  "2": {
+   "about": "A noble gas, lighter than air and non-flammable. Almost chemically inert.",
+   "uses": "Balloons, liquid helium for cooling MRI magnets, breathing mixtures for divers."
+  },
+  "3": {
+   "about": "The lightest metal, an alkali metal. Reacts with water releasing hydrogen.",
+   "uses": "Lithium-ion batteries (phones, electric cars), alloys, medicine."
+  },
+  "6": {
+   "about": "The basis of life — present in all organic compounds. Allotropes: diamond, graphite, graphene, fullerenes.",
+   "uses": "Fuel (coal), steelmaking, pencils (graphite), diamond tools, activated carbon."
+  },
+  "7": {
+   "about": "A colourless, unreactive gas (N₂) making up ~78% of air. Found in proteins and nucleic acids.",
+   "uses": "Ammonia and fertiliser production, liquid nitrogen for cooling, food packaging."
+  },
+  "8": {
+   "about": "About 21% of air and the most abundant element in Earth's crust. Supports combustion and respiration.",
+   "uses": "Medicine, metallurgy, welding, water treatment."
+  },
+  "9": {
+   "about": "The most reactive non-metal and the most electronegative element. A pale-yellow, highly toxic gas.",
+   "uses": "Toothpaste (fluorides), PTFE (Teflon), refrigerants, uranium enrichment."
+  },
+  "10": {
+   "about": "A noble gas that glows red-orange in an electric discharge.",
+   "uses": "Neon signs, lasers, cryogenics."
+  },
+  "11": {
+   "about": "A soft, silvery alkali metal that reacts vigorously with water; stored under kerosene.",
+   "uses": "Table salt (NaCl), soda, sodium-vapour lamps, chemical industry."
+  },
+  "12": {
+   "about": "A light, silvery metal that burns with a blinding white flame. Part of chlorophyll.",
+   "uses": "Light alloys (aircraft, cars), fireworks, medicine."
+  },
+  "13": {
+   "about": "The most abundant metal in Earth's crust. Light and corrosion-resistant (protective oxide layer).",
+   "uses": "Aircraft, foil, cookware, power lines, construction."
+  },
+  "14": {
+   "about": "A metalloid; very common in nature as sand (SiO₂) and silicates.",
+   "uses": "Semiconductors (microchips), solar cells, glass, cement."
+  },
+  "15": {
+   "about": "A non-metal; white phosphorus is toxic and self-igniting, red phosphorus is more stable. Found in DNA and bones.",
+   "uses": "Fertilisers (phosphates), matches (red phosphorus), detergents."
+  },
+  "16": {
+   "about": "A yellow solid non-metal; burns with a blue flame forming SO₂.",
+   "uses": "Sulfuric acid production, rubber vulcanisation, fertilisers, medicines."
+  },
+  "17": {
+   "about": "A yellow-green, pungent, toxic gas (Cl₂); a halogen.",
+   "uses": "Water disinfection, PVC plastics, bleach, hydrochloric acid."
+  },
+  "18": {
+   "about": "A noble gas, about 0.93% of air.",
+   "uses": "Shielding gas for welding, light bulbs, metallurgy."
+  },
+  "19": {
+   "about": "A very reactive alkali metal; reacts with water with a lilac flame. Essential for plants.",
+   "uses": "Fertilisers (potash), soap, medicine (body electrolyte)."
+  },
+  "20": {
+   "about": "An alkaline-earth metal found in bones, teeth, limestone (CaCO₃) and marble.",
+   "uses": "Construction (lime, cement, plaster), metallurgy, dietary supplements."
+  },
+  "22": {
+   "about": "A strong, light and highly corrosion-resistant transition metal.",
+   "uses": "Aerospace, medical implants, white pigment (TiO₂)."
+  },
+  "24": {
+   "about": "A hard, shiny transition metal with colourful compounds (green, yellow, orange).",
+   "uses": "Stainless steel, chrome plating, pigments."
+  },
+  "25": {
+   "about": "A transition metal; KMnO₄ (potassium permanganate) is a purple, strong oxidising agent.",
+   "uses": "Steelmaking, batteries, disinfection (KMnO₄)."
+  },
+  "26": {
+   "about": "The most used metal and the main component of Earth's core. Rusts in moist air. Part of haemoglobin.",
+   "uses": "Steel and cast iron, construction, machinery, magnets."
+  },
+  "27": {
+   "about": "A magnetic transition metal whose compounds give blue colours. Part of vitamin B₁₂.",
+   "uses": "Batteries, superalloys, blue pigments."
+  },
+  "28": {
+   "about": "A silvery, corrosion-resistant magnetic metal; its salts are green.",
+   "uses": "Stainless steel, coins, nickel plating, batteries."
+  },
+  "29": {
+   "about": "A reddish metal and an excellent conductor of electricity and heat. Copper(II) salt solutions are blue.",
+   "uses": "Electrical wiring, pipes, bronze and brass."
+  },
+  "30": {
+   "about": "A bluish-white metal that displaces hydrogen from dilute acids.",
+   "uses": "Galvanising iron, batteries, brass."
+  },
+  "33": {
+   "about": "A metalloid whose compounds are highly toxic.",
+   "uses": "Semiconductors (GaAs), wood preservation (restricted)."
+  },
+  "35": {
+   "about": "The only non-metal that is liquid at room temperature; red-brown with toxic vapour.",
+   "uses": "Flame retardants, medicines, photography (AgBr)."
+  },
+  "47": {
+   "about": "The best conductor of electricity and heat; a precious metal.",
+   "uses": "Jewellery, coins, electronics, mirrors; AgNO₃ is the lab test reagent for chlorides."
+  },
+  "50": {
+   "about": "A soft, silvery metal known since antiquity.",
+   "uses": "Solder, tin-plating cans, bronze."
+  },
+  "53": {
+   "about": "Dark violet crystals, a halogen; sublimes to violet vapour on heating. Essential for the thyroid.",
+   "uses": "Iodine tincture (antiseptic), iodised salt, medicine."
+  },
+  "56": {
+   "about": "An alkaline-earth metal; soluble barium salts are toxic, while BaSO₄ is insoluble and harmless.",
+   "uses": "X-ray contrast (BaSO₄), fireworks (green flame), sulfate test (BaCl₂)."
+  },
+  "74": {
+   "about": "The metal with the highest melting point (~3422 °C).",
+   "uses": "Light-bulb filaments, hard alloys, cutting tools."
+  },
+  "78": {
+   "about": "A silvery-white precious metal and an important catalyst.",
+   "uses": "Car catalytic converters, jewellery, lab equipment, electrodes."
+  },
+  "79": {
+   "about": "A yellow precious metal; does not tarnish and dissolves only in aqua regia.",
+   "uses": "Jewellery, electronic contacts, gold reserves, dentistry."
+  },
+  "80": {
+   "about": "The only metal that is liquid at room temperature; its vapour is highly toxic.",
+   "uses": "Formerly thermometers and lamps; now restricted because of toxicity."
+  },
+  "82": {
+   "about": "A heavy, soft, toxic metal.",
+   "uses": "Car batteries, radiation shielding, solder (restricted)."
+  },
+  "86": {
+   "about": "A radioactive noble gas that can accumulate in basements.",
+   "uses": "Research; monitored as a health hazard."
+  },
+  "88": {
+   "about": "A radioactive alkaline-earth metal discovered by Marie and Pierre Curie.",
+   "uses": "Historically luminous paint and medicine; little used today."
+  },
+  "92": {
+   "about": "A heavy radioactive metal found in nature.",
+   "uses": "Fuel for nuclear power plants (U-235)."
+  }
+ }
+}

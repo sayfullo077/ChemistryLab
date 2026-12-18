@@ -7,6 +7,11 @@ const cat = buildCatalog(true);
 const deps = { substances: cat.substances, reactions: cat.reactions };
 const R = (id: string) => cat.reagents.find((r) => r.id === id)!;
 const tube = (s: LabState, id = 'tube-1') => s.vessels.find((v) => v.id === id)!;
+/** Sekin (kinetik) reaksiyalar uchun vaqtni oldinga surish */
+function wait(s: LabState, sec: number): LabState {
+  for (let i = 0; i < sec * 2; i++) s = tick(s, 0.5, deps);
+  return s;
+}
 function pour(s: LabState, reagent: string, ml = 2, vessel = 'tube-1') {
   return addReagent(s, vessel, R(reagent), ml, deps).state;
 }
@@ -64,6 +69,10 @@ describe('reaksiya dvigateli', () => {
     let s = initialState();
     s = pour(s, 'r-zn');
     s = pour(s, 'r-hcl', 2); // 2 mmol HCl -> 1 mmol Zn sarflanadi
+    expect(tube(s).activeKinetic).toContain('zn-hcl'); // sekin boradi
+    s = wait(s, 2);
+    expect(tube(s).gasRate).toBeGreaterThan(0);
+    s = wait(s, 300);
     expect(tube(s).contents.zn).toBeCloseTo(0.5);
     expect(tube(s).contents.zncl2).toBeCloseTo(1);
     expect(tube(s).bubblesUntil).toBeGreaterThan(0);
@@ -140,6 +149,7 @@ describe('idishlar va tomchilab qo‘shish', () => {
     let s = initialState();
     s = pour(s, 'r-cuso4', 2); // 1 mmol
     s = pour(s, 'r-fe'); // 1,5 mmol
+    s = wait(s, 400);
     const t = tube(s);
     expect(t.contents.cuso4 ?? 0).toBe(0);
     expect(t.contents.cu).toBeCloseTo(1);
@@ -151,6 +161,7 @@ describe('idishlar va tomchilab qo‘shish', () => {
     let s = initialState();
     s = pour(s, 'r-caco3'); // 1 mmol
     s = pour(s, 'r-hcl', 4);
+    s = wait(s, 120);
     const t = tube(s);
     expect(t.contents.caco3 ?? 0).toBe(0);
     expect(t.contents.cacl2).toBeCloseTo(1);

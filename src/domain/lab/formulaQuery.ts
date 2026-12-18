@@ -18,14 +18,21 @@ export type QueryResult =
   | { readonly kind: 'unknownFormula'; readonly tokens: readonly string[] }
   | { readonly kind: 'single'; readonly substance: string }
   | { readonly kind: 'found'; readonly reaction: ReactionDef; readonly substances: readonly string[] }
-  | { readonly kind: 'noReaction'; readonly substances: readonly string[] };
+  | { readonly kind: 'noReaction'; readonly substances: readonly string[] }
+  /** Ishonchli qoida yo'q — natija ko'rsatilmaydi, faqat sabab */
+  | { readonly kind: 'caution'; readonly reason: string; readonly substances: readonly string[] };
 
 /**
  * Kiritilgan matnni tahlil qiladi. Ajratgichlar: "+", ",", ";".
  * Koeffitsiyentlar ("2NaOH") e'tiborga olinmaydi — faqat qaysi moddalar aralashtirilishi muhim.
  * Suv (h2o) reaksiya muhiti hisoblanadi va moslashtirishda hisobga olinmaydi.
  */
-export function queryMix(input: string, substances: ReadonlyMap<string, Substance>, reactions: readonly ReactionDef[]): QueryResult {
+export function queryMix(
+  input: string,
+  substances: ReadonlyMap<string, Substance>,
+  reactions: readonly ReactionDef[],
+  cautions: readonly { readonly substances: readonly string[]; readonly reason: string }[] = [],
+): QueryResult {
   const text = input.slice(0, MAX_INPUT);
   const left = text.split(/->|→|=/)[0] ?? '';
   const raw = left.split(/[+,;]/).map((t) => t.trim()).filter(Boolean);
@@ -53,5 +60,7 @@ export function queryMix(input: string, substances: ReadonlyMap<string, Substanc
       return rs.length === set.size && rs.every((id) => set.has(id));
     })
     .sort((a, b) => b.priority - a.priority)[0];
-  return hit ? { kind: 'found', reaction: hit, substances: mix } : { kind: 'noReaction', substances: mix };
+  if (hit) return { kind: 'found', reaction: hit, substances: mix };
+  const c = cautions.find((k) => k.substances.every((id) => set.has(id)));
+  return c ? { kind: 'caution', reason: c.reason, substances: mix } : { kind: 'noReaction', substances: mix };
 }

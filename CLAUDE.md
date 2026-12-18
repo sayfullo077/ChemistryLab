@@ -5,3 +5,4 @@
 - Reaksiyalar faqat `src/data/*.json` orqali qo‘shiladi; har birida tenglama, sharoit, kuzatuv, xavfsizlik, manba, status.
 - Har o‘zgarishdan keyin: `npm run check`.
 - Bazada yo‘q aralashma uchun natija o‘ylab topilmaydi.
+- `src/data/generated/*` qo‘lda tahrirlanmaydi: `npm run generate:reactions` (qoidalar — `src/domain/rules/`). Unit test generatsiya yangilanganini tekshiradi.

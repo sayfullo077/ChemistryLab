@@ -7,7 +7,8 @@ import { molecularEquation, prettyFormula, prettyIonic, prettyText } from '../fo
 import { QuizDialog, ReportDialog, TheoryCard } from './Pedagogy';
 import { useI18n, type I18n } from '../i18n';
 import type { StrKey } from '../i18n/strings';
-import { BoardButton, LangSwitch, Logo } from '../common/Common';
+import { BoardButton, LangSwitch, Logo, PeriodicButton } from '../common/Common';
+import { ReactionCallout } from './ReactionCallout';
 
 const STATUS_KEY = { qoralama: 'stQoralama', tekshiruvda: 'stTekshiruvda', tasdiqlangan: 'stTasdiqlangan' } as const;
 export const CATEGORIES: { id: ReagentCategory; key: StrKey; color: string }[] = [
@@ -38,7 +39,9 @@ function TopBar() {
   const journalOpen = useLab((s) => s.journalOpen);
   const setJournalOpen = useLab((s) => s.setJournalOpen);
   const count = useLab((s) => s.messages.length);
-  const hasVessel = useLab((s) => s.selection.kind === 'vessel');
+  const hasVessel = useLab((s) => s.selection.kind === 'vessel' || s.focusVesselId !== null);
+  const autoFocus = useLab((s) => s.autoFocus);
+  const toggleAutoFocus = useLab((s) => s.toggleAutoFocus);
   const views: [CameraPreset, StrKey][] = [['bench', 'viewBench'], ['focus', 'viewFocus'], ['shelf', 'viewShelf'], ['overview', 'viewOverview']];
   return (
     <header className="topbar">
@@ -55,9 +58,11 @@ function TopBar() {
       </nav>
       <div className="top-actions">
         <button className={journalOpen ? 'on' : ''} onClick={() => setJournalOpen(!journalOpen)}>📓 {t('journal')} <span className="count">{count}</span></button>
+        <button className={autoFocus ? 'on' : ''} onClick={toggleAutoFocus} title={t('autoFocusTitle')} aria-pressed={autoFocus} data-testid="autofocus">{t('autoFocus')}</button>
         <button onClick={() => setQuality(quality === 'high' ? 'low' : 'high')} title={t('qualityTitle')}>🎛 {quality === 'high' ? t('qHigh') : t('qLow')}</button>
         <button className="ghost danger" onClick={reset}>↺ {t('reset')}</button>
         <LangSwitch />
+        <PeriodicButton compact />
         <BoardButton />
       </div>
     </header>
@@ -331,7 +336,8 @@ function Toasts() {
   const i = useI18n();
   const messages = useLab((s) => s.messages);
   const [hidden, setHidden] = useState<Set<number>>(new Set());
-  const recent = messages.slice(-4).filter((m) => m.kind !== 'info' || messages.length <= 1);
+  // reaksiya va uning xavfsizlik eslatmasi reaksiya kartasida ko'rsatiladi — bu yerda takrorlanmaydi
+  const recent = messages.slice(-4).filter((m) => (m.kind !== 'info' || messages.length <= 1) && m.kind !== 'reaction' && m.code !== 'safety');
   const visible = recent.filter((m) => !hidden.has(m.id)).slice(-3);
   useEffect(() => {
     if (!visible.length) return;
@@ -402,6 +408,7 @@ export function Hud() {
       <Dock />
       <A11yVessels />
       <Toasts />
+      <ReactionCallout />
       <Journal />
     </div>
   );

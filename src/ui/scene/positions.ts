@@ -15,15 +15,30 @@ export function vesselBase(slotId: string, kind: VesselKind): [number, number, n
   return [s.x, y, s.z];
 }
 
-const PER_ROW = 9;
-export const SHELF = { x: 0, lowZ: -0.24, highZ: -0.37, highY: 0.13 } as const;
+/** Reaktivlar javoni: zinapoyasimon 3 qavat (old — stol ustida), har qatorda 11 ta shisha. */
+export const SHELF = {
+  perRow: 11,
+  step: 0.105,
+  width: 1.22,
+  tiers: [
+    { y: 0, z: -0.215 },
+    { y: 0.12, z: -0.32 },
+    { y: 0.24, z: -0.425 },
+  ],
+} as const;
+
+export function bottleTier(reagentId: string): number {
+  const i = Math.max(0, catalog.reagents.findIndex((r) => r.id === reagentId));
+  return Math.min(SHELF.tiers.length - 1, Math.floor(i / SHELF.perRow));
+}
 
 export function bottleHome(reagentId: string): [number, number, number] {
   const i = Math.max(0, catalog.reagents.findIndex((r) => r.id === reagentId));
-  const row = Math.floor(i / PER_ROW);
-  const col = i % PER_ROW;
-  const x = -0.5 + col * 0.125;
-  return row === 0 ? [x, BENCH.topY, SHELF.lowZ] : [x, BENCH.topY + SHELF.highY + 0.006, SHELF.highZ];
+  const row = bottleTier(reagentId);
+  const col = i - row * SHELF.perRow;
+  const x = (col - (SHELF.perRow - 1) / 2) * SHELF.step;
+  const tier = SHELF.tiers[row]!;
+  return [x, BENCH.topY + tier.y + (row ? 0.006 : 0), tier.z];
 }
 
 /** Dragging paytida joriy pozitsiya (har kadr yangilanadi, React holatiga yozilmaydi — tezlik uchun). */

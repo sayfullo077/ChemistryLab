@@ -68,6 +68,14 @@ export interface ReactionDef {
   readonly safetyUz: string;
   readonly sources: readonly SourceRef[];
   readonly review?: { readonly reviewer: string; readonly date: string };
+  /**
+   * Sekin boradigan reaksiya (masalan, metall + kislota): 20 °C dagi yarim o'tish vaqti, s.
+   * Ko'rgazmali (ta'limiy) qiymat — har +10 °C da tezlik ~2 marta oshadi (Vant-Goff qoidasi).
+   * Yo'q bo'lsa — reaksiya aralashtirilganda bir zumda boradi (ion almashinish).
+   */
+  readonly kinetics?: { readonly halfLifeS: number };
+  /** Qoidalar asosida yaratilgan (scripts/generate-reactions.ts) — qaysi qoida bo'yicha */
+  readonly generated?: { readonly rule: string };
 }
 
 export type ReagentForm = 'solution' | 'solid' | 'indicator';

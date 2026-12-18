@@ -1,3 +1,4 @@
+import { MINI_SYMBOLS, miniCells } from '../periodic/miniLayout';
 /**
  * Protsedural teksturalar (canvas). Tashqi rasm fayllari yo'q — bundle kichik, oflayn ishlaydi,
  * litsenziya muammosi yo'q.
@@ -282,54 +283,41 @@ export function safetyPosterTexture(): THREE.CanvasTexture {
   });
 }
 
-/** Davriy jadvalning 1–4 davrlari (haqiqiy joylashuv) */
-export function periodicTableTexture(): THREE.CanvasTexture {
-  return cached('poster-pt', () => {
-    const rows: (string | null)[][] = [
-      ['H', ...Array<null>(16).fill(null), 'He'],
-      ['Li', 'Be', ...Array<null>(10).fill(null), 'B', 'C', 'N', 'O', 'F', 'Ne'],
-      ['Na', 'Mg', ...Array<null>(10).fill(null), 'Al', 'Si', 'P', 'S', 'Cl', 'Ar'],
-      ['K', 'Ca', 'Sc', 'Ti', 'V', 'Cr', 'Mn', 'Fe', 'Co', 'Ni', 'Cu', 'Zn', 'Ga', 'Ge', 'As', 'Se', 'Br', 'Kr'],
-    ];
-    const alkali = new Set(['Li', 'Na', 'K']);
-    const alkEarth = new Set(['Be', 'Mg', 'Ca']);
-    const trans = new Set(['Sc', 'Ti', 'V', 'Cr', 'Mn', 'Fe', 'Co', 'Ni', 'Cu', 'Zn']);
-    const post = new Set(['Al', 'Ga']);
-    const metalloid = new Set(['B', 'Si', 'Ge', 'As']);
-    const halogen = new Set(['F', 'Cl', 'Br']);
-    const noble = new Set(['He', 'Ne', 'Ar', 'Kr']);
-    const color = (s: string) => alkali.has(s) ? '#fca5a5' : alkEarth.has(s) ? '#fdba74' : trans.has(s) ? '#fde68a' : post.has(s) ? '#a7f3d0' : metalloid.has(s) ? '#99f6e4' : halogen.has(s) ? '#a5b4fc' : noble.has(s) ? '#d8b4fe' : '#bae6fd';
-    const [c, g] = canvas(1024, 420);
+/** To'liq davriy jadval (118 element, turkumlar rangida) — devordagi plakat. Bosilsa to'liq jadval ochiladi. */
+export function periodicTableTexture(title: string): THREE.CanvasTexture {
+  return cached(`poster-pt|${title}`, () => {
+    const COLOR: Record<string, string> = {
+      alkali: '#fca5a5', 'alkaline-earth': '#fdba74', transition: '#fde68a', 'post-transition': '#86efac', metalloid: '#5eead4',
+      nonmetal: '#7dd3fc', halogen: '#a5b4fc', 'noble-gas': '#d8b4fe', lanthanide: '#f9a8d4', actinide: '#f0abfc', unknown: '#cbd5e1',
+    };
+    const W = 2048;
+    const Hh = 850;
+    const [c, g] = canvas(W, Hh);
     g.fillStyle = '#ffffff';
-    g.fillRect(0, 0, 1024, 420);
+    g.fillRect(0, 0, W, Hh);
     g.fillStyle = '#0b3954';
-    g.font = 'bold 34px system-ui, sans-serif';
+    g.font = 'bold 54px system-ui, sans-serif';
     g.textAlign = 'center';
-    g.fillText('Kimyoviy elementlar davriy jadvali', 512, 44);
-    const cw = 54;
-    const ch = 80;
-    const x0 = (1024 - cw * 18) / 2;
-    let z = 0;
-    rows.forEach((row, ri) => row.forEach((sym, ci) => {
-      if (!sym) return;
-      z++;
-      const x = x0 + ci * cw;
-      const y = 66 + ri * ch;
-      g.fillStyle = color(sym);
-      g.fillRect(x + 2, y + 2, cw - 4, ch - 4);
-      g.fillStyle = '#111827';
-      g.font = 'bold 24px system-ui, sans-serif';
-      g.fillText(sym, x + cw / 2, y + ch / 2 + 12);
-    }));
-    // atom raqamlari tartib bo'yicha
-    z = 0;
-    g.font = '13px system-ui, sans-serif';
-    rows.forEach((row, ri) => row.forEach((sym, ci) => {
-      if (!sym) return;
-      z++;
-      g.fillStyle = '#374151';
-      g.fillText(String(z), x0 + ci * cw + cw / 2, 66 + ri * ch + 20);
-    }));
+    g.fillText(title, W / 2, 62);
+    const cw = 108;
+    const chh = 70;
+    const x0 = (W - cw * 18) / 2;
+    const y0 = 88;
+    for (const cell of miniCells()) {
+      const row = cell.y <= 7 ? cell.y - 1 : cell.y - 1 + 0.35;
+      const x = x0 + (cell.x - 1) * cw;
+      const y = y0 + row * chh;
+      g.fillStyle = COLOR[cell.cat] ?? '#e5e7eb';
+      g.fillRect(x + 3, y + 3, cw - 6, chh - 6);
+      g.fillStyle = '#334155';
+      g.font = '17px system-ui, sans-serif';
+      g.textAlign = 'left';
+      g.fillText(String(cell.z), x + 9, y + 23);
+      g.fillStyle = '#0f172a';
+      g.font = 'bold 34px system-ui, sans-serif';
+      g.textAlign = 'center';
+      g.fillText(MINI_SYMBOLS[cell.z - 1] ?? '', x + cw / 2, y + chh / 2 + 16);
+    }
     return tex(c);
   });
 }

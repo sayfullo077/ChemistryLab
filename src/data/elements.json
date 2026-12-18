@@ -1,0 +1,5606 @@
+[
+ {
+  "z": 1,
+  "symbol": "H",
+  "nameUz": "Vodorod",
+  "nameRu": "Водород",
+  "nameEn": "Hydrogen",
+  "mass": 1.008,
+  "massIsMostStable": false,
+  "category": "nonmetal",
+  "group": 1,
+  "period": 1,
+  "block": "s",
+  "x": 1,
+  "y": 1,
+  "phase": "g",
+  "electronConfig": "1s1",
+  "shells": [
+   1
+  ],
+  "electronegativity": 2.2,
+  "meltK": 13.99,
+  "boilK": 20.271,
+  "density": 0.08988,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 1,
+    "abundance": 99.9855
+   },
+   {
+    "A": 2,
+    "abundance": 0.0145
+   }
+  ],
+  "oxidationStates": [
+   1,
+   -1
+  ],
+  "discoveredBy": "Henry Cavendish",
+  "ancient": false,
+  "aboutUz": "Eng yengil va koinotda eng ko‘p tarqalgan element. Rangsiz, hidsiz, yonuvchi gaz (H₂); suv tarkibiga kiradi.",
+  "usesUz": "Ammiak sintezi, yog‘larni gidrogenlash, raketa yoqilg‘isi, vodorod energetikasi (yoqilg‘i elementlari)."
+ },
+ {
+  "z": 2,
+  "symbol": "He",
+  "nameUz": "Geliy",
+  "nameRu": "Гелий",
+  "nameEn": "Helium",
+  "mass": 4.0026,
+  "massIsMostStable": false,
+  "category": "noble-gas",
+  "group": 18,
+  "period": 1,
+  "block": "s",
+  "x": 18,
+  "y": 1,
+  "phase": "g",
+  "electronConfig": "1s2",
+  "shells": [
+   2
+  ],
+  "electronegativity": null,
+  "meltK": 0.95,
+  "boilK": 4.222,
+  "density": 0.1786,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 3,
+    "abundance": 0.0002
+   },
+   {
+    "A": 4,
+    "abundance": 99.9998
+   }
+  ],
+  "oxidationStates": [],
+  "discoveredBy": "Pierre Janssen",
+  "ancient": false,
+  "aboutUz": "Inert (nodir) gaz, havodan yengil, yonmaydi. Kimyoviy reaksiyaga deyarli kirishmaydi.",
+  "usesUz": "Havo sharlari, suyuq geliy — MRT magnitlarini sovutish, g‘avvoslar nafas aralashmalari."
+ },
+ {
+  "z": 3,
+  "symbol": "Li",
+  "nameUz": "Litiy",
+  "nameRu": "Литий",
+  "nameEn": "Lithium",
+  "mass": 6.94,
+  "massIsMostStable": false,
+  "category": "alkali",
+  "group": 1,
+  "period": 2,
+  "block": "s",
+  "x": 1,
+  "y": 2,
+  "phase": "s",
+  "electronConfig": "[He] 2s1",
+  "shells": [
+   2,
+   1
+  ],
+  "electronegativity": 0.98,
+  "meltK": 453.65,
+  "boilK": 1603,
+  "density": 0.534,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 6,
+    "abundance": 4.85
+   },
+   {
+    "A": 7,
+    "abundance": 95.15
+   }
+  ],
+  "oxidationStates": [
+   1
+  ],
+  "discoveredBy": "Johan August Arfwedson",
+  "ancient": false,
+  "aboutUz": "Eng yengil metall, ishqoriy metall. Suv bilan reaksiyaga kirishib vodorod ajratadi.",
+  "usesUz": "Litiy-ion akkumulyatorlar (telefon, elektromobil), maxsus qotishmalar, tibbiyot."
+ },
+ {
+  "z": 4,
+  "symbol": "Be",
+  "nameUz": "Berilliy",
+  "nameRu": "Бериллий",
+  "nameEn": "Beryllium",
+  "mass": 9.0122,
+  "massIsMostStable": false,
+  "category": "alkaline-earth",
+  "group": 2,
+  "period": 2,
+  "block": "s",
+  "x": 2,
+  "y": 2,
+  "phase": "s",
+  "electronConfig": "[He] 2s2",
+  "shells": [
+   2,
+   2
+  ],
+  "electronegativity": 1.57,
+  "meltK": 1560,
+  "boilK": 2742,
+  "density": 1.85,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 9,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "Louis Nicolas Vauquelin",
+  "ancient": false
+ },
+ {
+  "z": 5,
+  "symbol": "B",
+  "nameUz": "Bor",
+  "nameRu": "Бор",
+  "nameEn": "Boron",
+  "mass": 10.81,
+  "massIsMostStable": false,
+  "category": "metalloid",
+  "group": 13,
+  "period": 2,
+  "block": "p",
+  "x": 13,
+  "y": 2,
+  "phase": "s",
+  "electronConfig": "[He] 2s2 2p1",
+  "shells": [
+   2,
+   3
+  ],
+  "electronegativity": 2.04,
+  "meltK": 2349,
+  "boilK": 4200,
+  "density": 2.08,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 10,
+    "abundance": 19.65
+   },
+   {
+    "A": 11,
+    "abundance": 80.35
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Joseph Louis Gay-Lussac",
+  "ancient": false
+ },
+ {
+  "z": 6,
+  "symbol": "C",
+  "nameUz": "Uglerod",
+  "nameRu": "Углерод",
+  "nameEn": "Carbon",
+  "mass": 12.011,
+  "massIsMostStable": false,
+  "category": "nonmetal",
+  "group": 14,
+  "period": 2,
+  "block": "p",
+  "x": 14,
+  "y": 2,
+  "phase": "s",
+  "electronConfig": "[He] 2s2 2p2",
+  "shells": [
+   2,
+   4
+  ],
+  "electronegativity": 2.55,
+  "meltK": 3915,
+  "boilK": 3915,
+  "density": 1.821,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 12,
+    "abundance": 98.94
+   },
+   {
+    "A": 13,
+    "abundance": 1.06
+   }
+  ],
+  "oxidationStates": [
+   4,
+   2,
+   -4
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Hayotning asosi — barcha organik moddalar tarkibida. Allotropik shakllari: olmos, grafit, grafen, fulleren.",
+  "usesUz": "Yoqilg‘i (ko‘mir), po‘lat ishlab chiqarish, qalam (grafit), olmos asboblar, faol ko‘mir."
+ },
+ {
+  "z": 7,
+  "symbol": "N",
+  "nameUz": "Azot",
+  "nameRu": "Азот",
+  "nameEn": "Nitrogen",
+  "mass": 14.007,
+  "massIsMostStable": false,
+  "category": "nonmetal",
+  "group": 15,
+  "period": 2,
+  "block": "p",
+  "x": 15,
+  "y": 2,
+  "phase": "g",
+  "electronConfig": "[He] 2s2 2p3",
+  "shells": [
+   2,
+   5
+  ],
+  "electronegativity": 3.04,
+  "meltK": 63.15,
+  "boilK": 77.355,
+  "density": 1.251,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 14,
+    "abundance": 99.6337
+   },
+   {
+    "A": 15,
+    "abundance": 0.3663
+   }
+  ],
+  "oxidationStates": [
+   5,
+   4,
+   3,
+   2,
+   -3
+  ],
+  "discoveredBy": "Daniel Rutherford",
+  "ancient": false,
+  "aboutUz": "Havoning ~78% ini tashkil qiluvchi rangsiz, inert gaz (N₂). Oqsillar va nuklein kislotalar tarkibida.",
+  "usesUz": "Ammiak va o‘g‘itlar ishlab chiqarish, suyuq azot — sovutish, oziq-ovqatni saqlash."
+ },
+ {
+  "z": 8,
+  "symbol": "O",
+  "nameUz": "Kislorod",
+  "nameRu": "Кислород",
+  "nameEn": "Oxygen",
+  "mass": 15.999,
+  "massIsMostStable": false,
+  "category": "nonmetal",
+  "group": 16,
+  "period": 2,
+  "block": "p",
+  "x": 16,
+  "y": 2,
+  "phase": "g",
+  "electronConfig": "[He] 2s2 2p4",
+  "shells": [
+   2,
+   6
+  ],
+  "electronegativity": 3.44,
+  "meltK": 54.36,
+  "boilK": 90.188,
+  "density": 1.429,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 16,
+    "abundance": 99.7571
+   },
+   {
+    "A": 17,
+    "abundance": 0.0384
+   },
+   {
+    "A": 18,
+    "abundance": 0.2045
+   }
+  ],
+  "oxidationStates": [
+   -2
+  ],
+  "discoveredBy": "Carl Wilhelm Scheele",
+  "ancient": false,
+  "aboutUz": "Havoning ~21% i, yerning po‘stlog‘ida eng ko‘p tarqalgan element. Yonishni va nafas olishni ta’minlaydi.",
+  "usesUz": "Tibbiyot (nafas olish), metallurgiya, payvandlash, suvni tozalash."
+ },
+ {
+  "z": 9,
+  "symbol": "F",
+  "nameUz": "Ftor",
+  "nameRu": "Фтор",
+  "nameEn": "Fluorine",
+  "mass": 18.9984,
+  "massIsMostStable": false,
+  "category": "halogen",
+  "group": 17,
+  "period": 2,
+  "block": "p",
+  "x": 17,
+  "y": 2,
+  "phase": "g",
+  "electronConfig": "[He] 2s2 2p5",
+  "shells": [
+   2,
+   7
+  ],
+  "electronegativity": 3.98,
+  "meltK": 53.48,
+  "boilK": 85.03,
+  "density": 1.696,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 19,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   -1
+  ],
+  "discoveredBy": "André-Marie Ampère",
+  "ancient": false,
+  "aboutUz": "Eng faol nometall va eng elektromanfiy element. Och sariq, juda zaharli gaz.",
+  "usesUz": "Tish pastasi (ftoridlar), teflon, sovutgich agentlar, uran boyitish."
+ },
+ {
+  "z": 10,
+  "symbol": "Ne",
+  "nameUz": "Neon",
+  "nameRu": "Неон",
+  "nameEn": "Neon",
+  "mass": 20.1797,
+  "massIsMostStable": false,
+  "category": "noble-gas",
+  "group": 18,
+  "period": 2,
+  "block": "p",
+  "x": 18,
+  "y": 2,
+  "phase": "g",
+  "electronConfig": "[He] 2s2 2p6",
+  "shells": [
+   2,
+   8
+  ],
+  "electronegativity": null,
+  "meltK": 24.56,
+  "boilK": 27.104,
+  "density": 0.9002,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 20,
+    "abundance": 90.48
+   },
+   {
+    "A": 21,
+    "abundance": 0.27
+   },
+   {
+    "A": 22,
+    "abundance": 9.25
+   }
+  ],
+  "oxidationStates": [],
+  "discoveredBy": "Morris Travers",
+  "ancient": false,
+  "aboutUz": "Inert gaz, elektr razryadida qizil-to‘q sariq nur beradi.",
+  "usesUz": "Reklama lampalari (neon chiroqlar), lazerlar, sovutish."
+ },
+ {
+  "z": 11,
+  "symbol": "Na",
+  "nameUz": "Natriy",
+  "nameRu": "Натрий",
+  "nameEn": "Sodium",
+  "mass": 22.9898,
+  "massIsMostStable": false,
+  "category": "alkali",
+  "group": 1,
+  "period": 3,
+  "block": "s",
+  "x": 1,
+  "y": 3,
+  "phase": "s",
+  "electronConfig": "[Ne] 3s1",
+  "shells": [
+   2,
+   8,
+   1
+  ],
+  "electronegativity": 0.93,
+  "meltK": 370.944,
+  "boilK": 1156.09,
+  "density": 0.968,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 23,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   1
+  ],
+  "discoveredBy": "Humphry Davy",
+  "ancient": false,
+  "aboutUz": "Yumshoq, kumushrang ishqoriy metall; suv bilan shiddatli reaksiyaga kirishadi. Kerosin ostida saqlanadi.",
+  "usesUz": "Osh tuzi (NaCl), soda, natriy chiroqlari, kimyo sanoati."
+ },
+ {
+  "z": 12,
+  "symbol": "Mg",
+  "nameUz": "Magniy",
+  "nameRu": "Магний",
+  "nameEn": "Magnesium",
+  "mass": 24.305,
+  "massIsMostStable": false,
+  "category": "alkaline-earth",
+  "group": 2,
+  "period": 3,
+  "block": "s",
+  "x": 2,
+  "y": 3,
+  "phase": "s",
+  "electronConfig": "[Ne] 3s2",
+  "shells": [
+   2,
+   8,
+   2
+  ],
+  "electronegativity": 1.31,
+  "meltK": 923,
+  "boilK": 1363,
+  "density": 1.738,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 24,
+    "abundance": 78.9642
+   },
+   {
+    "A": 25,
+    "abundance": 10.0109
+   },
+   {
+    "A": 26,
+    "abundance": 11.0249
+   }
+  ],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "Joseph Black",
+  "ancient": false,
+  "aboutUz": "Yengil kumushrang metall; yonganda ko‘zni qamashtiruvchi oq alanga beradi. Xlorofill tarkibida.",
+  "usesUz": "Yengil qotishmalar (samolyot, avtomobil), mushakbozlik, tibbiyot (magniy preparatlari)."
+ },
+ {
+  "z": 13,
+  "symbol": "Al",
+  "nameUz": "Alyuminiy",
+  "nameRu": "Алюминий",
+  "nameEn": "Aluminium",
+  "mass": 26.9815,
+  "massIsMostStable": false,
+  "category": "post-transition",
+  "group": 13,
+  "period": 3,
+  "block": "p",
+  "x": 13,
+  "y": 3,
+  "phase": "s",
+  "electronConfig": "[Ne] 3s2 3p1",
+  "shells": [
+   2,
+   8,
+   3
+  ],
+  "electronegativity": 1.61,
+  "meltK": 933.47,
+  "boilK": 2743,
+  "density": 2.7,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 27,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": null,
+  "ancient": false,
+  "aboutUz": "Yer po‘stlog‘ida eng ko‘p tarqalgan metall. Yengil, korroziyaga chidamli (oksid parda bilan qoplanadi).",
+  "usesUz": "Samolyotsozlik, folga, idishlar, elektr simlari, qurilish."
+ },
+ {
+  "z": 14,
+  "symbol": "Si",
+  "nameUz": "Kremniy",
+  "nameRu": "Кремний",
+  "nameEn": "Silicon",
+  "mass": 28.085,
+  "massIsMostStable": false,
+  "category": "metalloid",
+  "group": 14,
+  "period": 3,
+  "block": "p",
+  "x": 14,
+  "y": 3,
+  "phase": "s",
+  "electronConfig": "[Ne] 3s2 3p2",
+  "shells": [
+   2,
+   8,
+   4
+  ],
+  "electronegativity": 1.9,
+  "meltK": 1687,
+  "boilK": 3538,
+  "density": 2.329,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 28,
+    "abundance": 92.2545
+   },
+   {
+    "A": 29,
+    "abundance": 4.672
+   },
+   {
+    "A": 30,
+    "abundance": 3.0735
+   }
+  ],
+  "oxidationStates": [
+   4,
+   -4
+  ],
+  "discoveredBy": "Jöns Jacob Berzelius",
+  "ancient": false,
+  "aboutUz": "Yarim metall (metalloid); qum (SiO₂) va silikatlar ko‘rinishida tabiatda juda keng tarqalgan.",
+  "usesUz": "Yarimo‘tkazgichlar (mikrosxemalar), quyosh panellari, shisha, sement."
+ },
+ {
+  "z": 15,
+  "symbol": "P",
+  "nameUz": "Fosfor",
+  "nameRu": "Фосфор",
+  "nameEn": "Phosphorus",
+  "mass": 30.9738,
+  "massIsMostStable": false,
+  "category": "nonmetal",
+  "group": 15,
+  "period": 3,
+  "block": "p",
+  "x": 15,
+  "y": 3,
+  "phase": "s",
+  "electronConfig": "[Ne] 3s2 3p3",
+  "shells": [
+   2,
+   8,
+   5
+  ],
+  "electronegativity": 2.19,
+  "meltK": 317.3,
+  "boilK": 553.7,
+  "density": 1.823,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 31,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   5,
+   3,
+   -3
+  ],
+  "discoveredBy": "Hennig Brand",
+  "ancient": false,
+  "aboutUz": "Nometall; oq fosfor havoda o‘z-o‘zidan alangalanadi va zaharli, qizil fosfor barqarorroq. DNK va suyaklarda bor.",
+  "usesUz": "O‘g‘itlar (fosfatlar), gugurt (qizil fosfor), yuvish vositalari."
+ },
+ {
+  "z": 16,
+  "symbol": "S",
+  "nameUz": "Oltingugurt",
+  "nameRu": "Сера",
+  "nameEn": "Sulfur",
+  "mass": 32.06,
+  "massIsMostStable": false,
+  "category": "nonmetal",
+  "group": 16,
+  "period": 3,
+  "block": "p",
+  "x": 16,
+  "y": 3,
+  "phase": "s",
+  "electronConfig": "[Ne] 3s2 3p4",
+  "shells": [
+   2,
+   8,
+   6
+  ],
+  "electronegativity": 2.58,
+  "meltK": 388.36,
+  "boilK": 717.8,
+  "density": 2.07,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 32,
+    "abundance": 94.8559
+   },
+   {
+    "A": 33,
+    "abundance": 0.763
+   },
+   {
+    "A": 34,
+    "abundance": 4.3653
+   },
+   {
+    "A": 36,
+    "abundance": 0.0158
+   }
+  ],
+  "oxidationStates": [
+   6,
+   4,
+   -2
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Sariq rangli qattiq nometall; ko‘k alanga bilan yonib SO₂ hosil qiladi.",
+  "usesUz": "Sulfat kislota ishlab chiqarish, kauchukni vulkanlash, o‘g‘itlar, dorilar."
+ },
+ {
+  "z": 17,
+  "symbol": "Cl",
+  "nameUz": "Xlor",
+  "nameRu": "Хлор",
+  "nameEn": "Chlorine",
+  "mass": 35.45,
+  "massIsMostStable": false,
+  "category": "halogen",
+  "group": 17,
+  "period": 3,
+  "block": "p",
+  "x": 17,
+  "y": 3,
+  "phase": "g",
+  "electronConfig": "[Ne] 3s2 3p5",
+  "shells": [
+   2,
+   8,
+   7
+  ],
+  "electronegativity": 3.16,
+  "meltK": 171.6,
+  "boilK": 239.11,
+  "density": 3.2,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 35,
+    "abundance": 75.8
+   },
+   {
+    "A": 37,
+    "abundance": 24.2
+   }
+  ],
+  "oxidationStates": [
+   7,
+   5,
+   1,
+   -1
+  ],
+  "discoveredBy": "Carl Wilhelm Scheele",
+  "ancient": false,
+  "aboutUz": "Sarg‘ish-yashil, o‘tkir hidli, zaharli gaz (Cl₂); galogen.",
+  "usesUz": "Ichimlik suvini zararsizlantirish, PVX plastmassa, oqartirgichlar, xlorid kislota."
+ },
+ {
+  "z": 18,
+  "symbol": "Ar",
+  "nameUz": "Argon",
+  "nameRu": "Аргон",
+  "nameEn": "Argon",
+  "mass": 39.95,
+  "massIsMostStable": false,
+  "category": "noble-gas",
+  "group": 18,
+  "period": 3,
+  "block": "p",
+  "x": 18,
+  "y": 3,
+  "phase": "g",
+  "electronConfig": "[Ne] 3s2 3p6",
+  "shells": [
+   2,
+   8,
+   8
+  ],
+  "electronegativity": null,
+  "meltK": 83.81,
+  "boilK": 87.302,
+  "density": 1.784,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 36,
+    "abundance": 0.3336
+   },
+   {
+    "A": 38,
+    "abundance": 0.0629
+   },
+   {
+    "A": 40,
+    "abundance": 99.6035
+   }
+  ],
+  "oxidationStates": [],
+  "discoveredBy": "Lord Rayleigh",
+  "ancient": false,
+  "aboutUz": "Havoda uchinchi o‘rinda (~0,93%) turuvchi inert gaz.",
+  "usesUz": "Payvandlashda himoya muhiti, cho‘g‘lanma lampalar, metallurgiya."
+ },
+ {
+  "z": 19,
+  "symbol": "K",
+  "nameUz": "Kaliy",
+  "nameRu": "Калий",
+  "nameEn": "Potassium",
+  "mass": 39.0983,
+  "massIsMostStable": false,
+  "category": "alkali",
+  "group": 1,
+  "period": 4,
+  "block": "s",
+  "x": 1,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 4s1",
+  "shells": [
+   2,
+   8,
+   8,
+   1
+  ],
+  "electronegativity": 0.82,
+  "meltK": 336.7,
+  "boilK": 1032,
+  "density": 0.862,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 39,
+    "abundance": 93.2581
+   },
+   {
+    "A": 40,
+    "abundance": 0.0117
+   },
+   {
+    "A": 41,
+    "abundance": 6.7302
+   }
+  ],
+  "oxidationStates": [
+   1
+  ],
+  "discoveredBy": "Humphry Davy",
+  "ancient": false,
+  "aboutUz": "Juda faol ishqoriy metall; suv bilan binafsha alanga hosil qilib reaksiyaga kirishadi. O‘simliklar uchun muhim.",
+  "usesUz": "O‘g‘itlar (kaliy tuzlari), sovun, tibbiyot (organizmdagi elektrolit)."
+ },
+ {
+  "z": 20,
+  "symbol": "Ca",
+  "nameUz": "Kalsiy",
+  "nameRu": "Кальций",
+  "nameEn": "Calcium",
+  "mass": 40.078,
+  "massIsMostStable": false,
+  "category": "alkaline-earth",
+  "group": 2,
+  "period": 4,
+  "block": "s",
+  "x": 2,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 4s2",
+  "shells": [
+   2,
+   8,
+   8,
+   2
+  ],
+  "electronegativity": 1,
+  "meltK": 1115,
+  "boilK": 1757,
+  "density": 1.55,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 40,
+    "abundance": 96.941
+   },
+   {
+    "A": 42,
+    "abundance": 0.647
+   },
+   {
+    "A": 43,
+    "abundance": 0.135
+   },
+   {
+    "A": 44,
+    "abundance": 2.086
+   },
+   {
+    "A": 46,
+    "abundance": 0.004
+   },
+   {
+    "A": 48,
+    "abundance": 0.187
+   }
+  ],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "Humphry Davy",
+  "ancient": false,
+  "aboutUz": "Ishqoriy-yer metali; suyak, tish, ohaktosh (CaCO₃) va marmar tarkibida.",
+  "usesUz": "Qurilish (ohak, sement, gips), metallurgiya, oziq-ovqat qo‘shimchalari."
+ },
+ {
+  "z": 21,
+  "symbol": "Sc",
+  "nameUz": "Skandiy",
+  "nameRu": "Скандий",
+  "nameEn": "Scandium",
+  "mass": 44.9559,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 3,
+  "period": 4,
+  "block": "d",
+  "x": 3,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d1 4s2",
+  "shells": [
+   2,
+   8,
+   9,
+   2
+  ],
+  "electronegativity": 1.36,
+  "meltK": 1814,
+  "boilK": 3109,
+  "density": 2.985,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 45,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Lars Fredrik Nilson",
+  "ancient": false
+ },
+ {
+  "z": 22,
+  "symbol": "Ti",
+  "nameUz": "Titan",
+  "nameRu": "Титан",
+  "nameEn": "Titanium",
+  "mass": 47.867,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 4,
+  "period": 4,
+  "block": "d",
+  "x": 4,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d2 4s2",
+  "shells": [
+   2,
+   8,
+   10,
+   2
+  ],
+  "electronegativity": 1.54,
+  "meltK": 1941,
+  "boilK": 3560,
+  "density": 4.506,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 46,
+    "abundance": 8.25
+   },
+   {
+    "A": 47,
+    "abundance": 7.44
+   },
+   {
+    "A": 48,
+    "abundance": 73.72
+   },
+   {
+    "A": 49,
+    "abundance": 5.41
+   },
+   {
+    "A": 50,
+    "abundance": 5.18
+   }
+  ],
+  "oxidationStates": [
+   4,
+   3
+  ],
+  "discoveredBy": "William Gregor",
+  "ancient": false,
+  "aboutUz": "Mustahkam, yengil va korroziyaga juda chidamli o‘tish metali.",
+  "usesUz": "Aviatsiya, implantlar (tibbiyot), oq bo‘yoq (TiO₂)."
+ },
+ {
+  "z": 23,
+  "symbol": "V",
+  "nameUz": "Vanadiy",
+  "nameRu": "Ванадий",
+  "nameEn": "Vanadium",
+  "mass": 50.9415,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 5,
+  "period": 4,
+  "block": "d",
+  "x": 5,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d3 4s2",
+  "shells": [
+   2,
+   8,
+   11,
+   2
+  ],
+  "electronegativity": 1.63,
+  "meltK": 2183,
+  "boilK": 3680,
+  "density": 6,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 50,
+    "abundance": 0.25
+   },
+   {
+    "A": 51,
+    "abundance": 99.75
+   }
+  ],
+  "oxidationStates": [
+   5,
+   4
+  ],
+  "discoveredBy": "Andrés Manuel del Río",
+  "ancient": false
+ },
+ {
+  "z": 24,
+  "symbol": "Cr",
+  "nameUz": "Xrom",
+  "nameRu": "Хром",
+  "nameEn": "Chromium",
+  "mass": 51.9961,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 6,
+  "period": 4,
+  "block": "d",
+  "x": 6,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d5 4s1",
+  "shells": [
+   2,
+   8,
+   13,
+   1
+  ],
+  "electronegativity": 1.66,
+  "meltK": 2180,
+  "boilK": 2944,
+  "density": 7.19,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 50,
+    "abundance": 4.345
+   },
+   {
+    "A": 52,
+    "abundance": 83.789
+   },
+   {
+    "A": 53,
+    "abundance": 9.501
+   },
+   {
+    "A": 54,
+    "abundance": 2.365
+   }
+  ],
+  "oxidationStates": [
+   6,
+   3,
+   2
+  ],
+  "discoveredBy": "Louis Nicolas Vauquelin",
+  "ancient": false,
+  "aboutUz": "Qattiq, yaltiroq o‘tish metali; birikmalari turli rangli (yashil, sariq, to‘q sariq).",
+  "usesUz": "Zanglamaydigan po‘lat, xromlash, bo‘yoqlar."
+ },
+ {
+  "z": 25,
+  "symbol": "Mn",
+  "nameUz": "Marganes",
+  "nameRu": "Марганец",
+  "nameEn": "Manganese",
+  "mass": 54.938,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 7,
+  "period": 4,
+  "block": "d",
+  "x": 7,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d5 4s2",
+  "shells": [
+   2,
+   8,
+   13,
+   2
+  ],
+  "electronegativity": 1.55,
+  "meltK": 1519,
+  "boilK": 2334,
+  "density": 7.21,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 55,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   7,
+   4,
+   2
+  ],
+  "discoveredBy": "Torbern Olof Bergman",
+  "ancient": false,
+  "aboutUz": "O‘tish metali; KMnO₄ (kaliy permanganat) — binafsha rangli kuchli oksidlovchi.",
+  "usesUz": "Po‘lat ishlab chiqarish, batareyalar, dezinfeksiya (KMnO₄)."
+ },
+ {
+  "z": 26,
+  "symbol": "Fe",
+  "nameUz": "Temir",
+  "nameRu": "Железо",
+  "nameEn": "Iron",
+  "mass": 55.845,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 8,
+  "period": 4,
+  "block": "d",
+  "x": 8,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d6 4s2",
+  "shells": [
+   2,
+   8,
+   14,
+   2
+  ],
+  "electronegativity": 1.83,
+  "meltK": 1811,
+  "boilK": 3134,
+  "density": 7.874,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 54,
+    "abundance": 5.845
+   },
+   {
+    "A": 56,
+    "abundance": 91.754
+   },
+   {
+    "A": 57,
+    "abundance": 2.119
+   },
+   {
+    "A": 58,
+    "abundance": 0.282
+   }
+  ],
+  "oxidationStates": [
+   3,
+   2
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Eng ko‘p ishlatiladigan metall; Yer yadrosining asosiy qismi. Nam havoda zanglaydi (Fe₂O₃·nH₂O). Gemoglobin tarkibida.",
+  "usesUz": "Po‘lat va cho‘yan, qurilish, mashinasozlik, magnitlar."
+ },
+ {
+  "z": 27,
+  "symbol": "Co",
+  "nameUz": "Kobalt",
+  "nameRu": "Кобальт",
+  "nameEn": "Cobalt",
+  "mass": 58.9332,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 9,
+  "period": 4,
+  "block": "d",
+  "x": 9,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d7 4s2",
+  "shells": [
+   2,
+   8,
+   15,
+   2
+  ],
+  "electronegativity": 1.88,
+  "meltK": 1768,
+  "boilK": 3200,
+  "density": 8.9,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 59,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3,
+   2
+  ],
+  "discoveredBy": "Georg Brandt",
+  "ancient": false,
+  "aboutUz": "Magnit xossali o‘tish metali; birikmalari ko‘k rang beradi. B₁₂ vitamini tarkibida.",
+  "usesUz": "Akkumulyatorlar, o‘ta qattiq qotishmalar, ko‘k bo‘yoq."
+ },
+ {
+  "z": 28,
+  "symbol": "Ni",
+  "nameUz": "Nikel",
+  "nameRu": "Никель",
+  "nameEn": "Nickel",
+  "mass": 58.6934,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 10,
+  "period": 4,
+  "block": "d",
+  "x": 10,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d8 4s2",
+  "shells": [
+   2,
+   8,
+   16,
+   2
+  ],
+  "electronegativity": 1.91,
+  "meltK": 1728,
+  "boilK": 3003,
+  "density": 8.908,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 58,
+    "abundance": 68.0769
+   },
+   {
+    "A": 60,
+    "abundance": 26.2231
+   },
+   {
+    "A": 61,
+    "abundance": 1.1399
+   },
+   {
+    "A": 62,
+    "abundance": 3.6345
+   },
+   {
+    "A": 64,
+    "abundance": 0.9256
+   }
+  ],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "Axel Fredrik Cronstedt",
+  "ancient": false,
+  "aboutUz": "Kumushrang, korroziyaga chidamli magnit metall; tuzlari yashil rangli.",
+  "usesUz": "Zanglamaydigan po‘lat, tangalar, nikellash, akkumulyatorlar."
+ },
+ {
+  "z": 29,
+  "symbol": "Cu",
+  "nameUz": "Mis",
+  "nameRu": "Медь",
+  "nameEn": "Copper",
+  "mass": 63.546,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 11,
+  "period": 4,
+  "block": "d",
+  "x": 11,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d10 4s1",
+  "shells": [
+   2,
+   8,
+   18,
+   1
+  ],
+  "electronegativity": 1.9,
+  "meltK": 1357.77,
+  "boilK": 2835,
+  "density": 8.96,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 63,
+    "abundance": 69.15
+   },
+   {
+    "A": 65,
+    "abundance": 30.85
+   }
+  ],
+  "oxidationStates": [
+   2,
+   1
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Qizg‘ish metall, elektr va issiqlikni juda yaxshi o‘tkazadi. Mis(II) tuzlari eritmasi ko‘k.",
+  "usesUz": "Elektr simlari, quvurlar, bronza va latun qotishmalari."
+ },
+ {
+  "z": 30,
+  "symbol": "Zn",
+  "nameUz": "Rux",
+  "nameRu": "Цинк",
+  "nameEn": "Zinc",
+  "mass": 65.38,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 12,
+  "period": 4,
+  "block": "d",
+  "x": 12,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d10 4s2",
+  "shells": [
+   2,
+   8,
+   18,
+   2
+  ],
+  "electronegativity": 1.65,
+  "meltK": 692.68,
+  "boilK": 1180,
+  "density": 7.14,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 64,
+    "abundance": 49.17
+   },
+   {
+    "A": 66,
+    "abundance": 27.73
+   },
+   {
+    "A": 67,
+    "abundance": 4.04
+   },
+   {
+    "A": 68,
+    "abundance": 18.45
+   },
+   {
+    "A": 70,
+    "abundance": 0.61
+   }
+  ],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Ko‘kish-oq metall; suyultirilgan kislotalardan vodorod siqib chiqaradi.",
+  "usesUz": "Temirni zanglashdan himoya (galvanizatsiya), batareyalar, latun."
+ },
+ {
+  "z": 31,
+  "symbol": "Ga",
+  "nameUz": "Galliy",
+  "nameRu": "Галлий",
+  "nameEn": "Gallium",
+  "mass": 69.723,
+  "massIsMostStable": false,
+  "category": "post-transition",
+  "group": 13,
+  "period": 4,
+  "block": "p",
+  "x": 13,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d10 4s2 4p1",
+  "shells": [
+   2,
+   8,
+   18,
+   3
+  ],
+  "electronegativity": 1.81,
+  "meltK": 302.9146,
+  "boilK": 2673,
+  "density": 5.91,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 69,
+    "abundance": 60.108
+   },
+   {
+    "A": 71,
+    "abundance": 39.892
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Lecoq de Boisbaudran",
+  "ancient": false
+ },
+ {
+  "z": 32,
+  "symbol": "Ge",
+  "nameUz": "Germaniy",
+  "nameRu": "Германий",
+  "nameEn": "Germanium",
+  "mass": 72.63,
+  "massIsMostStable": false,
+  "category": "metalloid",
+  "group": 14,
+  "period": 4,
+  "block": "p",
+  "x": 14,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d10 4s2 4p2",
+  "shells": [
+   2,
+   8,
+   18,
+   4
+  ],
+  "electronegativity": 2.01,
+  "meltK": 1211.4,
+  "boilK": 3106,
+  "density": 5.323,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 70,
+    "abundance": 20.52
+   },
+   {
+    "A": 72,
+    "abundance": 27.45
+   },
+   {
+    "A": 73,
+    "abundance": 7.76
+   },
+   {
+    "A": 74,
+    "abundance": 36.52
+   },
+   {
+    "A": 76,
+    "abundance": 7.75
+   }
+  ],
+  "oxidationStates": [
+   4,
+   2
+  ],
+  "discoveredBy": "Clemens Winkler",
+  "ancient": false
+ },
+ {
+  "z": 33,
+  "symbol": "As",
+  "nameUz": "Mishyak",
+  "nameRu": "Мышьяк",
+  "nameEn": "Arsenic",
+  "mass": 74.9216,
+  "massIsMostStable": false,
+  "category": "metalloid",
+  "group": 15,
+  "period": 4,
+  "block": "p",
+  "x": 15,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d10 4s2 4p3",
+  "shells": [
+   2,
+   8,
+   18,
+   5
+  ],
+  "electronegativity": 2.18,
+  "meltK": 887,
+  "boilK": 887,
+  "density": 5.727,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 75,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   5,
+   3,
+   -3
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Yarim metall; birikmalari juda zaharli.",
+  "usesUz": "Yarimo‘tkazgichlar (GaAs), yog‘ochni himoyalash (cheklangan)."
+ },
+ {
+  "z": 34,
+  "symbol": "Se",
+  "nameUz": "Selen",
+  "nameRu": "Селен",
+  "nameEn": "Selenium",
+  "mass": 78.971,
+  "massIsMostStable": false,
+  "category": "nonmetal",
+  "group": 16,
+  "period": 4,
+  "block": "p",
+  "x": 16,
+  "y": 4,
+  "phase": "s",
+  "electronConfig": "[Ar] 3d10 4s2 4p4",
+  "shells": [
+   2,
+   8,
+   18,
+   6
+  ],
+  "electronegativity": 2.55,
+  "meltK": 494,
+  "boilK": 958,
+  "density": 4.81,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 74,
+    "abundance": 0.86
+   },
+   {
+    "A": 76,
+    "abundance": 9.23
+   },
+   {
+    "A": 77,
+    "abundance": 7.6
+   },
+   {
+    "A": 78,
+    "abundance": 23.69
+   },
+   {
+    "A": 80,
+    "abundance": 49.8
+   },
+   {
+    "A": 82,
+    "abundance": 8.82
+   }
+  ],
+  "oxidationStates": [
+   6,
+   4,
+   -2
+  ],
+  "discoveredBy": "Jöns Jakob Berzelius",
+  "ancient": false
+ },
+ {
+  "z": 35,
+  "symbol": "Br",
+  "nameUz": "Brom",
+  "nameRu": "Бром",
+  "nameEn": "Bromine",
+  "mass": 79.904,
+  "massIsMostStable": false,
+  "category": "halogen",
+  "group": 17,
+  "period": 4,
+  "block": "p",
+  "x": 17,
+  "y": 4,
+  "phase": "l",
+  "electronConfig": "[Ar] 3d10 4s2 4p5",
+  "shells": [
+   2,
+   8,
+   18,
+   7
+  ],
+  "electronegativity": 2.96,
+  "meltK": 265.8,
+  "boilK": 332,
+  "density": 3.1028,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 79,
+    "abundance": 50.65
+   },
+   {
+    "A": 81,
+    "abundance": 49.35
+   }
+  ],
+  "oxidationStates": [
+   5,
+   1,
+   -1
+  ],
+  "discoveredBy": "Antoine Jérôme Balard",
+  "ancient": false,
+  "aboutUz": "Xona haroratida suyuq bo‘lgan yagona nometall; to‘q qizil-qo‘ng‘ir, zaharli bug‘ chiqaradi.",
+  "usesUz": "Yong‘inga qarshi moddalar, dorilar, fotografiya (AgBr)."
+ },
+ {
+  "z": 36,
+  "symbol": "Kr",
+  "nameUz": "Kripton",
+  "nameRu": "Криптон",
+  "nameEn": "Krypton",
+  "mass": 83.798,
+  "massIsMostStable": false,
+  "category": "noble-gas",
+  "group": 18,
+  "period": 4,
+  "block": "p",
+  "x": 18,
+  "y": 4,
+  "phase": "g",
+  "electronConfig": "[Ar] 3d10 4s2 4p6",
+  "shells": [
+   2,
+   8,
+   18,
+   8
+  ],
+  "electronegativity": 3,
+  "meltK": 115.78,
+  "boilK": 119.93,
+  "density": 3.749,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 78,
+    "abundance": 0.355
+   },
+   {
+    "A": 80,
+    "abundance": 2.286
+   },
+   {
+    "A": 82,
+    "abundance": 11.593
+   },
+   {
+    "A": 83,
+    "abundance": 11.5
+   },
+   {
+    "A": 84,
+    "abundance": 56.987
+   },
+   {
+    "A": 86,
+    "abundance": 17.279
+   }
+  ],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "William Ramsay",
+  "ancient": false
+ },
+ {
+  "z": 37,
+  "symbol": "Rb",
+  "nameUz": "Rubidiy",
+  "nameRu": "Рубидий",
+  "nameEn": "Rubidium",
+  "mass": 85.4678,
+  "massIsMostStable": false,
+  "category": "alkali",
+  "group": 1,
+  "period": 5,
+  "block": "s",
+  "x": 1,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 5s1",
+  "shells": [
+   2,
+   8,
+   18,
+   8,
+   1
+  ],
+  "electronegativity": 0.82,
+  "meltK": 312.45,
+  "boilK": 961,
+  "density": 1.532,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 85,
+    "abundance": 72.17
+   },
+   {
+    "A": 87,
+    "abundance": 27.83
+   }
+  ],
+  "oxidationStates": [
+   1
+  ],
+  "discoveredBy": "Robert Bunsen",
+  "ancient": false
+ },
+ {
+  "z": 38,
+  "symbol": "Sr",
+  "nameUz": "Stronsiy",
+  "nameRu": "Стронций",
+  "nameEn": "Strontium",
+  "mass": 87.62,
+  "massIsMostStable": false,
+  "category": "alkaline-earth",
+  "group": 2,
+  "period": 5,
+  "block": "s",
+  "x": 2,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 5s2",
+  "shells": [
+   2,
+   8,
+   18,
+   8,
+   2
+  ],
+  "electronegativity": 0.95,
+  "meltK": 1050,
+  "boilK": 1650,
+  "density": 2.64,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 84,
+    "abundance": 0.56
+   },
+   {
+    "A": 86,
+    "abundance": 9.86
+   },
+   {
+    "A": 87,
+    "abundance": 7.0
+   },
+   {
+    "A": 88,
+    "abundance": 82.58
+   }
+  ],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "William Cruickshank (chemist)",
+  "ancient": false
+ },
+ {
+  "z": 39,
+  "symbol": "Y",
+  "nameUz": "Ittriy",
+  "nameRu": "Иттрий",
+  "nameEn": "Yttrium",
+  "mass": 88.9058,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 3,
+  "period": 5,
+  "block": "d",
+  "x": 3,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d1 5s2",
+  "shells": [
+   2,
+   8,
+   18,
+   9,
+   2
+  ],
+  "electronegativity": 1.22,
+  "meltK": 1799,
+  "boilK": 3203,
+  "density": 4.472,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 89,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Johan Gadolin",
+  "ancient": false
+ },
+ {
+  "z": 40,
+  "symbol": "Zr",
+  "nameUz": "Sirkoniy",
+  "nameRu": "Цирконий",
+  "nameEn": "Zirconium",
+  "mass": 91.224,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 4,
+  "period": 5,
+  "block": "d",
+  "x": 4,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d2 5s2",
+  "shells": [
+   2,
+   8,
+   18,
+   10,
+   2
+  ],
+  "electronegativity": 1.33,
+  "meltK": 2128,
+  "boilK": 4650,
+  "density": 6.52,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 90,
+    "abundance": 51.45
+   },
+   {
+    "A": 91,
+    "abundance": 11.22
+   },
+   {
+    "A": 92,
+    "abundance": 17.15
+   },
+   {
+    "A": 94,
+    "abundance": 17.38
+   },
+   {
+    "A": 96,
+    "abundance": 2.8
+   }
+  ],
+  "oxidationStates": [
+   4
+  ],
+  "discoveredBy": "Martin Heinrich Klaproth",
+  "ancient": false
+ },
+ {
+  "z": 41,
+  "symbol": "Nb",
+  "nameUz": "Niobiy",
+  "nameRu": "Ниобий",
+  "nameEn": "Niobium",
+  "mass": 92.9064,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 5,
+  "period": 5,
+  "block": "d",
+  "x": 5,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d4 5s1",
+  "shells": [
+   2,
+   8,
+   18,
+   12,
+   1
+  ],
+  "electronegativity": 1.6,
+  "meltK": 2750,
+  "boilK": 5017,
+  "density": 8.57,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 93,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   5
+  ],
+  "discoveredBy": "Charles Hatchett",
+  "ancient": false
+ },
+ {
+  "z": 42,
+  "symbol": "Mo",
+  "nameUz": "Molibden",
+  "nameRu": "Молибден",
+  "nameEn": "Molybdenum",
+  "mass": 95.95,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 6,
+  "period": 5,
+  "block": "d",
+  "x": 6,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d5 5s1",
+  "shells": [
+   2,
+   8,
+   18,
+   13,
+   1
+  ],
+  "electronegativity": 2.16,
+  "meltK": 2896,
+  "boilK": 4912,
+  "density": 10.28,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 92,
+    "abundance": 14.649
+   },
+   {
+    "A": 94,
+    "abundance": 9.187
+   },
+   {
+    "A": 95,
+    "abundance": 15.873
+   },
+   {
+    "A": 96,
+    "abundance": 16.673
+   },
+   {
+    "A": 97,
+    "abundance": 9.582
+   },
+   {
+    "A": 98,
+    "abundance": 24.292
+   },
+   {
+    "A": 100,
+    "abundance": 9.744
+   }
+  ],
+  "oxidationStates": [
+   6,
+   4
+  ],
+  "discoveredBy": "Carl Wilhelm Scheele",
+  "ancient": false
+ },
+ {
+  "z": 43,
+  "symbol": "Tc",
+  "nameUz": "Texnetsiy",
+  "nameRu": "Технеций",
+  "nameEn": "Technetium",
+  "mass": 98,
+  "massIsMostStable": true,
+  "category": "transition",
+  "group": 7,
+  "period": 5,
+  "block": "d",
+  "x": 7,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d5 5s2",
+  "shells": [
+   2,
+   8,
+   18,
+   13,
+   2
+  ],
+  "electronegativity": 1.9,
+  "meltK": 2430,
+  "boilK": 4538,
+  "density": 11,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   7,
+   4
+  ],
+  "discoveredBy": "Emilio Segrè",
+  "ancient": false
+ },
+ {
+  "z": 44,
+  "symbol": "Ru",
+  "nameUz": "Ruteniy",
+  "nameRu": "Рутений",
+  "nameEn": "Ruthenium",
+  "mass": 101.07,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 8,
+  "period": 5,
+  "block": "d",
+  "x": 8,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d7 5s1",
+  "shells": [
+   2,
+   8,
+   18,
+   15,
+   1
+  ],
+  "electronegativity": 2.2,
+  "meltK": 2607,
+  "boilK": 4423,
+  "density": 12.45,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 96,
+    "abundance": 5.54
+   },
+   {
+    "A": 98,
+    "abundance": 1.87
+   },
+   {
+    "A": 99,
+    "abundance": 12.76
+   },
+   {
+    "A": 100,
+    "abundance": 12.6
+   },
+   {
+    "A": 101,
+    "abundance": 17.06
+   },
+   {
+    "A": 102,
+    "abundance": 31.55
+   },
+   {
+    "A": 104,
+    "abundance": 18.62
+   }
+  ],
+  "oxidationStates": [
+   4,
+   3
+  ],
+  "discoveredBy": "Karl Ernst Claus",
+  "ancient": false
+ },
+ {
+  "z": 45,
+  "symbol": "Rh",
+  "nameUz": "Rodiy",
+  "nameRu": "Родий",
+  "nameEn": "Rhodium",
+  "mass": 102.9055,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 9,
+  "period": 5,
+  "block": "d",
+  "x": 9,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d8 5s1",
+  "shells": [
+   2,
+   8,
+   18,
+   16,
+   1
+  ],
+  "electronegativity": 2.28,
+  "meltK": 2237,
+  "boilK": 3968,
+  "density": 12.41,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 103,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "William Hyde Wollaston",
+  "ancient": false
+ },
+ {
+  "z": 46,
+  "symbol": "Pd",
+  "nameUz": "Palladiy",
+  "nameRu": "Палладий",
+  "nameEn": "Palladium",
+  "mass": 106.42,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 10,
+  "period": 5,
+  "block": "d",
+  "x": 10,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d10",
+  "shells": [
+   2,
+   8,
+   18,
+   18
+  ],
+  "electronegativity": 2.2,
+  "meltK": 1828.05,
+  "boilK": 3236,
+  "density": 12.023,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 102,
+    "abundance": 1.02
+   },
+   {
+    "A": 104,
+    "abundance": 11.14
+   },
+   {
+    "A": 105,
+    "abundance": 22.33
+   },
+   {
+    "A": 106,
+    "abundance": 27.33
+   },
+   {
+    "A": 108,
+    "abundance": 26.46
+   },
+   {
+    "A": 110,
+    "abundance": 11.72
+   }
+  ],
+  "oxidationStates": [
+   2,
+   4
+  ],
+  "discoveredBy": "William Hyde Wollaston",
+  "ancient": false
+ },
+ {
+  "z": 47,
+  "symbol": "Ag",
+  "nameUz": "Kumush",
+  "nameRu": "Серебро",
+  "nameEn": "Silver",
+  "mass": 107.8682,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 11,
+  "period": 5,
+  "block": "d",
+  "x": 11,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d10 5s1",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   1
+  ],
+  "electronegativity": 1.93,
+  "meltK": 1234.93,
+  "boilK": 2435,
+  "density": 10.49,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 107,
+    "abundance": 51.839
+   },
+   {
+    "A": 109,
+    "abundance": 48.161
+   }
+  ],
+  "oxidationStates": [
+   1
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Elektr va issiqlikni eng yaxshi o‘tkazuvchi metall; nodir metall.",
+  "usesUz": "Zargarlik, tangalar, elektronika, ko‘zgular, AgNO₃ — laboratoriyada xloridlarni aniqlash."
+ },
+ {
+  "z": 48,
+  "symbol": "Cd",
+  "nameUz": "Kadmiy",
+  "nameRu": "Кадмий",
+  "nameEn": "Cadmium",
+  "mass": 112.414,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 12,
+  "period": 5,
+  "block": "d",
+  "x": 12,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d10 5s2",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   2
+  ],
+  "electronegativity": 1.69,
+  "meltK": 594.22,
+  "boilK": 1040,
+  "density": 8.65,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 106,
+    "abundance": 1.245
+   },
+   {
+    "A": 108,
+    "abundance": 0.888
+   },
+   {
+    "A": 110,
+    "abundance": 12.47
+   },
+   {
+    "A": 111,
+    "abundance": 12.795
+   },
+   {
+    "A": 112,
+    "abundance": 24.109
+   },
+   {
+    "A": 113,
+    "abundance": 12.227
+   },
+   {
+    "A": 114,
+    "abundance": 28.754
+   },
+   {
+    "A": 116,
+    "abundance": 7.512
+   }
+  ],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "Karl Samuel Leberecht Hermann",
+  "ancient": false
+ },
+ {
+  "z": 49,
+  "symbol": "In",
+  "nameUz": "Indiy",
+  "nameRu": "Индий",
+  "nameEn": "Indium",
+  "mass": 114.818,
+  "massIsMostStable": false,
+  "category": "post-transition",
+  "group": 13,
+  "period": 5,
+  "block": "p",
+  "x": 13,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d10 5s2 5p1",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   3
+  ],
+  "electronegativity": 1.78,
+  "meltK": 429.7485,
+  "boilK": 2345,
+  "density": 7.31,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 113,
+    "abundance": 4.281
+   },
+   {
+    "A": 115,
+    "abundance": 95.719
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Ferdinand Reich",
+  "ancient": false
+ },
+ {
+  "z": 50,
+  "symbol": "Sn",
+  "nameUz": "Qalay",
+  "nameRu": "Олово",
+  "nameEn": "Tin",
+  "mass": 118.71,
+  "massIsMostStable": false,
+  "category": "post-transition",
+  "group": 14,
+  "period": 5,
+  "block": "p",
+  "x": 14,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d10 5s2 5p2",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   4
+  ],
+  "electronegativity": 1.96,
+  "meltK": 505.08,
+  "boilK": 2875,
+  "density": 7.365,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 112,
+    "abundance": 0.97
+   },
+   {
+    "A": 114,
+    "abundance": 0.66
+   },
+   {
+    "A": 115,
+    "abundance": 0.34
+   },
+   {
+    "A": 116,
+    "abundance": 14.54
+   },
+   {
+    "A": 117,
+    "abundance": 7.68
+   },
+   {
+    "A": 118,
+    "abundance": 24.22
+   },
+   {
+    "A": 119,
+    "abundance": 8.59
+   },
+   {
+    "A": 120,
+    "abundance": 32.58
+   },
+   {
+    "A": 122,
+    "abundance": 4.63
+   },
+   {
+    "A": 124,
+    "abundance": 5.79
+   }
+  ],
+  "oxidationStates": [
+   4,
+   2
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Kumushrang yumshoq metall; qadimdan ma’lum.",
+  "usesUz": "Kavsharlash (lehim), konserva bankalarini qoplash, bronza."
+ },
+ {
+  "z": 51,
+  "symbol": "Sb",
+  "nameUz": "Surma",
+  "nameRu": "Сурьма",
+  "nameEn": "Antimony",
+  "mass": 121.76,
+  "massIsMostStable": false,
+  "category": "metalloid",
+  "group": 15,
+  "period": 5,
+  "block": "p",
+  "x": 15,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d10 5s2 5p3",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   5
+  ],
+  "electronegativity": 2.05,
+  "meltK": 903.78,
+  "boilK": 1908,
+  "density": 6.697,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 121,
+    "abundance": 57.21
+   },
+   {
+    "A": 123,
+    "abundance": 42.79
+   }
+  ],
+  "oxidationStates": [
+   5,
+   3,
+   -3
+  ],
+  "discoveredBy": null,
+  "ancient": true
+ },
+ {
+  "z": 52,
+  "symbol": "Te",
+  "nameUz": "Tellur",
+  "nameRu": "Теллур",
+  "nameEn": "Tellurium",
+  "mass": 127.6,
+  "massIsMostStable": false,
+  "category": "metalloid",
+  "group": 16,
+  "period": 5,
+  "block": "p",
+  "x": 16,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d10 5s2 5p4",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   6
+  ],
+  "electronegativity": 2.1,
+  "meltK": 722.66,
+  "boilK": 1261,
+  "density": 6.24,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 120,
+    "abundance": 0.09
+   },
+   {
+    "A": 122,
+    "abundance": 2.55
+   },
+   {
+    "A": 123,
+    "abundance": 0.89
+   },
+   {
+    "A": 124,
+    "abundance": 4.74
+   },
+   {
+    "A": 125,
+    "abundance": 7.07
+   },
+   {
+    "A": 126,
+    "abundance": 18.84
+   },
+   {
+    "A": 128,
+    "abundance": 31.74
+   },
+   {
+    "A": 130,
+    "abundance": 34.08
+   }
+  ],
+  "oxidationStates": [
+   6,
+   4,
+   -2
+  ],
+  "discoveredBy": "Franz-Joseph Müller von Reichenstein",
+  "ancient": false
+ },
+ {
+  "z": 53,
+  "symbol": "I",
+  "nameUz": "Yod",
+  "nameRu": "Иод",
+  "nameEn": "Iodine",
+  "mass": 126.9045,
+  "massIsMostStable": false,
+  "category": "halogen",
+  "group": 17,
+  "period": 5,
+  "block": "p",
+  "x": 17,
+  "y": 5,
+  "phase": "s",
+  "electronConfig": "[Kr] 4d10 5s2 5p5",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   7
+  ],
+  "electronegativity": 2.66,
+  "meltK": 386.85,
+  "boilK": 457.4,
+  "density": 4.933,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 127,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   7,
+   5,
+   1,
+   -1
+  ],
+  "discoveredBy": "Bernard Courtois",
+  "ancient": false,
+  "aboutUz": "Qora-binafsha kristall galogen; qizdirilganda binafsha bug‘ga aylanadi (sublimatsiya). Qalqonsimon bez uchun zarur.",
+  "usesUz": "Yod eritmasi (antiseptik), yodlangan tuz, tibbiyot."
+ },
+ {
+  "z": 54,
+  "symbol": "Xe",
+  "nameUz": "Ksenon",
+  "nameRu": "Ксенон",
+  "nameEn": "Xenon",
+  "mass": 131.293,
+  "massIsMostStable": false,
+  "category": "noble-gas",
+  "group": 18,
+  "period": 5,
+  "block": "p",
+  "x": 18,
+  "y": 5,
+  "phase": "g",
+  "electronConfig": "[Kr] 4d10 5s2 5p6",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   8
+  ],
+  "electronegativity": 2.6,
+  "meltK": 161.4,
+  "boilK": 165.051,
+  "density": 5.894,
+  "densityUnit": "g/L",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 124,
+    "abundance": 0.095
+   },
+   {
+    "A": 126,
+    "abundance": 0.089
+   },
+   {
+    "A": 128,
+    "abundance": 1.91
+   },
+   {
+    "A": 129,
+    "abundance": 26.401
+   },
+   {
+    "A": 130,
+    "abundance": 4.071
+   },
+   {
+    "A": 131,
+    "abundance": 21.232
+   },
+   {
+    "A": 132,
+    "abundance": 26.909
+   },
+   {
+    "A": 134,
+    "abundance": 10.436
+   },
+   {
+    "A": 136,
+    "abundance": 8.857
+   }
+  ],
+  "oxidationStates": [
+   6,
+   4,
+   2
+  ],
+  "discoveredBy": "William Ramsay",
+  "ancient": false
+ },
+ {
+  "z": 55,
+  "symbol": "Cs",
+  "nameUz": "Seziy",
+  "nameRu": "Цезий",
+  "nameEn": "Cesium",
+  "mass": 132.9055,
+  "massIsMostStable": false,
+  "category": "alkali",
+  "group": 1,
+  "period": 6,
+  "block": "s",
+  "x": 1,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 6s1",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   8,
+   1
+  ],
+  "electronegativity": 0.79,
+  "meltK": 301.7,
+  "boilK": 944,
+  "density": 1.93,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 133,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   1
+  ],
+  "discoveredBy": "Robert Bunsen",
+  "ancient": false
+ },
+ {
+  "z": 56,
+  "symbol": "Ba",
+  "nameUz": "Bariy",
+  "nameRu": "Барий",
+  "nameEn": "Barium",
+  "mass": 137.327,
+  "massIsMostStable": false,
+  "category": "alkaline-earth",
+  "group": 2,
+  "period": 6,
+  "block": "s",
+  "x": 2,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   8,
+   2
+  ],
+  "electronegativity": 0.89,
+  "meltK": 1000,
+  "boilK": 2118,
+  "density": 3.51,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 130,
+    "abundance": 0.11
+   },
+   {
+    "A": 132,
+    "abundance": 0.1
+   },
+   {
+    "A": 134,
+    "abundance": 2.42
+   },
+   {
+    "A": 135,
+    "abundance": 6.59
+   },
+   {
+    "A": 136,
+    "abundance": 7.85
+   },
+   {
+    "A": 137,
+    "abundance": 11.23
+   },
+   {
+    "A": 138,
+    "abundance": 71.7
+   }
+  ],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "Carl Wilhelm Scheele",
+  "ancient": false,
+  "aboutUz": "Ishqoriy-yer metali; eruvchan bariy tuzlari zaharli, BaSO₄ esa erimaydi va zararsiz.",
+  "usesUz": "Rentgen kontrast moddasi (BaSO₄), mushakbozlik (yashil alanga), sulfatlarni aniqlash (BaCl₂)."
+ },
+ {
+  "z": 57,
+  "symbol": "La",
+  "nameUz": "Lantan",
+  "nameRu": "Лантан",
+  "nameEn": "Lanthanum",
+  "mass": 138.9055,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 3,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 5d1 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   18,
+   9,
+   2
+  ],
+  "electronegativity": 1.1,
+  "meltK": 1193,
+  "boilK": 3737,
+  "density": 6.162,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 138,
+    "abundance": 0.0888
+   },
+   {
+    "A": 139,
+    "abundance": 99.9112
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Carl Gustaf Mosander",
+  "ancient": false
+ },
+ {
+  "z": 58,
+  "symbol": "Ce",
+  "nameUz": "Seriy",
+  "nameRu": "Церий",
+  "nameEn": "Cerium",
+  "mass": 140.116,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 4,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f1 5d1 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   19,
+   9,
+   2
+  ],
+  "electronegativity": 1.12,
+  "meltK": 1068,
+  "boilK": 3716,
+  "density": 6.77,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 136,
+    "abundance": 0.185
+   },
+   {
+    "A": 138,
+    "abundance": 0.251
+   },
+   {
+    "A": 140,
+    "abundance": 88.45
+   },
+   {
+    "A": 142,
+    "abundance": 11.114
+   }
+  ],
+  "oxidationStates": [
+   4,
+   3
+  ],
+  "discoveredBy": "Martin Heinrich Klaproth",
+  "ancient": false
+ },
+ {
+  "z": 59,
+  "symbol": "Pr",
+  "nameUz": "Prazeodim",
+  "nameRu": "Празеодим",
+  "nameEn": "Praseodymium",
+  "mass": 140.9077,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 5,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f3 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   21,
+   8,
+   2
+  ],
+  "electronegativity": 1.13,
+  "meltK": 1208,
+  "boilK": 3403,
+  "density": 6.77,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 141,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Carl Auer von Welsbach",
+  "ancient": false
+ },
+ {
+  "z": 60,
+  "symbol": "Nd",
+  "nameUz": "Neodim",
+  "nameRu": "Неодим",
+  "nameEn": "Neodymium",
+  "mass": 144.242,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 6,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f4 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   22,
+   8,
+   2
+  ],
+  "electronegativity": 1.14,
+  "meltK": 1297,
+  "boilK": 3347,
+  "density": 7.01,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 142,
+    "abundance": 27.152
+   },
+   {
+    "A": 143,
+    "abundance": 12.174
+   },
+   {
+    "A": 144,
+    "abundance": 23.798
+   },
+   {
+    "A": 145,
+    "abundance": 8.293
+   },
+   {
+    "A": 146,
+    "abundance": 17.189
+   },
+   {
+    "A": 148,
+    "abundance": 5.756
+   },
+   {
+    "A": 150,
+    "abundance": 5.638
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Carl Auer von Welsbach",
+  "ancient": false
+ },
+ {
+  "z": 61,
+  "symbol": "Pm",
+  "nameUz": "Prometiy",
+  "nameRu": "Прометий",
+  "nameEn": "Promethium",
+  "mass": 145,
+  "massIsMostStable": true,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 7,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f5 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   23,
+   8,
+   2
+  ],
+  "electronegativity": 1.13,
+  "meltK": 1315,
+  "boilK": 3273,
+  "density": 7.26,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Chien Shiung Wu",
+  "ancient": false
+ },
+ {
+  "z": 62,
+  "symbol": "Sm",
+  "nameUz": "Samariy",
+  "nameRu": "Самарий",
+  "nameEn": "Samarium",
+  "mass": 150.36,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 8,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f6 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   24,
+   8,
+   2
+  ],
+  "electronegativity": 1.17,
+  "meltK": 1345,
+  "boilK": 2173,
+  "density": 7.52,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 144,
+    "abundance": 3.08
+   },
+   {
+    "A": 147,
+    "abundance": 15.0
+   },
+   {
+    "A": 148,
+    "abundance": 11.25
+   },
+   {
+    "A": 149,
+    "abundance": 13.82
+   },
+   {
+    "A": 150,
+    "abundance": 7.37
+   },
+   {
+    "A": 152,
+    "abundance": 26.74
+   },
+   {
+    "A": 154,
+    "abundance": 22.74
+   }
+  ],
+  "oxidationStates": [
+   3,
+   2
+  ],
+  "discoveredBy": "Lecoq de Boisbaudran",
+  "ancient": false
+ },
+ {
+  "z": 63,
+  "symbol": "Eu",
+  "nameUz": "Yevropiy",
+  "nameRu": "Европий",
+  "nameEn": "Europium",
+  "mass": 151.964,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 9,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f7 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   25,
+   8,
+   2
+  ],
+  "electronegativity": 1.2,
+  "meltK": 1099,
+  "boilK": 1802,
+  "density": 5.264,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 151,
+    "abundance": 47.81
+   },
+   {
+    "A": 153,
+    "abundance": 52.19
+   }
+  ],
+  "oxidationStates": [
+   3,
+   2
+  ],
+  "discoveredBy": "Eugène-Anatole Demarçay",
+  "ancient": false
+ },
+ {
+  "z": 64,
+  "symbol": "Gd",
+  "nameUz": "Gadoliniy",
+  "nameRu": "Гадолиний",
+  "nameEn": "Gadolinium",
+  "mass": 157.25,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 10,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f7 5d1 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   25,
+   9,
+   2
+  ],
+  "electronegativity": 1.2,
+  "meltK": 1585,
+  "boilK": 3273,
+  "density": 7.9,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 152,
+    "abundance": 0.2
+   },
+   {
+    "A": 154,
+    "abundance": 2.18
+   },
+   {
+    "A": 155,
+    "abundance": 14.8
+   },
+   {
+    "A": 156,
+    "abundance": 20.47
+   },
+   {
+    "A": 157,
+    "abundance": 15.65
+   },
+   {
+    "A": 158,
+    "abundance": 24.84
+   },
+   {
+    "A": 160,
+    "abundance": 21.86
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Jean Charles Galissard de Marignac",
+  "ancient": false
+ },
+ {
+  "z": 65,
+  "symbol": "Tb",
+  "nameUz": "Terbiy",
+  "nameRu": "Тербий",
+  "nameEn": "Terbium",
+  "mass": 158.9254,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 11,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f9 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   27,
+   8,
+   2
+  ],
+  "electronegativity": 1.1,
+  "meltK": 1629,
+  "boilK": 3396,
+  "density": 8.23,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 159,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Carl Gustaf Mosander",
+  "ancient": false
+ },
+ {
+  "z": 66,
+  "symbol": "Dy",
+  "nameUz": "Disproziy",
+  "nameRu": "Диспрозий",
+  "nameEn": "Dysprosium",
+  "mass": 162.5,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 12,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f10 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   28,
+   8,
+   2
+  ],
+  "electronegativity": 1.22,
+  "meltK": 1680,
+  "boilK": 2840,
+  "density": 8.54,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 156,
+    "abundance": 0.056
+   },
+   {
+    "A": 158,
+    "abundance": 0.095
+   },
+   {
+    "A": 160,
+    "abundance": 2.329
+   },
+   {
+    "A": 161,
+    "abundance": 18.889
+   },
+   {
+    "A": 162,
+    "abundance": 25.475
+   },
+   {
+    "A": 163,
+    "abundance": 24.896
+   },
+   {
+    "A": 164,
+    "abundance": 28.26
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Lecoq de Boisbaudran",
+  "ancient": false
+ },
+ {
+  "z": 67,
+  "symbol": "Ho",
+  "nameUz": "Golmiy",
+  "nameRu": "Гольмий",
+  "nameEn": "Holmium",
+  "mass": 164.9303,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 13,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f11 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   29,
+   8,
+   2
+  ],
+  "electronegativity": 1.23,
+  "meltK": 1734,
+  "boilK": 2873,
+  "density": 8.79,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 165,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Marc Delafontaine",
+  "ancient": false
+ },
+ {
+  "z": 68,
+  "symbol": "Er",
+  "nameUz": "Erbiy",
+  "nameRu": "Эрбий",
+  "nameEn": "Erbium",
+  "mass": 167.259,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 14,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f12 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   30,
+   8,
+   2
+  ],
+  "electronegativity": 1.24,
+  "meltK": 1802,
+  "boilK": 3141,
+  "density": 9.066,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 162,
+    "abundance": 0.139
+   },
+   {
+    "A": 164,
+    "abundance": 1.601
+   },
+   {
+    "A": 166,
+    "abundance": 33.503
+   },
+   {
+    "A": 167,
+    "abundance": 22.869
+   },
+   {
+    "A": 168,
+    "abundance": 26.978
+   },
+   {
+    "A": 170,
+    "abundance": 14.91
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Carl Gustaf Mosander",
+  "ancient": false
+ },
+ {
+  "z": 69,
+  "symbol": "Tm",
+  "nameUz": "Tuliy",
+  "nameRu": "Тулий",
+  "nameEn": "Thulium",
+  "mass": 168.9342,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 15,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f13 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   31,
+   8,
+   2
+  ],
+  "electronegativity": 1.25,
+  "meltK": 1818,
+  "boilK": 2223,
+  "density": 9.32,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 169,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Per Teodor Cleve",
+  "ancient": false
+ },
+ {
+  "z": 70,
+  "symbol": "Yb",
+  "nameUz": "Itterbiy",
+  "nameRu": "Иттербий",
+  "nameEn": "Ytterbium",
+  "mass": 173.045,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "f",
+  "x": 16,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   8,
+   2
+  ],
+  "electronegativity": 1.1,
+  "meltK": 1097,
+  "boilK": 1469,
+  "density": 6.9,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 168,
+    "abundance": 0.126
+   },
+   {
+    "A": 170,
+    "abundance": 3.023
+   },
+   {
+    "A": 171,
+    "abundance": 14.216
+   },
+   {
+    "A": 172,
+    "abundance": 21.754
+   },
+   {
+    "A": 173,
+    "abundance": 16.098
+   },
+   {
+    "A": 174,
+    "abundance": 31.896
+   },
+   {
+    "A": 176,
+    "abundance": 12.887
+   }
+  ],
+  "oxidationStates": [
+   3,
+   2
+  ],
+  "discoveredBy": "Jean Charles Galissard de Marignac",
+  "ancient": false
+ },
+ {
+  "z": 71,
+  "symbol": "Lu",
+  "nameUz": "Lyutetsiy",
+  "nameRu": "Лютеций",
+  "nameEn": "Lutetium",
+  "mass": 174.9668,
+  "massIsMostStable": false,
+  "category": "lanthanide",
+  "group": null,
+  "period": 6,
+  "block": "d",
+  "x": 17,
+  "y": 9,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d1 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   9,
+   2
+  ],
+  "electronegativity": 1.27,
+  "meltK": 1925,
+  "boilK": 3675,
+  "density": 9.841,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 175,
+    "abundance": 97.401
+   },
+   {
+    "A": 176,
+    "abundance": 2.599
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Georges Urbain",
+  "ancient": false
+ },
+ {
+  "z": 72,
+  "symbol": "Hf",
+  "nameUz": "Gafniy",
+  "nameRu": "Гафний",
+  "nameEn": "Hafnium",
+  "mass": 178.486,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 4,
+  "period": 6,
+  "block": "d",
+  "x": 4,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d2 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   10,
+   2
+  ],
+  "electronegativity": 1.3,
+  "meltK": 2506,
+  "boilK": 4876,
+  "density": 13.31,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 174,
+    "abundance": 0.161
+   },
+   {
+    "A": 176,
+    "abundance": 5.2394
+   },
+   {
+    "A": 177,
+    "abundance": 18.578
+   },
+   {
+    "A": 178,
+    "abundance": 27.277
+   },
+   {
+    "A": 179,
+    "abundance": 13.6285
+   },
+   {
+    "A": 180,
+    "abundance": 35.1161
+   }
+  ],
+  "oxidationStates": [
+   4
+  ],
+  "discoveredBy": "Dirk Coster",
+  "ancient": false
+ },
+ {
+  "z": 73,
+  "symbol": "Ta",
+  "nameUz": "Tantal",
+  "nameRu": "Тантал",
+  "nameEn": "Tantalum",
+  "mass": 180.9479,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 5,
+  "period": 6,
+  "block": "d",
+  "x": 5,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d3 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   11,
+   2
+  ],
+  "electronegativity": 1.5,
+  "meltK": 3290,
+  "boilK": 5731,
+  "density": 16.69,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 180,
+    "abundance": 0.0118
+   },
+   {
+    "A": 181,
+    "abundance": 99.9882
+   }
+  ],
+  "oxidationStates": [
+   5
+  ],
+  "discoveredBy": "Anders Gustaf Ekeberg",
+  "ancient": false
+ },
+ {
+  "z": 74,
+  "symbol": "W",
+  "nameUz": "Volfram",
+  "nameRu": "Вольфрам",
+  "nameEn": "Tungsten",
+  "mass": 183.84,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 6,
+  "period": 6,
+  "block": "d",
+  "x": 6,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d4 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   12,
+   2
+  ],
+  "electronegativity": 2.36,
+  "meltK": 3695,
+  "boilK": 6203,
+  "density": 19.25,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 180,
+    "abundance": 0.12
+   },
+   {
+    "A": 182,
+    "abundance": 26.5
+   },
+   {
+    "A": 183,
+    "abundance": 14.31
+   },
+   {
+    "A": 184,
+    "abundance": 30.64
+   },
+   {
+    "A": 186,
+    "abundance": 28.43
+   }
+  ],
+  "oxidationStates": [
+   6,
+   4
+  ],
+  "discoveredBy": "Carl Wilhelm Scheele",
+  "ancient": false,
+  "aboutUz": "Eng yuqori suyuqlanish haroratiga ega metall (~3422 °C).",
+  "usesUz": "Cho‘g‘lanma lampa tolasi, qattiq qotishmalar, kesuvchi asboblar."
+ },
+ {
+  "z": 75,
+  "symbol": "Re",
+  "nameUz": "Reniy",
+  "nameRu": "Рений",
+  "nameEn": "Rhenium",
+  "mass": 186.207,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 7,
+  "period": 6,
+  "block": "d",
+  "x": 7,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d5 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   13,
+   2
+  ],
+  "electronegativity": 1.9,
+  "meltK": 3459,
+  "boilK": 5869,
+  "density": 21.02,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 185,
+    "abundance": 37.4
+   },
+   {
+    "A": 187,
+    "abundance": 62.6
+   }
+  ],
+  "oxidationStates": [
+   7,
+   4
+  ],
+  "discoveredBy": "Masataka Ogawa",
+  "ancient": false
+ },
+ {
+  "z": 76,
+  "symbol": "Os",
+  "nameUz": "Osmiy",
+  "nameRu": "Осмий",
+  "nameEn": "Osmium",
+  "mass": 190.23,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 8,
+  "period": 6,
+  "block": "d",
+  "x": 8,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d6 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   14,
+   2
+  ],
+  "electronegativity": 2.2,
+  "meltK": 3306,
+  "boilK": 5285,
+  "density": 22.59,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 184,
+    "abundance": 0.02
+   },
+   {
+    "A": 186,
+    "abundance": 1.59
+   },
+   {
+    "A": 187,
+    "abundance": 1.96
+   },
+   {
+    "A": 188,
+    "abundance": 13.24
+   },
+   {
+    "A": 189,
+    "abundance": 16.15
+   },
+   {
+    "A": 190,
+    "abundance": 26.26
+   },
+   {
+    "A": 192,
+    "abundance": 40.78
+   }
+  ],
+  "oxidationStates": [
+   8,
+   4
+  ],
+  "discoveredBy": "Smithson Tennant",
+  "ancient": false
+ },
+ {
+  "z": 77,
+  "symbol": "Ir",
+  "nameUz": "Iridiy",
+  "nameRu": "Иридий",
+  "nameEn": "Iridium",
+  "mass": 192.217,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 9,
+  "period": 6,
+  "block": "d",
+  "x": 9,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d7 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   15,
+   2
+  ],
+  "electronegativity": 2.2,
+  "meltK": 2719,
+  "boilK": 4403,
+  "density": 22.56,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 191,
+    "abundance": 37.23
+   },
+   {
+    "A": 193,
+    "abundance": 62.77
+   }
+  ],
+  "oxidationStates": [
+   4,
+   3
+  ],
+  "discoveredBy": "Smithson Tennant",
+  "ancient": false
+ },
+ {
+  "z": 78,
+  "symbol": "Pt",
+  "nameUz": "Platina",
+  "nameRu": "Платина",
+  "nameEn": "Platinum",
+  "mass": 195.084,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 10,
+  "period": 6,
+  "block": "d",
+  "x": 10,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d9 6s1",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   17,
+   1
+  ],
+  "electronegativity": 2.28,
+  "meltK": 2041.4,
+  "boilK": 4098,
+  "density": 21.45,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 190,
+    "abundance": 0.012
+   },
+   {
+    "A": 192,
+    "abundance": 0.782
+   },
+   {
+    "A": 194,
+    "abundance": 32.864
+   },
+   {
+    "A": 195,
+    "abundance": 33.775
+   },
+   {
+    "A": 196,
+    "abundance": 25.211
+   },
+   {
+    "A": 198,
+    "abundance": 7.356
+   }
+  ],
+  "oxidationStates": [
+   4,
+   2
+  ],
+  "discoveredBy": "Antonio de Ulloa",
+  "ancient": false,
+  "aboutUz": "Kumushrang-oq nodir metall; katalizator sifatida juda muhim.",
+  "usesUz": "Avtomobil katalizatorlari, zargarlik, laboratoriya jihozlari, elektrodlar."
+ },
+ {
+  "z": 79,
+  "symbol": "Au",
+  "nameUz": "Oltin",
+  "nameRu": "Золото",
+  "nameEn": "Gold",
+  "mass": 196.9666,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 11,
+  "period": 6,
+  "block": "d",
+  "x": 11,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d10 6s1",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   1
+  ],
+  "electronegativity": 2.54,
+  "meltK": 1337.33,
+  "boilK": 3243,
+  "density": 19.3,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 197,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3,
+   1
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Sariq rangli nodir metall; havoda o‘zgarmaydi, kislotalarda erimaydi (zar suvidan tashqari).",
+  "usesUz": "Zargarlik, elektronika kontaktlari, valyuta zaxirasi, stomatologiya."
+ },
+ {
+  "z": 80,
+  "symbol": "Hg",
+  "nameUz": "Simob",
+  "nameRu": "Ртуть",
+  "nameEn": "Mercury",
+  "mass": 200.592,
+  "massIsMostStable": false,
+  "category": "transition",
+  "group": 12,
+  "period": 6,
+  "block": "d",
+  "x": 12,
+  "y": 6,
+  "phase": "l",
+  "electronConfig": "[Xe] 4f14 5d10 6s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   2
+  ],
+  "electronegativity": 2,
+  "meltK": 234.321,
+  "boilK": 629.88,
+  "density": 13.534,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 196,
+    "abundance": 0.15
+   },
+   {
+    "A": 198,
+    "abundance": 10.04
+   },
+   {
+    "A": 199,
+    "abundance": 16.94
+   },
+   {
+    "A": 200,
+    "abundance": 23.14
+   },
+   {
+    "A": 201,
+    "abundance": 13.17
+   },
+   {
+    "A": 202,
+    "abundance": 29.74
+   },
+   {
+    "A": 204,
+    "abundance": 6.82
+   }
+  ],
+  "oxidationStates": [
+   2,
+   1
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Xona haroratida suyuq bo‘lgan yagona metall; bug‘lari juda zaharli.",
+  "usesUz": "Ilgari termometrlar va lampalar; hozir xavfsizlik sababli cheklangan."
+ },
+ {
+  "z": 81,
+  "symbol": "Tl",
+  "nameUz": "Talliy",
+  "nameRu": "Таллий",
+  "nameEn": "Thallium",
+  "mass": 204.38,
+  "massIsMostStable": false,
+  "category": "post-transition",
+  "group": 13,
+  "period": 6,
+  "block": "p",
+  "x": 13,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d10 6s2 6p1",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   3
+  ],
+  "electronegativity": 1.62,
+  "meltK": 577,
+  "boilK": 1746,
+  "density": 11.85,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 203,
+    "abundance": 29.515
+   },
+   {
+    "A": 205,
+    "abundance": 70.485
+   }
+  ],
+  "oxidationStates": [
+   1,
+   3
+  ],
+  "discoveredBy": "William Crookes",
+  "ancient": false
+ },
+ {
+  "z": 82,
+  "symbol": "Pb",
+  "nameUz": "Qo‘rg‘oshin",
+  "nameRu": "Свинец",
+  "nameEn": "Lead",
+  "mass": 207.2,
+  "massIsMostStable": false,
+  "category": "post-transition",
+  "group": 14,
+  "period": 6,
+  "block": "p",
+  "x": 14,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d10 6s2 6p2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   4
+  ],
+  "electronegativity": 1.87,
+  "meltK": 600.61,
+  "boilK": 2022,
+  "density": 11.34,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 204,
+    "abundance": 1.4
+   },
+   {
+    "A": 206,
+    "abundance": 24.1
+   },
+   {
+    "A": 207,
+    "abundance": 22.1
+   },
+   {
+    "A": 208,
+    "abundance": 52.4
+   }
+  ],
+  "oxidationStates": [
+   2,
+   4
+  ],
+  "discoveredBy": null,
+  "ancient": true,
+  "aboutUz": "Og‘ir, yumshoq, zaharli metall.",
+  "usesUz": "Akkumulyatorlar, radiatsiyadan himoya, kavsharlash (cheklangan)."
+ },
+ {
+  "z": 83,
+  "symbol": "Bi",
+  "nameUz": "Vismut",
+  "nameRu": "Висмут",
+  "nameEn": "Bismuth",
+  "mass": 208.9804,
+  "massIsMostStable": false,
+  "category": "post-transition",
+  "group": 15,
+  "period": 6,
+  "block": "p",
+  "x": 15,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d10 6s2 6p3",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   5
+  ],
+  "electronegativity": 2.02,
+  "meltK": 544.7,
+  "boilK": 1837,
+  "density": 9.78,
+  "densityUnit": "g/cm3",
+  "radioactive": false,
+  "isotopes": [
+   {
+    "A": 209,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Claude François Geoffroy",
+  "ancient": false
+ },
+ {
+  "z": 84,
+  "symbol": "Po",
+  "nameUz": "Poloniy",
+  "nameRu": "Полоний",
+  "nameEn": "Polonium",
+  "mass": 209,
+  "massIsMostStable": true,
+  "category": "post-transition",
+  "group": 16,
+  "period": 6,
+  "block": "p",
+  "x": 16,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d10 6s2 6p4",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   6
+  ],
+  "electronegativity": 2,
+  "meltK": 527,
+  "boilK": 1235,
+  "density": 9.196,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   4,
+   2
+  ],
+  "discoveredBy": "Pierre Curie",
+  "ancient": false
+ },
+ {
+  "z": 85,
+  "symbol": "At",
+  "nameUz": "Astat",
+  "nameRu": "Астат",
+  "nameEn": "Astatine",
+  "mass": 210,
+  "massIsMostStable": true,
+  "category": "halogen",
+  "group": 17,
+  "period": 6,
+  "block": "p",
+  "x": 17,
+  "y": 6,
+  "phase": "s",
+  "electronConfig": "[Xe] 4f14 5d10 6s2 6p5",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   7
+  ],
+  "electronegativity": 2.2,
+  "meltK": 575,
+  "boilK": 610,
+  "density": 6.35,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   -1,
+   1
+  ],
+  "discoveredBy": "Dale R. Corson",
+  "ancient": false
+ },
+ {
+  "z": 86,
+  "symbol": "Rn",
+  "nameUz": "Radon",
+  "nameRu": "Радон",
+  "nameEn": "Radon",
+  "mass": 222,
+  "massIsMostStable": true,
+  "category": "noble-gas",
+  "group": 18,
+  "period": 6,
+  "block": "p",
+  "x": 18,
+  "y": 6,
+  "phase": "g",
+  "electronConfig": "[Xe] 4f14 5d10 6s2 6p6",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   8
+  ],
+  "electronegativity": 2.2,
+  "meltK": 202,
+  "boilK": 211.5,
+  "density": 9.73,
+  "densityUnit": "g/L",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "Friedrich Ernst Dorn",
+  "ancient": false,
+  "aboutUz": "Radioaktiv inert gaz; uylarning yerto‘lalarida to‘planishi mumkin.",
+  "usesUz": "Ilmiy tadqiqotlar; sog‘liq uchun xavfli manba sifatida nazorat qilinadi."
+ },
+ {
+  "z": 87,
+  "symbol": "Fr",
+  "nameUz": "Fransiy",
+  "nameRu": "Франций",
+  "nameEn": "Francium",
+  "mass": 223,
+  "massIsMostStable": true,
+  "category": "alkali",
+  "group": 1,
+  "period": 7,
+  "block": "s",
+  "x": 1,
+  "y": 7,
+  "phase": "s",
+  "electronConfig": "[Rn] 7s1",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   8,
+   1
+  ],
+  "electronegativity": 0.79,
+  "meltK": 300,
+  "boilK": 950,
+  "density": 1.87,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   1
+  ],
+  "discoveredBy": "Marguerite Perey",
+  "ancient": false
+ },
+ {
+  "z": 88,
+  "symbol": "Ra",
+  "nameUz": "Radiy",
+  "nameRu": "Радий",
+  "nameEn": "Radium",
+  "mass": 226,
+  "massIsMostStable": true,
+  "category": "alkaline-earth",
+  "group": 2,
+  "period": 7,
+  "block": "s",
+  "x": 2,
+  "y": 7,
+  "phase": "s",
+  "electronConfig": "[Rn] 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   8,
+   2
+  ],
+  "electronegativity": 0.9,
+  "meltK": 1233,
+  "boilK": 2010,
+  "density": 5.5,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   2
+  ],
+  "discoveredBy": "Pierre Curie",
+  "ancient": false,
+  "aboutUz": "Radioaktiv ishqoriy-yer metali; Mariya va Per Kyuri tomonidan kashf etilgan.",
+  "usesUz": "Tarixda nurlanuvchi bo‘yoqlar va tibbiyot; hozir deyarli ishlatilmaydi."
+ },
+ {
+  "z": 89,
+  "symbol": "Ac",
+  "nameUz": "Aktiniy",
+  "nameRu": "Актиний",
+  "nameEn": "Actinium",
+  "mass": 227,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 3,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 6d1 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   9,
+   2
+  ],
+  "electronegativity": 1.1,
+  "meltK": 1500,
+  "boilK": 3500,
+  "density": 10,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Friedrich Oskar Giesel",
+  "ancient": false
+ },
+ {
+  "z": 90,
+  "symbol": "Th",
+  "nameUz": "Toriy",
+  "nameRu": "Торий",
+  "nameEn": "Thorium",
+  "mass": 232.0377,
+  "massIsMostStable": false,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 4,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 6d2 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   18,
+   10,
+   2
+  ],
+  "electronegativity": 1.3,
+  "meltK": 2023,
+  "boilK": 5061,
+  "density": 11.724,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [
+   {
+    "A": 232,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   4
+  ],
+  "discoveredBy": "Jöns Jakob Berzelius",
+  "ancient": false
+ },
+ {
+  "z": 91,
+  "symbol": "Pa",
+  "nameUz": "Protaktiniy",
+  "nameRu": "Протактиний",
+  "nameEn": "Protactinium",
+  "mass": 231.0359,
+  "massIsMostStable": false,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 5,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 5f2 6d1 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   20,
+   9,
+   2
+  ],
+  "electronegativity": 1.5,
+  "meltK": 1841,
+  "boilK": 4300,
+  "density": 15.37,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [
+   {
+    "A": 231,
+    "abundance": 100.0
+   }
+  ],
+  "oxidationStates": [
+   5
+  ],
+  "discoveredBy": "William Crookes",
+  "ancient": false
+ },
+ {
+  "z": 92,
+  "symbol": "U",
+  "nameUz": "Uran",
+  "nameRu": "Уран",
+  "nameEn": "Uranium",
+  "mass": 238.0289,
+  "massIsMostStable": false,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 6,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 5f3 6d1 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   21,
+   9,
+   2
+  ],
+  "electronegativity": 1.38,
+  "meltK": 1405.3,
+  "boilK": 4404,
+  "density": 19.1,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [
+   {
+    "A": 234,
+    "abundance": 0.0054
+   },
+   {
+    "A": 235,
+    "abundance": 0.7204
+   },
+   {
+    "A": 238,
+    "abundance": 99.2742
+   }
+  ],
+  "oxidationStates": [
+   6,
+   4
+  ],
+  "discoveredBy": "Martin Heinrich Klaproth",
+  "ancient": false,
+  "aboutUz": "Og‘ir radioaktiv metall; tabiatda uchraydi.",
+  "usesUz": "Atom elektr stansiyalari uchun yoqilg‘i (U-235)."
+ },
+ {
+  "z": 93,
+  "symbol": "Np",
+  "nameUz": "Neptuniy",
+  "nameRu": "Нептуний",
+  "nameEn": "Neptunium",
+  "mass": 237,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 7,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 5f4 6d1 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   22,
+   9,
+   2
+  ],
+  "electronegativity": 1.36,
+  "meltK": 912,
+  "boilK": 4447,
+  "density": 20.45,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   5
+  ],
+  "discoveredBy": "Edwin McMillan",
+  "ancient": false
+ },
+ {
+  "z": 94,
+  "symbol": "Pu",
+  "nameUz": "Plutoniy",
+  "nameRu": "Плутоний",
+  "nameEn": "Plutonium",
+  "mass": 244,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 8,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 5f6 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   24,
+   8,
+   2
+  ],
+  "electronegativity": 1.28,
+  "meltK": 912.5,
+  "boilK": 3505,
+  "density": 19.816,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   4
+  ],
+  "discoveredBy": "Glenn T. Seaborg",
+  "ancient": false
+ },
+ {
+  "z": 95,
+  "symbol": "Am",
+  "nameUz": "Amerisiy",
+  "nameRu": "Америций",
+  "nameEn": "Americium",
+  "mass": 243,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 9,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 5f7 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   25,
+   8,
+   2
+  ],
+  "electronegativity": 1.13,
+  "meltK": 1449,
+  "boilK": 2880,
+  "density": 12,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Glenn T. Seaborg",
+  "ancient": false
+ },
+ {
+  "z": 96,
+  "symbol": "Cm",
+  "nameUz": "Kyuriy",
+  "nameRu": "Кюрий",
+  "nameEn": "Curium",
+  "mass": 247,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 10,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 5f7 6d1 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   25,
+   9,
+   2
+  ],
+  "electronegativity": 1.28,
+  "meltK": 1613,
+  "boilK": 3383,
+  "density": 13.51,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [
+   3
+  ],
+  "discoveredBy": "Glenn T. Seaborg",
+  "ancient": false
+ },
+ {
+  "z": 97,
+  "symbol": "Bk",
+  "nameUz": "Berkliy",
+  "nameRu": "Берклий",
+  "nameEn": "Berkelium",
+  "mass": 247,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 11,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 5f9 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   27,
+   8,
+   2
+  ],
+  "electronegativity": 1.3,
+  "meltK": 1259,
+  "boilK": 2900,
+  "density": 14.78,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Lawrence Berkeley National Laboratory",
+  "ancient": false
+ },
+ {
+  "z": 98,
+  "symbol": "Cf",
+  "nameUz": "Kaliforniy",
+  "nameRu": "Калифорний",
+  "nameEn": "Californium",
+  "mass": 251,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 12,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 5f10 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   28,
+   8,
+   2
+  ],
+  "electronegativity": 1.3,
+  "meltK": 1173,
+  "boilK": 1743,
+  "density": 15.1,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Lawrence Berkeley National Laboratory",
+  "ancient": false
+ },
+ {
+  "z": 99,
+  "symbol": "Es",
+  "nameUz": "Eynshteyniy",
+  "nameRu": "Эйнштейний",
+  "nameEn": "Einsteinium",
+  "mass": 252,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 13,
+  "y": 10,
+  "phase": "s",
+  "electronConfig": "[Rn] 5f11 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   29,
+   8,
+   2
+  ],
+  "electronegativity": 1.3,
+  "meltK": 1133,
+  "boilK": 1269,
+  "density": 8.84,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Lawrence Berkeley National Laboratory",
+  "ancient": false
+ },
+ {
+  "z": 100,
+  "symbol": "Fm",
+  "nameUz": "Fermiy",
+  "nameRu": "Фермий",
+  "nameEn": "Fermium",
+  "mass": 257,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 14,
+  "y": 10,
+  "phase": null,
+  "electronConfig": "[Rn] 5f12 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   30,
+   8,
+   2
+  ],
+  "electronegativity": 1.3,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Lawrence Berkeley National Laboratory",
+  "ancient": false
+ },
+ {
+  "z": 101,
+  "symbol": "Md",
+  "nameUz": "Mendeleviy",
+  "nameRu": "Менделевий",
+  "nameEn": "Mendelevium",
+  "mass": 258,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 15,
+  "y": 10,
+  "phase": null,
+  "electronConfig": "[Rn] 5f13 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   31,
+   8,
+   2
+  ],
+  "electronegativity": 1.3,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Lawrence Berkeley National Laboratory",
+  "ancient": false
+ },
+ {
+  "z": 102,
+  "symbol": "No",
+  "nameUz": "Nobeliy",
+  "nameRu": "Нобелий",
+  "nameEn": "Nobelium",
+  "mass": 259,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "f",
+  "x": 16,
+  "y": 10,
+  "phase": null,
+  "electronConfig": "[Rn] 5f14 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   8,
+   2
+  ],
+  "electronegativity": 1.3,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Joint Institute for Nuclear Research",
+  "ancient": false
+ },
+ {
+  "z": 103,
+  "symbol": "Lr",
+  "nameUz": "Lourensiy",
+  "nameRu": "Лоуренсий",
+  "nameEn": "Lawrencium",
+  "mass": 262,
+  "massIsMostStable": true,
+  "category": "actinide",
+  "group": null,
+  "period": 7,
+  "block": "d",
+  "x": 17,
+  "y": 10,
+  "phase": null,
+  "electronConfig": "[Rn] 5f14 7s2 7p1",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   8,
+   3
+  ],
+  "electronegativity": 1.3,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Lawrence Berkeley National Laboratory",
+  "ancient": false
+ },
+ {
+  "z": 104,
+  "symbol": "Rf",
+  "nameUz": "Rezerfordiy",
+  "nameRu": "Резерфордий",
+  "nameEn": "Rutherfordium",
+  "mass": 261,
+  "massIsMostStable": true,
+  "category": "transition",
+  "group": 4,
+  "period": 7,
+  "block": "d",
+  "x": 4,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "[Rn] 5f14 6d2 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   10,
+   2
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Joint Institute for Nuclear Research",
+  "ancient": false
+ },
+ {
+  "z": 105,
+  "symbol": "Db",
+  "nameUz": "Dubniy",
+  "nameRu": "Дубний",
+  "nameEn": "Dubnium",
+  "mass": 262,
+  "massIsMostStable": true,
+  "category": "transition",
+  "group": 5,
+  "period": 7,
+  "block": "d",
+  "x": 5,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d3 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   11,
+   2
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Joint Institute for Nuclear Research",
+  "ancient": false
+ },
+ {
+  "z": 106,
+  "symbol": "Sg",
+  "nameUz": "Siborgiy",
+  "nameRu": "Сиборгий",
+  "nameEn": "Seaborgium",
+  "mass": 266,
+  "massIsMostStable": true,
+  "category": "transition",
+  "group": 6,
+  "period": 7,
+  "block": "d",
+  "x": 6,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d4 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   12,
+   2
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Lawrence Berkeley National Laboratory",
+  "ancient": false
+ },
+ {
+  "z": 107,
+  "symbol": "Bh",
+  "nameUz": "Boriy",
+  "nameRu": "Борий",
+  "nameEn": "Bohrium",
+  "mass": 264,
+  "massIsMostStable": true,
+  "category": "transition",
+  "group": 7,
+  "period": 7,
+  "block": "d",
+  "x": 7,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d5 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   13,
+   2
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Gesellschaft für Schwerionenforschung",
+  "ancient": false
+ },
+ {
+  "z": 108,
+  "symbol": "Hs",
+  "nameUz": "Xassiy",
+  "nameRu": "Хассий",
+  "nameEn": "Hassium",
+  "mass": 277,
+  "massIsMostStable": true,
+  "category": "transition",
+  "group": 8,
+  "period": 7,
+  "block": "d",
+  "x": 8,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d6 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   14,
+   2
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Gesellschaft für Schwerionenforschung",
+  "ancient": false
+ },
+ {
+  "z": 109,
+  "symbol": "Mt",
+  "nameUz": "Meytneriy",
+  "nameRu": "Мейтнерий",
+  "nameEn": "Meitnerium",
+  "mass": 268,
+  "massIsMostStable": true,
+  "category": "unknown",
+  "group": 9,
+  "period": 7,
+  "block": "d",
+  "x": 9,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d7 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   15,
+   2
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Gesellschaft für Schwerionenforschung",
+  "ancient": false
+ },
+ {
+  "z": 110,
+  "symbol": "Ds",
+  "nameUz": "Darmshtadtiy",
+  "nameRu": "Дармштадтий",
+  "nameEn": "Darmstadtium",
+  "mass": 281,
+  "massIsMostStable": true,
+  "category": "unknown",
+  "group": 10,
+  "period": 7,
+  "block": "d",
+  "x": 10,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d9 7s1",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   16,
+   2
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Gesellschaft für Schwerionenforschung",
+  "ancient": false
+ },
+ {
+  "z": 111,
+  "symbol": "Rg",
+  "nameUz": "Rentgeniy",
+  "nameRu": "Рентгений",
+  "nameEn": "Roentgenium",
+  "mass": 272,
+  "massIsMostStable": true,
+  "category": "unknown",
+  "group": 11,
+  "period": 7,
+  "block": "d",
+  "x": 11,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d10 7s1",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   17,
+   2
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Gesellschaft für Schwerionenforschung",
+  "ancient": false
+ },
+ {
+  "z": 112,
+  "symbol": "Cn",
+  "nameUz": "Kopernisiy",
+  "nameRu": "Коперниций",
+  "nameEn": "Copernicium",
+  "mass": 285,
+  "massIsMostStable": true,
+  "category": "transition",
+  "group": 12,
+  "period": 7,
+  "block": "d",
+  "x": 12,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d10 7s2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   18,
+   2
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Gesellschaft für Schwerionenforschung",
+  "ancient": false
+ },
+ {
+  "z": 113,
+  "symbol": "Nh",
+  "nameUz": "Nixoniy",
+  "nameRu": "Нихоний",
+  "nameEn": "Nihonium",
+  "mass": 286,
+  "massIsMostStable": true,
+  "category": "unknown",
+  "group": 13,
+  "period": 7,
+  "block": "p",
+  "x": 13,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d10 7s2 7p1",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   18,
+   3
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "RIKEN",
+  "ancient": false
+ },
+ {
+  "z": 114,
+  "symbol": "Fl",
+  "nameUz": "Fleroviy",
+  "nameRu": "Флеровий",
+  "nameEn": "Flerovium",
+  "mass": 289,
+  "massIsMostStable": true,
+  "category": "post-transition",
+  "group": 14,
+  "period": 7,
+  "block": "p",
+  "x": 14,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d10 7s2 7p2",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   18,
+   4
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Joint Institute for Nuclear Research",
+  "ancient": false
+ },
+ {
+  "z": 115,
+  "symbol": "Mc",
+  "nameUz": "Moskoviy",
+  "nameRu": "Московий",
+  "nameEn": "Moscovium",
+  "mass": 289,
+  "massIsMostStable": true,
+  "category": "unknown",
+  "group": 15,
+  "period": 7,
+  "block": "p",
+  "x": 15,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d10 7s2 7p3",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   18,
+   5
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Joint Institute for Nuclear Research",
+  "ancient": false
+ },
+ {
+  "z": 116,
+  "symbol": "Lv",
+  "nameUz": "Livermoriy",
+  "nameRu": "Ливерморий",
+  "nameEn": "Livermorium",
+  "mass": 293,
+  "massIsMostStable": true,
+  "category": "unknown",
+  "group": 16,
+  "period": 7,
+  "block": "p",
+  "x": 16,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d10 7s2 7p4",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   18,
+   6
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Joint Institute for Nuclear Research",
+  "ancient": false
+ },
+ {
+  "z": 117,
+  "symbol": "Ts",
+  "nameUz": "Tennessin",
+  "nameRu": "Теннессин",
+  "nameEn": "Tennessine",
+  "mass": 294,
+  "massIsMostStable": true,
+  "category": "unknown",
+  "group": 17,
+  "period": 7,
+  "block": "p",
+  "x": 17,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d10 7s2 7p5",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   18,
+   7
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Joint Institute for Nuclear Research",
+  "ancient": false
+ },
+ {
+  "z": 118,
+  "symbol": "Og",
+  "nameUz": "Oganesson",
+  "nameRu": "Оганесон",
+  "nameEn": "Oganesson",
+  "mass": 294,
+  "massIsMostStable": true,
+  "category": "unknown",
+  "group": 18,
+  "period": 7,
+  "block": "p",
+  "x": 18,
+  "y": 7,
+  "phase": null,
+  "electronConfig": "*[Rn] 5f14 6d10 7s2 7p6",
+  "shells": [
+   2,
+   8,
+   18,
+   32,
+   32,
+   18,
+   8
+  ],
+  "electronegativity": null,
+  "meltK": null,
+  "boilK": null,
+  "density": null,
+  "densityUnit": "g/cm3",
+  "radioactive": true,
+  "isotopes": [],
+  "oxidationStates": [],
+  "discoveredBy": "Joint Institute for Nuclear Research",
+  "ancient": false
+ }
+]

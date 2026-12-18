@@ -146,3 +146,48 @@ test('ustoz tekshiruvi: bandlar, tasdiqlash va JSON hisobot', async ({ page }) =
   await page.getByTestId('open-review').click();
   await expect(page.getByTestId('rv-progress')).toContainText('Tasdiqlangan: 1');
 });
+
+test('davriy jadval: menyudan ochiladi, element tafsilotlari va rejimlar', async ({ page }) => {
+  await page.goto('/');
+  await page.getByTestId('menu-periodic').click();
+  await expect(page.getByTestId('periodic')).toBeVisible();
+  await page.getByTestId('pt-el-Fe').click();
+  const d = page.getByTestId('pt-detail');
+  await expect(d).toContainText('Temir');
+  await expect(d).toContainText('56');
+  await page.getByTestId('pt-search').fill('Cu');
+  await page.keyboard.press('Escape'); // 1-marta: tanlangan element yopiladi
+  await expect(page.getByTestId('pt-detail')).toHaveCount(0);
+  await page.keyboard.press('Escape'); // 2-marta: jadval yopiladi
+  await expect(page.getByTestId('periodic')).toHaveCount(0);
+});
+
+test('laboratoriyada istalgan juftlik: PbI2 cho‘kmasi, reaksiya kartasi va mikro ko‘rinish', async ({ page }) => {
+  await enterLab(page);
+  await page.getByTestId('reagent-r-pbno32').click();
+  await page.getByTestId('vessel-tube-1').dispatchEvent('click');
+  await page.getByTestId('reagent-r-ki').click();
+  await page.getByTestId('vessel-tube-1').dispatchEvent('click');
+  const co = page.getByTestId('reaction-callout');
+  await expect(co).toContainText('PbI');
+  await expect(page.getByTestId('callout-eq')).toContainText('Pb²⁺');
+  await page.getByTestId('micro-open').click();
+  await expect(page.getByTestId('micro-view')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.getByTestId('micro-view')).toHaveCount(0);
+});
+
+test('ishonchli qoida yo‘q juftlik: natija o‘ylab topilmaydi, ehtiyotkor javob', async ({ page }) => {
+  await page.goto('/');
+  await page.getByTestId('formula-input').fill('CaCl2 + Na2SO4');
+  await page.getByTestId('formula-check').click();
+  await expect(page.getByTestId('q-result')).toContainText('ishonchli qoida yo‘q');
+  await expect(page.getByTestId('try-in-lab')).toHaveCount(0);
+  await page.getByTestId('enter-lab').click();
+  await expect(page.locator('canvas')).toBeVisible({ timeout: 20_000 });
+  await page.getByTestId('reagent-r-cacl2').click();
+  await page.getByTestId('vessel-tube-1').dispatchEvent('click');
+  await page.getByTestId('reagent-r-na2so4').click();
+  await page.getByTestId('vessel-tube-1').dispatchEvent('click');
+  await expect(page.getByTestId('toast').last()).toContainText('taxmin qilmayman');
+});

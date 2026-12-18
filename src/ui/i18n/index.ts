@@ -17,10 +17,14 @@ const KIND_KEY: Record<VesselKind, StrKey> = { testTube: 'kindTestTube', flask: 
 const KIND_LONG: Record<VesselKind, StrKey> = { testTube: 'kindTestTubeLong', flask: 'kindFlaskLong', beaker: 'kindBeakerLong' };
 const MSG_KEY: Record<LabMessage['code'], StrKey> = {
   ready: 'mReady', noSlot: 'mNoSlot', vesselAdded: 'mVesselAdded', notEmpty: 'mNotEmpty', vesselRemoved: 'mVesselRemoved',
-  reaction: 'mReaction', safety: 'mSafety', unknownMix: 'mUnknownMix', noReaction: 'mNoReaction',
+  reaction: 'mReaction', safety: 'mSafety', unknownMix: 'mUnknownMix', noReaction: 'mNoReaction', caution: 'mCaution',
   overHalf: 'mOverHalf', overHalfShort: 'mOverHalfShort', added: 'mAdded', hazard: 'mReaction', sourceEmpty: 'mSourceEmpty',
   poured: 'mPoured', emptied: 'mEmptied', burnerOn: 'mBurnerOn', burnerOff: 'mBurnerOff', onBurnerHot: 'mOnBurnerHot', onBurnerCold: 'mOnBurnerCold',
   thermo: 'mThermo', paper: 'mPaper', paperEmpty: 'mPaperEmpty',
+};
+
+export const CAUTION_KEY: Record<string, StrKey> = {
+  slightlySoluble: 'crSlightlySoluble', noData: 'crNoData', hno3Metal: 'crHno3Metal', alFilm: 'crAlFilm', complexRedox: 'crComplexRedox',
 };
 
 /** Universal indikator qog'oz rangi muhit sinfiga qarab (standart rang shkalasi). */
@@ -88,6 +92,7 @@ export function makeI18n(lang: Lang) {
       return s ? subHazard(s) ?? '' : '';
     }
     if (p.temp !== undefined) vars.temp = num(p.temp);
+    if (p.reason) vars.reason = t(CAUTION_KEY[p.reason] ?? 'crNoData');
     if (m.code === 'paper') {
       if (!p.ph || p.ph === 'unknown') return t('mPaperUnknown', vars);
       vars.color = t(PAPER_COLOR[p.ph]);

@@ -64,7 +64,7 @@ export function sanitizeReview(raw: unknown): ReviewState {
   const r = raw as Record<string, unknown>;
   const marks: Record<string, ReviewMark> = {};
   if (r.marks && typeof r.marks === 'object') {
-    for (const [k, v] of Object.entries(r.marks as Record<string, unknown>).slice(0, 500)) {
+    for (const [k, v] of Object.entries(r.marks as Record<string, unknown>).slice(0, 2000)) {
       if (!/^(rx|lw):[a-z0-9-]{1,64}$/.test(k) || !v || typeof v !== 'object') continue;
       const m = v as Record<string, unknown>;
       const checks: Partial<Record<CheckId, boolean>> = {};

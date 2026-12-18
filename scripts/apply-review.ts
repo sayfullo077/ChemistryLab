@@ -19,9 +19,16 @@ if (typeof rep === 'string') {
 }
 const dataDir = resolve(import.meta.dirname, '../src/data');
 const rxPath = resolve(dataDir, 'reactions.json');
+const genPath = resolve(dataDir, 'generated/reactions.json');
 const lwPath = resolve(dataDir, 'labworks.json');
-const res = applyReviewReport(rep, JSON.parse(readFileSync(rxPath, 'utf8')), JSON.parse(readFileSync(lwPath, 'utf8')));
-writeFileSync(rxPath, JSON.stringify(res.reactions, null, 2) + '\n');
+const curated = JSON.parse(readFileSync(rxPath, 'utf8')) as { id: string }[];
+const generated = JSON.parse(readFileSync(genPath, 'utf8')) as { id: string }[];
+// Curated va qoidalardan yaratilgan reaksiyalar birga ko'rib chiqiladi, so'ng o'z fayliga qaytadi
+const res = applyReviewReport(rep, [...curated, ...generated] as never, JSON.parse(readFileSync(lwPath, 'utf8')));
+const genIds = new Set(generated.map((r) => r.id));
+const all = res.reactions as unknown as { id: string }[];
+writeFileSync(rxPath, JSON.stringify(all.filter((r) => !genIds.has(r.id)), null, 2) + '\n');
+writeFileSync(genPath, JSON.stringify(all.filter((r) => genIds.has(r.id))) + '\n');
 writeFileSync(lwPath, JSON.stringify(res.labWorks, null, 2) + '\n');
 console.log(`Tekshiruvchi: ${rep.reviewer}${rep.org ? ` (${rep.org})` : ''}, sana: ${rep.date}`);
 for (const l of res.log) console.log(l);

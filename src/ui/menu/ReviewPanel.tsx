@@ -59,12 +59,14 @@ export default function ReviewPanel({ onClose }: { onClose: () => void }) {
   const [state, setState] = useState<ReviewState>(() => loadReview(storage()));
   const [tab, setTab] = useState<ReviewKind>('rx');
   const items = useMemo(() => ({
-    rx: catalog.reactions.map((r) => ({ id: r.id, title: i.rx(r).title, status: r.status })),
-    lw: catalog.labWorks.map((l) => ({ id: l.id, title: i.lw(l).title, status: l.status })),
+    rx: catalog.reactions.map((r) => ({ id: r.id, title: i.rx(r).title, status: r.status, gen: !!r.generated })),
+    lw: catalog.labWorks.map((l) => ({ id: l.id, title: i.lw(l).title, status: l.status, gen: false })),
   }), [i]);
   const [sel, setSel] = useState<string>(items.rx[0]?.id ?? '');
   const [warn, setWarn] = useState<string | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [q, setQ] = useState('');
+  const [src, setSrc] = useState<'all' | 'base' | 'gen'>('all');
 
   useEffect(() => { saveReview(storage(), state); }, [state]);
   useEffect(() => {
@@ -77,7 +79,8 @@ export default function ReviewPanel({ onClose }: { onClose: () => void }) {
   const sum = summarize(state, allKeys);
   const key = markKey(tab, sel);
   const mark = state.marks[key];
-  const list = items[tab];
+  const ql = q.trim().toLowerCase();
+  const list = items[tab].filter((x) => (src === 'all' || (src === 'gen') === x.gen) && (!ql || x.title.toLowerCase().includes(ql) || x.id.includes(ql)));
   const r = tab === 'rx' ? catalog.reactions.find((x) => x.id === sel) : undefined;
 
   const switchTab = (k: ReviewKind) => { setTab(k); setSel(items[k][0]?.id ?? ''); setWarn(null); };
@@ -89,7 +92,7 @@ export default function ReviewPanel({ onClose }: { onClose: () => void }) {
   };
   const exportJson = () => {
     if (!state.reviewer.trim()) { setWarn(t('rvNeedName')); return; }
-    const rep = buildReviewReport(state, 'KimyoLab 3D v0.5');
+    const rep = buildReviewReport(state, 'KimyoLab 3D v0.6');
     const url = URL.createObjectURL(new Blob([JSON.stringify(rep, null, 2)], { type: 'application/json' }));
     const a = document.createElement('a');
     a.href = url;
@@ -124,6 +127,16 @@ export default function ReviewPanel({ onClose }: { onClose: () => void }) {
             <button role="tab" aria-selected={tab === 'rx'} className={tab === 'rx' ? 'on' : ''} onClick={() => switchTab('rx')}>{t('rvTabRx', { n: items.rx.length })}</button>
             <button role="tab" aria-selected={tab === 'lw'} className={tab === 'lw' ? 'on' : ''} onClick={() => switchTab('lw')}>{t('rvTabLw', { n: items.lw.length })}</button>
           </div>
+          {tab === 'rx' && (
+            <div className="rv-filter">
+              <input className="search" type="search" placeholder={t('rvSearch')} aria-label={t('rvSearch')} value={q} maxLength={60} onChange={(e) => setQ(e.target.value)} data-testid="rv-search" />
+              <div className="seg small">
+                {(['all', 'base', 'gen'] as const).map((k) => (
+                  <button key={k} className={src === k ? 'on' : ''} onClick={() => setSrc(k)} data-testid={`rv-src-${k}`}>{t(k === 'all' ? 'rvSrcAll' : k === 'base' ? 'rvSrcBase' : 'rvSrcGen')}</button>
+                ))}
+              </div>
+            </div>
+          )}
           <ul>
             {list.map((x) => {
               const st = statusOf(tab, x.id);
@@ -132,6 +145,7 @@ export default function ReviewPanel({ onClose }: { onClose: () => void }) {
                   <button className={`rv-item ${sel === x.id ? 'sel' : ''}`} onClick={() => { setSel(x.id); setWarn(null); }} data-testid={`rv-item-${x.id}`}>
                     <span className={`dot ${st ?? 'none'}`} aria-hidden />
                     <span className="rv-item-t">{x.title}</span>
+                    {x.gen && <span className="rv-gen" title={t('rvGenTip')}>⚙</span>}
                   </button>
                 </li>
               );

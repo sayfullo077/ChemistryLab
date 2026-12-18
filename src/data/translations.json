@@ -115,6 +115,41 @@
       "cacl2": {
         "name": "Хлорид кальция",
         "hazard": "Раздражает глаза."
+      },
+      "koh": {
+        "name": "Гидроксид калия (едкое кали)",
+        "hazard": "Сильная щёлочь — очень опасна для глаз. Защитные очки обязательны."
+      },
+      "caoh2": {
+        "name": "Гидроксид кальция (известковая вода)",
+        "hazard": "Щелочной раствор — берегите глаза."
+      },
+      "kbr": {
+        "name": "Бромид калия"
+      },
+      "ki": {
+        "name": "Иодид калия"
+      },
+      "na3po4": {
+        "name": "Фосфат натрия",
+        "hazard": "Щелочной раствор — берегите глаза."
+      },
+      "alcl3": {
+        "name": "Хлорид алюминия",
+        "hazard": "Раствор кислый, раздражает кожу и глаза."
+      },
+      "pbno32": {
+        "name": "Нитрат свинца(II)",
+        "hazard": "ЯДОВИТО! Только под контролем учителя, в перчатках; отходы собирать отдельно."
+      },
+      "nh4cl": {
+        "name": "Хлорид аммония (нашатырь)"
+      },
+      "al": {
+        "name": "Алюминий (гранулы)"
+      },
+      "mgo": {
+        "name": "Оксид магния (жжёная магнезия)"
       }
     },
     "reagents": {
@@ -135,7 +170,22 @@
       "r-mg": "Mg лента",
       "r-fe": "Fe гвоздь",
       "r-caco3": "CaCO3 мрамор",
-      "r-cuo": "CuO порошок"
+      "r-cuo": "CuO порошок",
+      "r-hno3": "HNO3 1 M",
+      "r-koh": "KOH 1 M",
+      "r-caoh2": "Ca(OH)2 известк. вода",
+      "r-nh4cl": "NH4Cl 1 M",
+      "r-kbr": "KBr 0,5 M",
+      "r-ki": "KI 0,5 M",
+      "r-na3po4": "Na3PO4 0,5 M",
+      "r-mgso4": "MgSO4 0,5 M",
+      "r-znso4": "ZnSO4 0,5 M",
+      "r-feso4": "FeSO4 0,5 M",
+      "r-alcl3": "AlCl3 0,5 M",
+      "r-pbno32": "Pb(NO3)2 0,1 M",
+      "r-cu": "Cu проволока",
+      "r-al": "Al гранулы",
+      "r-mgo": "MgO порошок"
     },
     "reactions": {
       "neutralization-hcl-naoh": {
@@ -651,6 +701,41 @@
       "cacl2": {
         "name": "Calcium chloride",
         "hazard": "Eye irritant."
+      },
+      "koh": {
+        "name": "Potassium hydroxide (caustic potash)",
+        "hazard": "Strong alkali — very dangerous to the eyes. Goggles are mandatory."
+      },
+      "caoh2": {
+        "name": "Calcium hydroxide (limewater)",
+        "hazard": "Alkaline solution — protect your eyes."
+      },
+      "kbr": {
+        "name": "Potassium bromide"
+      },
+      "ki": {
+        "name": "Potassium iodide"
+      },
+      "na3po4": {
+        "name": "Sodium phosphate",
+        "hazard": "Alkaline solution — protect your eyes."
+      },
+      "alcl3": {
+        "name": "Aluminium chloride",
+        "hazard": "The solution is acidic and irritates skin and eyes."
+      },
+      "pbno32": {
+        "name": "Lead(II) nitrate",
+        "hazard": "TOXIC! Only under teacher supervision, wear gloves; collect waste separately."
+      },
+      "nh4cl": {
+        "name": "Ammonium chloride (sal ammoniac)"
+      },
+      "al": {
+        "name": "Aluminium (granules)"
+      },
+      "mgo": {
+        "name": "Magnesium oxide (magnesia)"
       }
     },
     "reagents": {
@@ -671,7 +756,22 @@
       "r-mg": "Mg ribbon",
       "r-fe": "Fe nail",
       "r-caco3": "CaCO3 marble",
-      "r-cuo": "CuO powder"
+      "r-cuo": "CuO powder",
+      "r-hno3": "HNO3 1 M",
+      "r-koh": "KOH 1 M",
+      "r-caoh2": "Ca(OH)2 limewater",
+      "r-nh4cl": "NH4Cl 1 M",
+      "r-kbr": "KBr 0.5 M",
+      "r-ki": "KI 0.5 M",
+      "r-na3po4": "Na3PO4 0.5 M",
+      "r-mgso4": "MgSO4 0.5 M",
+      "r-znso4": "ZnSO4 0.5 M",
+      "r-feso4": "FeSO4 0.5 M",
+      "r-alcl3": "AlCl3 0.5 M",
+      "r-pbno32": "Pb(NO3)2 0.1 M",
+      "r-cu": "Cu wire",
+      "r-al": "Al granules",
+      "r-mgo": "MgO powder"
     },
     "reactions": {
       "neutralization-hcl-naoh": {
